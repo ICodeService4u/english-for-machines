@@ -4,9 +4,10 @@
 
 Every environment ships as a Docker-packaged MCP runtime with a deterministic code verifier (**compiled zero-dependency Rust** or **Lean 4 formal kernel**, with **0 LLM judges**) and a **runnable free sample** on [DataVendor](https://datavendor.ai) so teams can run the grader locally before buying.
 
-- **YouTube Technical Series:** [@english_for_machines](https://www.youtube.com/@english_for_machines) (11 deep-dive episodes + 22 Shorts)
+- **YouTube Technical Series:** [@english_for_machines](https://www.youtube.com/@english_for_machines) (12 deep-dive episodes + 24 Shorts)
 - **Machine-Readable Catalog (for buyer agents):** [llms.txt](./llms.txt) | [catalog.json](./catalog.json)
 - **Engineering Reference:** [ARCHITECTURE.md](./ARCHITECTURE.md)
+- **Direct / Custom Lab Inquiries:** DM [@Machinegodx](https://x.com/Machinegodx) on X, open an issue on this repository, or submit an offer directly on any [DataVendor](https://datavendor.ai) listing
 
 ---
 
@@ -58,7 +59,7 @@ Every listing accepts offers on DataVendor and includes a **free sample containi
 | Enterprise & Science Golden Bundle (7 Domains) | 460 | `$368,000` | [Try Sample](https://datavendor.ai/listings/d5ffac9f-9a9b-4f65-9a4c-2d2758216335) |
 | SaaS Golden Task Pack / 10-Task Sampler | 90 / 10 | `$90,000` / `$10,000` | [Full](https://datavendor.ai/listings/5dbdc3c1-41b3-4799-874f-5b3b56185c6f) · [Sampler](https://datavendor.ai/listings/96d639e7-fb2f-47d7-ac01-fca763edd73b) |
 | Biocompute Lab Golden Task Pack / 10-Task Sampler | 73 / 10 | `$73,000` / `$10,000` | [Full](https://datavendor.ai/listings/eedfb7d6-84df-448a-a4fc-f1187f090806) · [Sampler](https://datavendor.ai/listings/5eec8080-8a2f-44c1-b2b8-33edaff979c9) |
-| Assay Lab Golden Task Pack / 10-Task Sampler | 69 / 10 | `$69,000` / `$10,000` | [Full](https://datavendor.ai/listings/da420fd7-69ec-46c9-a713-7ff283df0dd3) · [Sampler](https://datavendor.ai/listings/111c96c9-c040-4559-9d13-7ff283df0dd3) |
+| Assay Lab Golden Task Pack / 10-Task Sampler | 69 / 10 | `$69,000` / `$10,000` | [Full](https://datavendor.ai/listings/da420fd7-69ec-46c9-a713-1b8047457b0c) · [Sampler](https://datavendor.ai/listings/111c96c9-c040-4559-9d13-7ff283df0dd3) |
 | Sky Lab Golden Task Pack / 10-Task Sampler | 68 / 10 | `$68,000` / `$10,000` | [Full](https://datavendor.ai/listings/7f487241-e869-4d3f-af3e-328f9569addd) · [Sampler](https://datavendor.ai/listings/d478bd21-4826-4b05-adb1-1c571f0bc22a) |
 | Security Firm Golden Task Pack / 10-Task Sampler | 56 / 10 | `$56,000` / `$10,000` | [Full](https://datavendor.ai/listings/0724e86a-80e8-43b8-97d7-03c9dd55a808) · [Sampler](https://datavendor.ai/listings/5fff0c92-82c5-43a9-86f4-35274d004ce4) |
 | Water Lab Golden Task Pack / 10-Task Sampler | 52 / 10 | `$52,000` / `$10,000` | [Full](https://datavendor.ai/listings/ee997aa7-7e7d-4dec-96c3-10a6891ce200) · [Sampler](https://datavendor.ai/listings/62270f9b-879e-4472-8acd-16f91ef385be) |
@@ -101,6 +102,16 @@ Watch the complete playlist: **[RLVR and Verifiable RL Environments](https://www
 | 09 | [Agent Traces vs RL Tasks. Why They Are Two Separate Products](https://www.youtube.com/watch?v=pcaOYMsaXO8) | Anti-distillation ToS, MIT DeepSeek provenance, SFT/DPO vs online RLVR |
 | 10 | [LLM Judges vs Code Verifiers. Why Rust Beats Python for RLVR](https://www.youtube.com/watch?v=pgPNGWpR_14) | Sycophancy hacking vs zero-dependency compiled Rust verifiers |
 | 11 | [The Rare Skill Combo Behind World-Class RL Environments](https://www.youtube.com/watch?v=2XlqjHTC_Dg) | Systems + eval + daily operation; why expert operators lead the frontier |
+| 12 | [The Agentic Procurement Economy. Building Products for Agents](https://www.youtube.com/watch?v=ABno49jY_pY) | `llms.txt`, runnable free samples, deterministic local eval, agent-to-agent distribution |
+
+---
+
+## Direct & Custom Lab Inquiries
+
+For exclusive fail packs, custom deterministic RLVR worlds, or multi-domain bundle licensing:
+- **X (DMs open):** [@Machinegodx](https://x.com/Machinegodx)
+- **Self-Serve Offers & Free Samples:** [DataVendor](https://datavendor.ai) (every listing accepts offers directly)
+- **GitHub Issues:** Open an issue in [ICodeService4u/english-for-machines](https://github.com/ICodeService4u/english-for-machines/issues)
 
 ---
 

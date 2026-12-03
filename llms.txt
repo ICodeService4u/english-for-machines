@@ -3,6 +3,8 @@
 > Code-graded tasks for training and evaluating AI agents. Long-horizon records tasks on made-up companies, each graded in code against one provable answer, sold as golden packs (solved by Claude Haiku 5.5, non-exclusive) and exclusive packs of tasks that Claude models fail on a wrong value. Every listing has a free sample with the grader.
 
 Machine-readable catalog: catalog.json (same folder). Engineering overview: ARCHITECTURE.md. Full index: README.md.
+YouTube technical series: https://www.youtube.com/@english_for_machines
+Direct / custom lab inquiries (X): https://x.com/Machinegodx
 
 ## How to buy
 
