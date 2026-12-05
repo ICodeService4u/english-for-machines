@@ -17,13 +17,13 @@ Every environment ships as a Docker-packaged MCP runtime with a deterministic co
 |---|---|---|---|
 | **Zero-Luck Adversarial Text Games** | `100,500` procedural seeds (`Upstream`) + `10` kinematic tiers (`Park It`) | Exact minimax oracle, `66` shortcut bots blocked at `0.0%`, reference solver `500/500`, compiled Rust engine | [Upstream](https://datavendor.ai/listings/6928638f-dcce-4f4b-94ce-569fb6264d4e) / [Park It](https://datavendor.ai/listings/862872f3-d36a-4492-8b9b-0cf932c42fac) |
 | **Formal Math (Lean 4 + Rust Checker)** | `40` Golden Lean 4 obligations + `39` verified proof traces (`17` DPO pairs) | Cleanroom proof language checks 6-proof suite in `31 ms` vs `23.8 s` (`750x` faster), compiles zero-sorry to Lean 4 | [Formal Math Pack](https://datavendor.ai/listings/1f95a11a-b083-4179-b4e3-b73a1d2942be) / [Math Traces](https://datavendor.ai/listings/aed1e6cd-1906-45dd-bd47-68e8657e8aaa) |
-| **4K Multimodal VLM Tool Use** | `26` Golden 4K tasks across `15` synthetic worlds + Exclusive Mid/Small packs | `3840x2400` exhibits, multiplicative `answer x visual x retrieval` anti-cheat grading, `83.3%` open-weight VLM headroom | [Multimodal Bundle](https://datavendor.ai/listings/7c34b97a-00be-4d9f-baf0-26ecfbcf035e) / [5-World Sampler](https://datavendor.ai/listings/5950b46f-7502-48a5-9ca5-0dc18e60acae) |
+| **4K Multimodal VLM Tool Use** | `26` Golden 4K tasks across `15` synthetic worlds + Exclusive Frontier/Mid/Small packs | `3840x2400` exhibits, compiled Rust grader (`mme-grader 0.1.0`), calibrated Gemini 4 Neon frontier fails, `83.3%` open-weight VLM headroom | [Frontier Pack (Neon Fails)](https://datavendor.ai/listings/7ce71a26-16b2-48f7-8b31-22ed93f8955d) / [Multimodal Bundle](https://datavendor.ai/listings/7c34b97a-00be-4d9f-baf0-26ecfbcf035e) |
 | **Enterprise & Science Synthetic Companies** | `460` Golden tasks across `7` invented domains + Exclusive Frontier/Mid/Small packs | Up to `314` cross-linked files + `3` stateful simulated apps, compiled Rust grader (`factory_core`), `38.5%` open-weight headroom | [Enterprise Bundle (35 samples)](https://datavendor.ai/listings/d5ffac9f-9a9b-4f65-9a4c-2d2758216335) |
 | **Verified MIT DeepSeek Agent Traces** | `700` code-verified passing SFT traces + `154` DPO pairs (`1,000` graded runs) | Strictly separate SKU from Task Packs; 100% permissively licensed MIT DeepSeek provenance on zero-PII synthetic worlds | [All-Domains Traces](https://datavendor.ai/listings/416f5a24-a36f-4f40-83c4-f7c1505ae3d8) / [Cross-Domain Sampler](https://datavendor.ai/listings/fe9e3889-242b-4e97-945c-1337c37ff731) |
 
 ---
 
-## Live DataVendor Catalog (46 Listings)
+## Live DataVendor Catalog (48 Listings)
 
 Every listing accepts offers on DataVendor and includes a **free sample containing the deterministic grader**. Exclusive packs are sold once and removed from every hosted platform within 30 days of sale. Task packs contain **0 model traces**; Agent Traces are sold separately with clean MIT open-weight provenance.
 
@@ -38,7 +38,9 @@ Every listing accepts offers on DataVendor and includes a **free sample containi
 
 | Tier | Domain | Tasks | Measured Failure Calibration | List Price | Free Sample |
 |---|---|---:|---|---:|---|
+| **Frontier** | **VLM (4K)** | **3** | **Failed by Gemini 4 Neon (`0/2` on `MME_083`/`MME_084`, `1/2` on `MME_082`; Rust grader, 10/10 HUD QA)** | **`$60,000`** | [Try Sample](https://datavendor.ai/listings/7ce71a26-16b2-48f7-8b31-22ed93f8955d) |
 | Frontier | Water Lab | 2 | Failed by Claude Opus 5.5 (`2/2` runs each) | `$20,000` | [Try Sample](https://datavendor.ai/listings/b40ca406-bed0-482e-bd40-eb0153d74cda) |
+| **Mid** | **VLM (4K)** | **4** | **Failed by Gemini 3.8 Flash (`0/2` all 4); Gemini 4 Neon solves all (Rust grader, 10/10 HUD QA)** | **`$20,000`** | [Try Sample](https://datavendor.ai/listings/f704233a-9ec1-4622-a0e0-0edab80fe56c) |
 | Mid | Water Lab | 4 | Failed by Claude Sonnet 5.5; Opus 5.5 passes | `$20,000` | [Try Sample](https://datavendor.ai/listings/cb64ae17-3810-42bf-bb9d-8cb5a69c8ede) |
 | Mid | VLM (4K) | 3 | Failed by Gemini 3.8 Flash; Gemini 4 Neon passes | `$15,000` | [Try Sample](https://datavendor.ai/listings/9ff3c698-0be0-4420-b54f-d5220b27568f) |
 | Mid | Sky Lab | 1 | Failed by Claude Sonnet 5.5 (`2/2`); Opus 5.5 passes | `$5,000` | [Try Sample](https://datavendor.ai/listings/78fabf90-3fe1-4a48-8744-8c6bf468c121) |
@@ -103,6 +105,8 @@ Watch the complete playlist: **[RLVR and Verifiable RL Environments](https://www
 | 10 | [LLM Judges vs Code Verifiers. Why Rust Beats Python for RLVR](https://www.youtube.com/watch?v=pgPNGWpR_14) | Sycophancy hacking vs zero-dependency compiled Rust verifiers |
 | 11 | [The Rare Skill Combo Behind World-Class RL Environments](https://www.youtube.com/watch?v=2XlqjHTC_Dg) | Systems + eval + daily operation; why expert operators lead the frontier |
 | 12 | [The Agentic Procurement Economy. Building Products for Agents](https://www.youtube.com/watch?v=ABno49jY_pY) | `llms.txt`, runnable free samples, deterministic local eval, agent-to-agent distribution |
+| 13 | [CI Engineering in the Agent Era. Become a Verifier Engineer](https://www.youtube.com/watch?v=zzZF7gKHXzA) | Deterministic CI gates, compiled Rust verifiers, zero-judge invariants for coding agents |
+| 14 | [8 Days From Blank Repo to Cracking Gemini 4 Neon (Lab Log)](https://www.youtube.com/watch?v=Li32gh6DwlQ) | 4K multimodal cutaway schematics, curved backplane harnesses, live Gemini 4 Neon failure discovery |
 
 ---
 
