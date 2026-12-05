@@ -1,5 +1,12 @@
 # English for Machines
 
+> *telescopes for astronomy*  
+> *microscopes for biology*  
+> *code for computers*  
+> *prose for machine minds*  
+>
+> — English for Machines
+
 **Code-graded RL environments and verified agent traces for reinforcement learning with verifiable rewards (RLVR), offline SFT/DPO, and deterministic AI agent evaluation.**
 
 Every environment ships as a Docker-packaged MCP runtime with a deterministic code verifier (**compiled zero-dependency Rust** or **Lean 4 formal kernel**, with **0 LLM judges**) and a **runnable free sample** on [DataVendor](https://datavendor.ai) so teams can run the grader locally before buying.

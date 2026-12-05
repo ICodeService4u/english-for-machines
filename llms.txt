@@ -1,6 +1,6 @@
 # English for Machines
 
-> Code-graded tasks for training and evaluating AI agents. Long-horizon records tasks on made-up companies, each graded in code against one provable answer, sold as golden packs (solved by Claude Haiku 5.5, non-exclusive) and exclusive packs of tasks that Claude models fail on a wrong value. Every listing has a free sample with the grader.
+> Telescopes for astronomy. Microscopes for biology. Code for computers. Prose for machine minds. Code-graded tasks for training and evaluating AI agents. Long-horizon records, multimodal, game, and formal-math tasks, each graded in code against one provable answer, sold as golden packs (solved by Claude Haiku 5.5, non-exclusive) and exclusive packs of tasks that frontier and mid models fail on a wrong value. Every listing has a free sample with the grader.
 
 Machine-readable catalog: catalog.json (same folder). MCP server: see README.md.
 

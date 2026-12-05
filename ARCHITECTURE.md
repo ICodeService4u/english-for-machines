@@ -1,5 +1,12 @@
 # Verification Architecture — English for Machines
 
+> *telescopes for astronomy*  
+> *microscopes for biology*  
+> *code for computers*  
+> *prose for machine minds*  
+>
+> — English for Machines
+
 This document summarizes the engineering standards shared across English for Machines' RL environments and verified agent trace lines.
 
 ## 1. Zero LLM Judges — Deterministic Code Verification Only
