@@ -97,7 +97,7 @@ Watch the complete playlist: **[RLVR and Verifiable RL Environments](https://www
 | 02 | [Building a Proof Language 750 Times Faster Than a Kernel](https://www.youtube.com/watch?v=gvAT3q9FneA) | Cleanroom Rust proof checker (`31 ms` vs `23.8 s`), Lean 4 lowering, hint surface |
 | 03 | [Building Zero-Luck Text Games for RLVR Training](https://www.youtube.com/watch?v=V0fAcZZ7ZZc) | `Upstream` (`100,500` seeds, adversarial minimax, `66` bots `0%`) & `Park It` |
 | 04 | [Small Frontier vs Big Open-Weight VLMs on 4K Agent Tasks](https://www.youtube.com/watch?v=NnxlQ2L-6As) | `83.3%` open-weight VLM headroom, `4`-way head-to-head, multiplicative anti-cheat |
-| 05 | [Turning AI Reward Hacking Into Mathematical Discovery](https://www.youtube.com/watch?v=BN6aFv7B3r4) | Cryptographic spec locks, partial proof ladders, `27.5% -> 70.0%` lift |
+| 05 | [Turning AI Reward Hacking Into Mathematical Discovery](https://www.youtube.com/watch?v=BN6aFv7B3r4) | Cryptographic spec locks, theorem ladders, `27.5%` (V3.2) vs `70.0%` (V4 Pro) scaling |
 | 06 | [Why Frontier Agents Are Saturating Enterprise Records Tasks](https://www.youtube.com/watch?v=LPHTDDfXf-M) | `492`-task funnel (`2` frontier fails = `0.41%`), shift to games & formal math |
 | 07 | [Why Verifiable RL Environments Are the Next Business Moat](https://www.youtube.com/watch?v=i73BrAH6Aas) | `10` labs to `100,000` vertical buyers, scale packs vs exclusive generators |
 | 08 | [Why General Reasoning Beats Narrow Domain Training](https://www.youtube.com/watch?v=N7-0No3wQyc) | Cross-domain lift across `10` invented worlds with `0` domain fine-tuning |
