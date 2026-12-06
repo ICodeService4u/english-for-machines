@@ -112,6 +112,13 @@ Watch the complete playlist: **[RLVR and Verifiable RL Environments](https://www
 
 ---
 
+## Team
+
+- **Michael (`ICodeService4u`)** — Founder
+- **Brian (`brian1001-work`)** — Lead Research Engineer *(multimodal VLM frontier tasks, formal math `efmc` / Lean 4 discovery ladders, and kinematic game environments)*
+
+---
+
 ## Direct & Custom Lab Inquiries
 
 For exclusive fail packs, custom deterministic RLVR worlds, or multi-domain bundle licensing:
