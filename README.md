@@ -11,7 +11,7 @@
 
 Every environment ships as a Docker-packaged MCP runtime with a deterministic code verifier (**compiled zero-dependency Rust** or **Lean 4 formal kernel**, with **0 LLM judges**) and a **runnable free sample** on [DataVendor](https://datavendor.ai) so teams can run the grader locally before buying.
 
-- **Technical Reports:** [EFM-TR-01: Zero Gradient at the Frontier (9-World Saturation Study)](./reports/01-zero-gradient-at-the-frontier.md) · [PDF](./reports/01-zero-gradient-at-the-frontier.pdf)
+- **Technical Reports:** [EFM-TR-01: Zero Gradient at the Frontier](./reports/01-zero-gradient-at-the-frontier.md) ([PDF](./reports/01-zero-gradient-at-the-frontier.pdf)) · [EFM-TR-02: No Planted Traps (4K Schematics)](./reports/02-no-planted-traps-4k-schematics.md) ([PDF](./reports/02-no-planted-traps-4k-schematics.pdf))
 - **YouTube Technical Series:** [@english_for_machines](https://www.youtube.com/@english_for_machines) (12 deep-dive episodes + 24 Shorts)
 - **Machine-Readable Catalog (for buyer agents):** [llms.txt](./llms.txt) | [catalog.json](./catalog.json)
 - **Engineering Reference:** [ARCHITECTURE.md](./ARCHITECTURE.md)
@@ -23,7 +23,8 @@ Every environment ships as a Docker-packaged MCP runtime with a deterministic co
 
 | ID | Title | Key Empirical Result | Read |
 |---|---|---|---|
-| **EFM-TR-01** | **Zero Gradient at the Frontier: Empirical Saturation of Multi-App Synthetic Company Benchmarks Across 9 Worlds** | `764` pre-audited Rust-graded tasks across `9` worlds → **`0.26%` (`2/764`)** frontier fail (`0/173` on 4-app Room 2s), while open-weight `DeepSeek V3.2` scales `62.9%` → `82.2%` (`V4 Pro`). Contrasted against `0/4` `Gemini 4 Neon` on 4K schematics (`0` planted traps). | [Markdown](./reports/01-zero-gradient-at-the-frontier.md) · [PDF](./reports/01-zero-gradient-at-the-frontier.pdf) |
+| **EFM-TR-01** | **Zero Gradient at the Frontier: Empirical Saturation of Multi-App Synthetic Company Benchmarks Across 9 Worlds** | `764` pre-audited Rust-graded tasks across `9` worlds → **`0.26%` (`2/764`)** frontier fail (`0/173` on 4-app Room 2s), while open-weight `DeepSeek V3.2` scales `62.9%` → `82.2%` (`V4 Pro`). | [Markdown](./reports/01-zero-gradient-at-the-frontier.md) · [PDF](./reports/01-zero-gradient-at-the-frontier.pdf) |
+| **EFM-TR-02** | **No Planted Traps: Mapping Where Frontier Multimodal VLMs Still Fail on Deterministic 4K Engineering Schematics** | `41` frontier-screened schematic tasks across `6` engineering families (`0` planted verbal traps) → **`22.0%` (`9/41`)** `Gemini 4 Neon` fail tasks (`5× 0/2`), T2 (`20.0%`) > T3 (`11.1%`) perceptual anomaly, and guarded partial credit unlocking `Qwen 3.6 Plus` (`0%` → `64.3%`). | [Markdown](./reports/02-no-planted-traps-4k-schematics.md) · [PDF](./reports/02-no-planted-traps-4k-schematics.pdf) |
 
 ---
 
