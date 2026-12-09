@@ -10,13 +10,13 @@
 
 ## Abstract
 
-Post-training data procurement is still organized around human job titles and industry verticals: labs commission separate "Astrophysics," "SaaS," "Corporate Finance," "Biotech," "Chemistry," and "Cybersecurity" RL environments under the assumption that each vertical demands distinct domain training data and measures distinct model capabilities. We test that assumption directly across **1,000 paired code-graded episodes (`500` tasks × `2` open-weight reasoning checkpoints) spanning `8` completely unrelated invented synthetic worlds**—plus `805` audited tasks across our broader `EFM-TR-01` and `EFM-TR-02` corpus—all verified deterministically in zero-dependency compiled Rust or Lean 4 with zero LLM judges and zero real-world contamination.
+Post-training data procurement is still organized around human job titles and industry verticals: labs commission separate "Astrophysics," "SaaS," "Corporate Finance," "Biotech," "Chemistry," and "Cybersecurity" RL environments under the assumption that each vertical demands distinct domain training data and measures distinct model capabilities. We test that assumption directly across **1,000 paired code-graded episodes (`500` tasks × `2` open-weight reasoning checkpoints) spanning `8` completely unrelated invented synthetic worlds**—plus `807` audited tasks across our broader `EFM-TR-01` and `EFM-TR-02` corpus—all verified deterministically in standalone compiled Rust or Lean 4 with zero LLM judges and zero real-world contamination.
 
 Our empirical findings falsify domain-siloed post-training on three independent fronts:
 
 1. **Astrophysics, SaaS, Biocomputing, Biotech, and Formal Math scale in lockstep on one generalist reasoning stack:** Moving from open-weight `DeepSeek V3.2` to `DeepSeek V4 Pro`—with **zero domain-specific fine-tuning on any of our invented worlds**—lifted accuracy on **8 of 8 worlds (`0` regressions)** from **`58.8%` (`294 / 500`)** to **`81.2%` (`406 / 500`, `+22.4` percentage points)**. Measured as **residual error reduction** `(V4 − V3.2) / (100 − V3.2)`, five wildly different fields dropped errors by virtually the exact same fraction simultaneously: **Astrophysics Observatory `62.6%`**, **Biocomputing Lab `61.5%`**, **SaaS Operations `61.3%`**, **Formal Mathematics (Lean 4) `58.6%`**, and **Biotech Assay Lab `57.8%`**.
 2. **Cross-domain convergence at the frontier (`0.0%` variance across vertical labels):** Across four radically different professional verticals—*Astrophysics* (`Sky Lab`, 3 live apps), *SaaS Operations* (`SaaS R1`), *Analytical Chemistry* (`Chemistry Lab`, 4 live apps), and *Accounting* (`Accounting Firm`, 4 live apps), totaling **`371` clean pre-audited tasks**—frontier models converged to **`0 / 371` (`0.0%`)** verified frontier failures. Swapping the domain skin from telescope observing queues to SaaS ARR billing schedules to LIMS assay benches changed frontier difficulty by `0.0` percentage points.
-3. **Within-domain divergence by cognitive/perceptual primitive (`0.0% → 100.0%` inside one vertical):** Conversely, holding the vertical label constant (*Engineering Blueprints*, `EFM-TR-02`) while varying only the underlying visual-spatial primitive swung `Gemini 4 Neon` failure rates from **`0.0%` (`0/10` Rail Yard rectilinear schematics)** to **`10.0%` (`1/10` Multi-Layer PCB)**, **`22.2%` (`2/9` Patrol Cutter occlusion + braid)**, **`33.3%` (`3/9` Naval Hull drydock contours)**, and **`100.0%` (`2/2` Civil/Hydro 1-ft organic contours)**.
+3. **Within-domain divergence by cognitive/perceptual primitive (`0.0% → 100.0%` inside one vertical):** Conversely, holding the vertical label constant (*Engineering Blueprints*, `EFM-TR-02`) while varying only the underlying visual-spatial primitive swung `Gemini 4 Neon` failure rates from **`0.0%` (`0/10` Rail Yard rectilinear schematics)** to **`10.0%` (`1/10` Multi-Layer PCB)**, **`30.0%` (`3/10` Patrol Cutter occlusion + braid)**, **`30.0%` (`3/10` Naval Hull drydock contours)**, **`100.0%` (`1/1`, `1/2` runs 3D Cutaway + Backplane)**, and **`100.0%` (`2/2` Civil/Hydro 1-ft organic contours)** (`10/43` = `23.3%` overall, `89×` jump).
 
 **Domains are dead as a capability and RL-budget taxonomy.** Post-training teams should stop buying environments by vertical skin and instead allocate compute along **four orthogonal cognitive and perceptual primitives**: (1) symbolic record reconciliation, (2) dense native-pixel spatial geometry, (3) formal kernel-verified deduction, and (4) zero-luck adversarial control.
 
@@ -91,28 +91,29 @@ Take four completely different professional domains from `EFM-TR-01`, all execut
 Changing the domain skin across *Astrophysics*, *SaaS*, *Chemistry*, and *Accounting* changes frontier failure rate by **exactly `0.0` percentage points**. Even across all 9 synthetic worlds (`764` clean tasks), total frontier fails sit at `0.26%` (`2/764`).
 
 ### 4.2 Within-Domain Divergence (Same Domain, Different Primitive → `0%` to `100%` Swing)
-Now hold the domain label **completely fixed**—*Engineering Blueprints* (`EFM-TR-02`, `41` frontier-screened tasks evaluated on `Gemini 4 Neon`, `0` planted verbal traps)—and vary **only the geometric/perceptual primitive**:
+Now hold the domain label **completely fixed**—*Engineering Blueprints* (`EFM-TR-02`, `43` frontier-screened tasks evaluated on `Gemini 4 Neon`, `0` planted verbal traps)—and vary **only the geometric/perceptual primitive**:
 
 | World Inside One Domain (*Engineering Blueprints*) | Underlying Visual-Spatial Primitive | Frontier-Screened Tasks | Gemini 4 Neon Fail Rate |
 |---|---|---:|---:|
 | **Rail Yard Interlocking** (`RLY`) | Discrete rectilinear schematic / schedule | 10 | **0.0%** (`0/10`) |
 | **Multi-Layer PCB Gerber** (`PCB`) | Split-plane trace crossing count | 10 | **10.0%** (`1/10`) |
-| **Patrol Cutter Blueprints** (`NAV-2`) | Pass-behind occlusion + braided loom | 9 | **22.2%** (`2/9`) |
-| **Naval Hull Cyanotypes** (`NAV-1`) | Curved drydock elevation contours | 9 | **33.3%** (`3/9`) |
+| **Patrol Cutter Blueprints** (`NAV-2`) | Pass-behind occlusion + braided loom | 10 | **30.0%** (`3/10`) |
+| **Naval Hull Cyanotypes** (`NAV-1`) | Curved drydock elevation contours | 10 | **30.0%** (`3/10`) |
+| **3D Cutaway + Backplane** (`MME_082`) | Curved backplane harness crossing | 1 | **100.0%** (`1/1`, `1/2` runs) |
 | **Civil & Hydro Topography** (`MME_083–084`) | Dense equal-ink 1-ft organic contours | 2 | **100.0%** (`2/2`, `0/4` runs) |
 
-**The domain label explains virtually `0%` of frontier difficulty variance.** Calling a benchmark "Astrophysics" or "Engineering" tells you nothing about whether it produces RL gradient. Only the **cognitive/perceptual primitive** determines whether a frontier model clears it at `100%` or fails at `22%–100%`.
+**The domain label explains virtually `0%` of frontier difficulty variance.** Calling a benchmark "Astrophysics" or "Engineering" tells you nothing about whether it produces RL gradient. Only the **cognitive/perceptual primitive** determines whether a frontier model clears it at `100%` or fails at `23%–100%`.
 
 ---
 
 ## 5. Replacing Vertical Silos With the 4-Axis Cognitive Primitive Stack
 
-If domains are dead as a post-training organizing principle, what replaces them? Our `805`-task empirical corpus points cleanly to a **4-axis cognitive primitive taxonomy**:
+If domains are dead as a post-training organizing principle, what replaces them? Our `807`-task empirical corpus points cleanly to a **4-axis cognitive primitive taxonomy**:
 
 | Primitive Axis | What It Actually Tests | Measured Frontier Signal | Measured Open-Weight Signal | Best Post-Training Use |
 |---|---|---|---|---|
 | **1. Symbolic Record Reconciliation** | Multi-doc lookup, temporal overrides, stateful app mutations | Saturated (`0.26%` across 9 domains; `0/371` in Astro/SaaS/Chem/Acct) | High (`DeepSeek V3.2 62.9% → V4 Pro 82.2%`, `~61%` RER) | Open-weight tool-use RLVR & SFT/DPO |
-| **2. Dense Native-Pixel Spatial Geometry** | Equal-ink contours, braided looms, pass-behind occlusions, Gerber splits | High (`22.0%` Neon fails across 41 tasks; `85×` over Axis 1; `0` verbal traps) | Very high (`Qwen 3.6 Plus 0% → 64.3%` via guarded partial Rust) | Frontier VLM RLVR & multimodal evals |
+| **2. Dense Native-Pixel Spatial Geometry** | Equal-ink contours, braided looms, pass-behind occlusions, Gerber splits | High (`23.3%` Neon fails across 43 tasks; `89×` over Axis 1; `0` verbal traps) | Very high (`Qwen 3.6 Plus 0.0% → 55.0%` via guarded partial Rust on full `T1`) | Frontier VLM RLVR & multimodal evals |
 | **3. Formal Kernel-Verified Deduction** | Proof synthesis, invariant discovery, zero-sorry Lean 4 compilation | Strong scaling (`750×` faster Rust `efmc` checker, SHA-256 spec lock) | Massive (`DeepSeek V3.2 27.5% → V4 Pro 70.0%`, `+42.5 pp`) | Mathematical reasoning & verified codegen |
 | **4. Zero-Luck Adversarial Control** | Exact minimax search, multi-step kinematic planning under zero noise | High (*Upstream* T2 `Sonnet 0%`; *Park It* `Opus 58.3%`; `66/66` bots `0%`) | High (`Haiku 0/12` on *Park It*) | Long-horizon search & planning RLVR |
 
@@ -123,7 +124,7 @@ Notice what happens when a lab trains on Axis 3 (Formal Math) or Axis 4 (Adversa
 ## 6. Strategic Implications for Post-Training & Data Procurement
 
 1. **Stop commissioning RL environments by vertical label.** Buying 10 separate text-and-app "domain rooms" (*Astrophysics*, *SaaS*, *Chemistry*, *Accounting*, *Finance*, *Biotech*) does not give a frontier model 10 distinct capability challenges—it gives you 10 cosmetic skins on the same saturated symbolic primitive.
-2. **Optimize for primitive diversity, not vocabulary diversity.** One genuine shift in primitive (from rectilinear text/app reconciliation to equal-ink 4K contour topology or formal Lean 4 deduction) produces **`85×` more frontier gradient** than inventing five new industry verticals.
+2. **Optimize for primitive diversity, not vocabulary diversity.** One genuine shift in primitive (from rectilinear text/app reconciliation to equal-ink 4K contour topology or formal Lean 4 deduction) produces **`89×` more frontier gradient** than inventing five new industry verticals.
 3. **Train open-weight generalists on clean multi-world symbolic curricula + formal deduction.** Because a single general reasoning upgrade cuts errors by **`~60%` simultaneously across Astrophysics, SaaS, Biocomputing, Biotech, and Formal Math**, verified multi-domain open-weight RLVR and DPO traces (e.g., our `154` same-task V4-Pro-vs-V3.2 DPO pairs across 8 worlds) lift every vertical at once without brittle domain overfitting.
 4. **Audit benchmarks by primitive failure mode, not domain prestige.** A "PhD Astrophysics" task that runs on plain CSV/Markdown lookups is easier for a frontier agent than a "2-sheet shipyard drydock blueprint" with 1-ft curved elevation contours.
 
