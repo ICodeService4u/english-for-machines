@@ -12,7 +12,7 @@
 Every environment ships as a Docker-packaged MCP runtime with a deterministic code verifier (**standalone compiled Rust** or **Lean 4 formal kernel**, with **0 LLM judges**) and a **runnable free sample** on [DataVendor](https://datavendor.ai) so teams can run the grader locally before buying.
 
 - **Technical Reports:** [EFM-TR-01: Zero Gradient](./reports/01-zero-gradient-at-the-frontier.md) ([PDF](./reports/01-zero-gradient-at-the-frontier.pdf)) · [EFM-TR-02: 4K Schematics](./reports/02-no-planted-traps-4k-schematics.md) ([PDF](./reports/02-no-planted-traps-4k-schematics.pdf)) · [EFM-TR-03: Domains Are Dead](./reports/03-domains-are-dead-generalist-reasoning-stack.md) ([PDF](./reports/03-domains-are-dead-generalist-reasoning-stack.pdf))
-- **YouTube Technical Series:** [@english_for_machines](https://www.youtube.com/@english_for_machines) (12 deep-dive episodes + 24 Shorts)
+- **YouTube Technical Series:** [@english_for_machines](https://www.youtube.com/@english_for_machines) (14 deep-dive episodes + 24 Shorts)
 - **Machine-Readable Catalog (for buyer agents):** [llms.txt](./llms.txt) | [catalog.json](./catalog.json)
 - **Engineering Reference:** [ARCHITECTURE.md](./ARCHITECTURE.md)
 - **Direct / Custom Lab Inquiries:** DM [@Machinegodx](https://x.com/Machinegodx) on X, open an issue on this repository, or submit an offer directly on any [DataVendor](https://datavendor.ai) listing
@@ -56,16 +56,16 @@ Every listing accepts offers on DataVendor and includes a **free sample containi
 
 | Tier | Domain | Tasks | Measured Failure Calibration | List Price | Free Sample |
 |---|---|---:|---|---:|---|
-| **Frontier** | **VLM (4K)** | **2** | **Failed by Gemini 4 Neon (`0/2` on `MME_083` & `MME_084`, `0/4` total; Rust grader, 8/8 HUD QA; free runnable Neon-fail sample `MME_082`)** | **`$40,000`** | [Try Neon-Fail Sample](https://datavendor.ai/listings/9839fc60-29c7-43a2-9b0f-920457b6c147) |
-| Frontier | Water Lab | 2 | Failed by Claude Opus 5.5 (`2/2` runs each) | `$20,000` | [Try Sample](https://datavendor.ai/listings/b40ca406-bed0-482e-bd40-eb0153d74cda) |
-| **Mid** | **VLM (4K)** | **3** | **Failed by Gemini 3.8 Flash (`0/2` all 3); Gemini 4 Neon solves all (Rust grader, 8/8 HUD QA)** | **`$15,000`** | [Try Sample](https://datavendor.ai/listings/d42569e8-771a-4558-a23e-faff9f7c384b) |
+| **Frontier** | **VLM (4K)** | **2** | **Gemini 4 Neon `0/2` pass on `MME_083` & `MME_084` (`0/4` total; Rust grader, 8/8 HUD QA; free runnable Neon-fail sample `MME_082`)** | **`$40,000`** | [Try Neon-Fail Sample](https://datavendor.ai/listings/9839fc60-29c7-43a2-9b0f-920457b6c147) |
+| Frontier | Water Lab | 2 | Claude Opus 5.5 `0/2` pass on both tasks (`0/4` total) | `$20,000` | [Try Sample](https://datavendor.ai/listings/b40ca406-bed0-482e-bd40-eb0153d74cda) |
+| **Mid** | **VLM (4K)** | **3** | **Gemini 3.8 Flash `0/2` pass on all 3; Gemini 4 Neon passes all (Rust grader, 8/8 HUD QA)** | **`$15,000`** | [Try Sample](https://datavendor.ai/listings/d42569e8-771a-4558-a23e-faff9f7c384b) |
 | Mid | Water Lab | 4 | Failed by Claude Sonnet 5.5; Opus 5.5 passes | `$20,000` | [Try Sample](https://datavendor.ai/listings/cb64ae17-3810-42bf-bb9d-8cb5a69c8ede) |
-| Mid | Sky Lab | 1 | Failed by Claude Sonnet 5.5 (`2/2`); Opus 5.5 passes | `$5,000` | [Try Sample](https://datavendor.ai/listings/78fabf90-3fe1-4a48-8744-8c6bf468c121) |
+| Mid | Sky Lab | 1 | Claude Sonnet 5.5 `0/2` pass; Opus 5.5 passes | `$5,000` | [Try Sample](https://datavendor.ai/listings/78fabf90-3fe1-4a48-8744-8c6bf468c121) |
 | Mid | SaaS | 1 | Failed by Claude Sonnet 5.5; Opus 5.5 passes | `$5,000` | [Try Sample](https://datavendor.ai/listings/81ed012d-27f0-48e1-9bd1-e59c373d0e01) |
 | Small | Sky Lab | 7 | Failed by Claude Haiku 5.5; Sonnet 5.5 passes | `$14,000` | [Try Sample](https://datavendor.ai/listings/49d5773b-ec38-4c07-983b-cfba6a916044) |
 | Small | Water Lab | 7 | Failed by Claude Haiku 5.5; Sonnet 5.5 passes | `$14,000` | [Try Sample](https://datavendor.ai/listings/2cdeb123-292f-406b-80a2-570a379a6386) |
 | Small | Biocompute | 5 | Failed by Claude Haiku 5.5; Sonnet 5.5 passes | `$10,000` | [Try Sample](https://datavendor.ai/listings/bbd61e2c-f2e8-423e-951a-c656e5261177) |
-| Small | Accounting Firm | 5 | Failed by Claude Haiku 5.5 (`2/5` on both runs); Gemini 3.8 Flash passes | `$10,000` | [Try Sample](https://datavendor.ai/listings/4158bda5-5659-434d-9ff9-634beef0f6e7) |
+| Small | Accounting Firm | 5 | Claude Haiku 5.5 `0/2` pass on 2 tasks, `1/2` pass on 3 tasks; Gemini 3.8 Flash `5/5` pass | `$10,000` | [Try Sample](https://datavendor.ai/listings/4158bda5-5659-434d-9ff9-634beef0f6e7) |
 | Small | Chemistry Lab | 2 | Failed by Claude Haiku 5.5 (`6/6` HUD QA pass); Gemini 3.8 Flash passes | `$4,000` | [Try Sample](https://datavendor.ai/listings/a1f0f719-929c-4798-ac87-2a5b71d7ee48) |
 | Small | SaaS | 2 | Failed by Claude Haiku 5.5; Sonnet 5.5 passes | `$4,000` | [Try Sample](https://datavendor.ai/listings/3cb918f8-a770-4149-b68b-47f6ae3d7a3a) |
 | Small | Assay Lab | 2 | Failed by Claude Haiku 5.5; Sonnet 5.5 passes | `$4,000` | [Try Sample](https://datavendor.ai/listings/d4e94cc4-ebaf-416b-8cb2-cb9b5ebc9bc3) |
