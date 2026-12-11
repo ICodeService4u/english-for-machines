@@ -1,9 +1,9 @@
 # Zero Gradient at the Frontier: Empirical Saturation of Multi-App Synthetic Company Benchmarks Across 9 Worlds
 
 **Technical Report EFM-TR-01** · **English for Machines**  
-**Date:** December 8, 2026  
+**Date:** December 8, 2026 *(Updated December 10, 2026: all 627 certified Records tasks and compiled Rust `factory_core` verifiers open-sourced on Harbor Hub under `icodeservice4u`; empirical measurements unchanged)*  
 **Authors:** Michael Spletstoser (`ICodeService4u`), with environment & calibration engineering from the English for Machines research team  
-**Artifacts & Reproducibility:** [Catalog & Free Samples](https://github.com/ICodeService4u/english-for-machines) · [PDF Version](./01-zero-gradient-at-the-frontier.pdf)
+**Artifacts & Reproducibility:** [Harbor Hub (`icodeservice4u`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-records) · [Catalog & Technical Reports](https://github.com/ICodeService4u/english-for-machines) · [PDF Version](./01-zero-gradient-at-the-frontier.pdf)
 
 ---
 
@@ -28,7 +28,7 @@ By late 2026, however, a quiet disconnect opened across post-training teams:
 - When benchmark pipelines fail to yield frontier misses, organizations frequently blame task writers, reviewers, or verifiers—and respond by piling more synthetic gotchas onto the same file-and-app substrate.
 - Because most frontier benchmark creators operate under client NDAs, empirical failure rates and audit attrition across large-scale synthetic company builds are rarely published.
 
-Because **English for Machines** owns its full synthetic generation pipeline, Rust verifiers, HUD calibration runs, and QA audit logs outright, we can publish the complete empirical funnel across all **9 worlds** without NDA redactions (while keeping exclusive buyer tasks private and anchoring all worked examples on our public runnable free samples).
+Because **English for Machines** owns its full synthetic generation pipeline, Rust verifiers, HUD calibration runs, and QA audit logs outright, we can publish the complete empirical funnel across all **9 worlds** without NDA redactions—and we have open-sourced all **627 certified Records tasks** (588 Golden + 31 Small + 6 Mid + 2 Frontier fails) and their compiled Rust `factory_core` verifiers on [Harbor Hub (`icodeservice4u`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-records) so any lab can reproduce these numbers directly (while keeping our 4K multimodal `Agentic-MME` worlds, Formal Math, Games, and MIT Agent Trace packs on DataVendor and via direct inquiry).
 
 ---
 
@@ -93,7 +93,7 @@ Across the entire 9-world corpus (`764` clean screened tasks), **only 2 tasks (0
 
 Saturation at the frontier does **not** mean these environments lack training signal for open-weight or smaller models. Across the exact same **588 QA-certified Golden tasks** (where `Claude Haiku 5.5` proves `100.0%` solvability):
 - **`DeepSeek V3.2`** passes **`370 / 588` (`62.9%`)**, leaving **`218` verified failures (`37.1%` open-weight RLVR headroom)** at a hosted evaluation cost of only `$0.017–$0.027` per task.
-- **`DeepSeek V4 Pro`** (evaluated on the 460-task 7-domain subset) rises from `283 / 460` (`61.5%`) to **`378 / 460` (`82.2%`)**—a **`+20.7` percentage-point** capability jump across all 7 domains (`+30.0` pp on SaaS, `+25.0` pp on Security, `+21.1` pp on Finance, `+21.9` pp on Biocompute).
+- **`DeepSeek V4 Pro`** (evaluated on the 460-task 7-domain subset) rises from `283 / 460` (`61.5%`) to **`378 / 460` (`82.2%`)**—a **`+20.7` percentage-point** capability jump across all 7 domains (`+30.0` pp on SaaS, `+25.0` pp on Security, `+21.2` pp on Finance, `+21.9` pp on Biocompute).
 - **Difficulty-ladder sensitivity (Room 2 DeepSeek V3.2 by Tier):**
 
 | Tier | Chemistry Lab (72 tasks, `6af50248`) | Accounting Firm (56 tasks, `6ab39b31`) | Combined Room 2 (128 tasks) |
@@ -163,13 +163,12 @@ Notice the structural difference:
 
 ## 7. Reproducibility & Public Verification Artifacts
 
-Every claim in this report is anchored to reproducible HUD jobs, compiled Rust graders, and public free samples (containing zero exclusive tasks):
-- **All 9 Worlds Combined (588 Golden Tasks, 45 Free Sample Tasks):** [Enterprise & Science Golden Bundle](https://datavendor.ai/listings/afcd023f-beef-483e-b788-2a51b7478da5)
-- **Room 2 Multi-App Worlds (4 Live Apps Each):**
-  - *Chemistry Lab* (72 Golden, HUD jobs `0bb0f13c`, `eae0356d`, `6af50248`): [Chemistry Lab Golden Pack](https://datavendor.ai/listings/eee858f2-427d-4d91-aa78-9f249e864970)
-  - *Accounting Firm* (56 Golden, HUD jobs `106e122b`, `780c8149`, `dcdf7011`, `6ab39b31`): [Accounting Firm Golden Pack](https://datavendor.ai/listings/ee074da7-6d59-4c03-bfbb-920ff80df1fb)
-- **Frontier Contrast Free Samples (Runnable Offline in Rust / Lean 4):**
-  - *4K Multimodal VLM (with public Gemini 4 Neon fail showcase `MME_082`):* [Exclusive Frontier VLM Pack](https://datavendor.ai/listings/9839fc60-29c7-43a2-9b0f-920457b6c147)
-  - *Formal Math (`efmc` + Lean 4):* [Formal Math Golden Pack](https://datavendor.ai/listings/1f95a11a-b083-4179-b4e3-b73a1d2942be)
+Every claim in this report is anchored to reproducible HUD jobs, compiled Rust graders, and open-source or sample-backed artifacts:
+- **Open-Source 9-World Records Suite (All 627 Certified Tasks + Rust `factory_core` Verifiers, Zero LLM Judges):** Published on [Harbor Hub (`icodeservice4u`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-records) — includes all `588` Golden tasks plus all `39` Small, Mid, and Frontier fail tasks across *SaaS Firm*, *Biocompute Lab*, *Assay Lab*, *Sky Lab*, *Security Firm*, *Finance Firm*, *Water Lab*, *Chemistry Lab* (4 apps, HUD jobs `0bb0f13c`, `eae0356d`, `6af50248`), and *Accounting Firm* (4 apps, HUD jobs `106e122b`, `780c8149`, `dcdf7011`, `6ab39b31`).
+- **Verified MIT DeepSeek Agent Traces & DPO Pairs (Open-Weight SFT/DPO Fuel):**
+  - *All-Domains Agent Traces Bundle (7 Domains, 661 Verified Passes, 137 DPO Pairs):* [DataVendor `416f5a24`](https://datavendor.ai/listings/416f5a24-a36f-4f40-83c4-f7c1505ae3d8) · *Cross-Domain Sampler (70 Passes):* [DataVendor `fe9e3889`](https://datavendor.ai/listings/fe9e3889-242b-4e97-945c-1337c37ff731)
+- **Frontier Contrast Packs & Free Samples (Runnable Offline in Rust / Lean 4):**
+  - *4K Multimodal VLM (with public Gemini 4 Neon fail showcase `MME_082`):* [Exclusive Frontier VLM Pack](https://datavendor.ai/listings/9839fc60-29c7-43a2-9b0f-920457b6c147) · [Exclusive Mid VLM Pack](https://datavendor.ai/listings/d42569e8-771a-4558-a23e-faff9f7c384b)
+  - *Formal Math (`efmc` + Lean 4):* [Formal Math Golden Pack](https://datavendor.ai/listings/1f95a11a-b083-4179-b4e3-b73a1d2942be) · [Formal Math Traces](https://datavendor.ai/listings/aed1e6cd-1906-45dd-bd47-68e8657e8aaa)
   - *Zero-Luck Games:* [Upstream](https://datavendor.ai/listings/6928638f-dcce-4f4b-94ce-569fb6264d4e) · [Park It](https://datavendor.ai/listings/862872f3-d36a-4492-8b9b-0cf932c42fac)
-- **Full Machine-Readable Catalog:** [github.com/ICodeService4u/english-for-machines](https://github.com/ICodeService4u/english-for-machines)
+- **Private 4K `Agentic-MME` Worlds, Lean-Verified `efmc` Design Tasks & Bespoke Lab Environments:** DM [@Machinegodx](https://x.com/Machinegodx) on X or open an issue at [github.com/ICodeService4u/english-for-machines](https://github.com/ICodeService4u/english-for-machines).
