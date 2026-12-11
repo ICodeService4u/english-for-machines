@@ -1,7 +1,7 @@
 # Single-GPU Formal Proof RLVR: Verifier-Guided Online GRPO and Zero-Shot Constructive Transfer with Zero LLM Judges
 
 **Technical Report EFM-TR-05** · **English for Machines (Project Shannon)**  
-**Date:** December 10, 2026  
+**Date:** December 10, 2026 *(Audited December 11, 2026)*  
 **Authors:** Michael Spletstoser (`ICodeService4u`) and Brian (`brian1001-work`), English for Machines  
 **Companion Reports:** [EFM-TR-01: Zero Gradient](./01-zero-gradient-at-the-frontier.md) · [EFM-TR-02: 4K Schematics](./02-no-planted-traps-4k-schematics.md) · [EFM-TR-03: Domains Are Dead](./03-domains-are-dead-generalist-reasoning-stack.md)  
 **Artifacts & Reproducibility:** [Catalog & Free Samples](https://github.com/ICodeService4u/english-for-machines) · [PDF Version](./05-single-gpu-formal-proof-rlvr.pdf)
@@ -16,7 +16,7 @@ In **Project Shannon (`EFM-TR-05`)**, we replace the inner RL reward oracle with
 
 1. **Online GRPO pushes strictly past Stage 1 SFT on held-out formal theorems (`Suite A ID`, `80` unseen T1–T2 proofs):** Untrained `Qwen2.5-7B-Instruct` scores **`0 / 80` (`0.0%`, `77` statement-tampered)**. Stage 1 QLoRA SFT reaches **`34 / 80` (`42.5%`)** at Epoch 1 (`checkpoint-25`) and **`54 / 80` (`67.5%`, `0` tampered)** at Epoch 2 (`checkpoint-final-step60`, `14.1 min`). Stage 2 Online GRPO (`checkpoint-grpo-final-opt14`, `14` optimizer updates across `540` `efmc`-scored rollouts on a fresh disjoint `rl_pool_t1_t2`) lifts held-out accuracy by **`+8.75 pp`** to **`61 / 80` (`76.25%`, `0` tampered)**—driving two entire unseen theorem families (`induction_quadratic` and `hidden_monomial_cyclic_cone`) to **`20 / 20` (`100.0%`)**.
 2. **Zero-shot OOD generalization to an unseen constructive task class (`Suite B2 T4`, `60` Sidon & sum-free witness problems):** Trained exclusively on T1–T2 algebraic inequalities and induction—with zero `witness ListInt` or combinatorial set examples in either SFT or GRPO—the 7B model rises from **`0 / 60` (`0.0%`, `60` tampered)** to **`8 / 60` (`13.3%`)** after SFT and **`7 / 60` (`11.7%`)** after GRPO (unlocking a previously unsolved unseen subfamily, `sum_free_interval_k6`). On our honest negative control (**`Suite B T3`**, `60` unseen `by pos_mul` and `by wlog_order` inequalities whose tactic keywords never appear in training), strict pass remains **`0 / 60` (`0.0%`)** across all stages while statement tampering collapses from `60 / 60` to `0–1 / 60`—confirming zero verifier false positives.
-3. **100% soundness under the live Lean 4 kernel (`0 sorryAx`):** Independently auditing every single passing Stage 2 GRPO proof through local `lean.exe` confirms **`68 / 68` (`100.0%`)** (`61 / 61` Suite A ID + `7 / 7` unseen Suite B2 T4 OOD) compile with **`0 sorryAx`** in `44.07 s` (`4` workers), whereas Rust-only `efmc` verifies all `68` proofs sequentially in **`1.775 s` (`26.11 ms/proof` including Python subprocess overhead)**—a ~`99×` end-to-end wall-clock speedup (and `750×` in-process on native Lean 4 suites).
+3. **100% soundness under the live Lean 4 kernel (`0 sorryAx`):** Independently auditing every single passing Stage 2 GRPO proof through local `lean.exe` confirms **`68 / 68` (`100.0%`)** (`61 / 61` Suite A ID + `7 / 7` unseen Suite B2 T4 OOD) compile with **`0 sorryAx`** in `44.07 s` (`4` workers), whereas Rust-only `efmc` verifies all `68` proofs sequentially in **`1.775 s` (`26.10 ms/proof` including Python subprocess overhead)**—a **`24.8×` wall-clock speedup** over 4-worker parallel Lean 4 (**`~99×` per-core / per-proof**, and `750×` in-process on native Lean 4 suites).
 4. **Zero catastrophic forgetting on general mathematical reasoning (`Suite C`, `150` public `MATH-500` problems):** Base `Qwen2.5-7B-Instruct` scores **`102 / 150` (`68.0%`)**, Stage 1 SFT `step-60` scores **`104 / 150` (`69.3%`)**, and Stage 2 Online GRPO `opt-14` holds **`103 / 150` (`68.7%`, `+0.7 pp` above baseline)**.
 
 We also document four concrete post-training engineering diagnostics caught by live trace inspection: an SFT checkpoint entropy ablation (`ckpt-25` vs. `step-60`), a PEFT `disable_adapter()` KL-anchor bug that would have pulled GRPO backward toward the `0%` base model, a `4.6×` optimizer-step speedup from replacing a memorized SFT pool with a disjoint RL pool, and a `MATH-500` system-prompt leakage catch during Stage 0 evaluation.
@@ -25,7 +25,7 @@ We also document four concrete post-training engineering diagnostics caught by l
 
 ## 1. Motivation: Fast Deterministic Oracles as Single-GPU RLVR Infrastructure
 
-In [EFM-TR-01](https://github.com/ICodeService4u/english-for-machines/blob/main/reports/01-zero-gradient-at-the-frontier.md) and [EFM-TR-03](https://github.com/ICodeService4u/english-for-machines/blob/main/reports/03-domains-are-dead-generalist-reasoning-stack.md), we demonstrated that synthetic enterprise record worlds are saturated at the frontier (`0.26%` fail rate across `764` tasks) and that general reasoning improvements transfer uniformly across unrelated domains (`Spearman ρ = 0.96`). The natural next question is whether **clean-room, deterministically verified formal proof environments** can drive real SFT → Online GRPO capability gains—and measurable out-of-distribution (OOD) transfer—on a single commodity GPU without LLM judges, proprietary frontier distillation, or benchmark contamination.
+In [EFM-TR-01](./01-zero-gradient-at-the-frontier.md) and [EFM-TR-03](./03-domains-are-dead-generalist-reasoning-stack.md), we demonstrated that synthetic enterprise record worlds are saturated at the frontier (`0.26%` fail rate across `764` tasks) and that general reasoning improvements transfer uniformly across unrelated domains (`Spearman ρ = 0.89`). The natural next question is whether **clean-room, deterministically verified formal proof environments** can drive real SFT → Online GRPO capability gains—and measurable out-of-distribution (OOD) transfer—on a single commodity GPU without LLM judges, proprietary frontier distillation, or benchmark contamination.
 
 Three practical obstacles normally stall single-GPU formal-math RLVR:
 - **Kernel elaboration latency:** Invoking `lean` on every rollout inside an online GRPO loop dominates wall-clock time unless backed by a CPU cluster.
@@ -78,8 +78,8 @@ All `.efm` tasks are generated procedurally by `shannon/splits.py` and verified 
 |---|---|---:|---:|---:|---:|---:|---:|
 | **Suite A (ID)** | Held-out **T1 + T2** (`80`) | `0/80` (`0.0%`) | `34/80` (`42.5%`) | `54/80` (`67.5%`) | **`61/80` (`76.25%`)** | **`+8.75 pp` (`+7`)** | **`61/61` (`100%`)** |
 | **Suite B (OOD)** | Unseen **T3** (`60`, `pos_mul`/`wlog_order`) | `0/60` (`0.0%`) | `0/60` (`0.0%`) | `0/60` (`0.0%`) | `0/60` (`0.0%`) | `0.0 pp` | — |
-| **Suite B2 (OOD)** | Unseen **T4** (`60`, Sidon/sum-free) | `0/60` (`0.0%`) | `3/60` (`5.0%`) | **`8/60` (`13.3%`)** | `7/60` (`11.7%`) | `-1.6 pp` (`+11.7 pp` vs Base) | **`7/7` (`100%`)** |
-| **Suite C (Control)** | Public `MATH-500` (`150`) | `102/150` (`68.0%`) | `100/150` (`66.7%`) | **`104/150` (`69.3%`)** | **`103/150` (`68.7%`)** | `-0.6 pp` (`+0.7 pp` vs Base) | — |
+| **Suite B2 (OOD)** | Unseen **T4** (`60`, Sidon/sum-free) | `0/60` (`0.0%`) | `3/60` (`5.0%`) | **`8/60` (`13.3%`)** | `7/60` (`11.7%`) | `-1.7 pp` (`+11.7 pp` vs Base) | **`7/7` (`100%`)** |
+| **Suite C (Control)** | Public `MATH-500` (`150`) | `102/150` (`68.0%`) | `100/150` (`66.7%`) | **`104/150` (`69.3%`)** | **`103/150` (`68.7%`)** | `-0.7 pp` (`+0.7 pp` vs Base) | — |
 | **Statement Tampering** | Across all `200` `.efm` eval tasks | `197 / 200` (`98.5%`) | `2 / 200` (`1.0%`) | `3 / 200` (`1.5%`) | `4 / 200` (`2.0%`, **`0/80` ID**) | — | — |
 | **Entropy Gate** | `16` ID tasks × `4` rollouts (`T = 0.8`) | — | `75.0%` active (`43.8%` uniq) | `56.25%` active (`39.1%` uniq) | — | — | — |
 
@@ -112,10 +112,10 @@ To guarantee that our millisecond Rust RL oracle introduced zero soundness bugs 
 
 | Verification Path | Proofs Checked | Passed (`0 sorryAx`) | Wall-Clock Time | Per-Proof Latency |
 |---|---:|---:|---:|---:|
-| **Compiled Rust `efmc v0.3.2`** (`--strict-proven`, sequential via Python subprocess) | `68` | **`68 / 68` (`100.0%`)** | **`1.775 s`** | **`26.11 ms`** *(in-process ~5 ms)* |
+| **Compiled Rust `efmc v0.3.2`** (`--strict-proven`, sequential via Python subprocess) | `68` | **`68 / 68` (`100.0%`)** | **`1.775 s`** | **`26.10 ms`** *(in-process ~5 ms)* |
 | **Live Lean 4 Kernel (`lean.exe`)** (`4` parallel workers, zero `sorryAx`) | `68` | **`68 / 68` (`100.0%`)** | `44.07 s` *(~`176 s` single-thread)* | `~2,590 ms` |
 
-Result: **`68 / 68` (`100.0%`)** agreement between `efmc` and Lean 4 (`0` false positives, `0` sorry axioms), with a **`~99×` end-to-end speedup** even including Python subprocess spawn overhead on Windows (and `750×` in-process on native multi-theorem Lean 4 suites).
+Result: **`68 / 68` (`100.0%`)** agreement between `efmc` and Lean 4 (`0` false positives, `0` sorry axioms), delivering a **`24.8×` wall-clock speedup** over 4-worker parallel Lean 4 (**`~99×` per-core / per-proof** even including Python subprocess spawn overhead on Windows, and `750×` in-process on native multi-theorem Lean 4 suites).
 
 ---
 

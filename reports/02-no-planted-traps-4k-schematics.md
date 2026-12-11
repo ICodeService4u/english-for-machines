@@ -1,7 +1,7 @@
 # No Planted Traps: Mapping Where Frontier Multimodal VLMs Still Fail on Deterministic 4K Engineering Schematics
 
 **Technical Report EFM-TR-02** · **English for Machines**  
-**Date:** December 8, 2026  
+**Date:** December 8, 2026 *(Audited December 11, 2026)*  
 **Authors:** Michael Spletstoser (`ICodeService4u`) and Brian (`brian1001-work`), English for Machines  
 **Companion Report:** [EFM-TR-01: Zero Gradient at the Frontier](./01-zero-gradient-at-the-frontier.md)  
 **Artifacts & Reproducibility:** [Catalog & Free Samples](https://github.com/ICodeService4u/english-for-machines) · [PDF Version](./02-no-planted-traps-4k-schematics.pdf)
@@ -101,14 +101,14 @@ Why? Because frontier VLMs have largely mastered multi-step symbolic synthesis, 
 
 ### 3.3 Key Finding 2: Banded RLVR Scaling Across the Full Model Ladder (`60/60` `eng_blueprints_v1`)
 
-Across all `60/60` tasks (`20` complete seeds × `3` rungs across `4` worlds — structured commercially as a consolidated **`57`-task Exclusive All-in-One Pack** of `19` seeds plus the **`nav1_s02` 3-rung public demo** `NAV-104/105/106`; `20/20` passing T3 traces verified `reward_hacking = PASSED` across 5 HUD QA batches):
+Across all `60/60` tasks (`20` complete seeds × `3` rungs across `4` worlds — structured commercially as a consolidated **`57`-task Exclusive All-in-One Pack** of `19` seeds plus the **`nav1_s02` 3-rung public demo** `NAV-104/105/106`; `20/20` audited passing traces—all `18` passing T3 traces plus `2` Pass-2 T2 traces—verified `reward_hacking = PASSED` across `5` passing-trace QA runs + `8ddfc6a3`):
 
 | Rung & Scope | Model | HUD Job(s) | Strict `1.000` | `r_final = 1.0` | Non-Zero Partial (`> 0`) | Mean Reward |
 |---|---|---|---:|---:|---:|---:|
 | `T1` (`20` all) | `qwen/qwen3.6-plus` (Open-Weight VLM) | `4429f23a` | `0/20` (`0.0%`) | — | **`11/20` (`55.0%`)** | `0.0581` |
 | `T1` (`20` all) | `claude-haiku-5-5` (Proprietary Small) | `98c91f55` | `5/20` (`25.0%`) | `13/20` (`65.0%`) | **`19/20` (`95.0%`)** | `0.5666` |
 | `T2` (`20` all / `19` excl. demo) | `gemini-4-neon` (Frontier) | `b77716b0`, `36769272` | `10/20` (`50.0%`) / `10/19` (`52.6%`) | `16/20` (`80.0%`) / `16/19` (`84.2%`) | `20/20` (`100%`) | `0.7569` / `0.7770` |
-| `T3` (`20` all / `19` excl. demo) | `gemini-4-neon` (Frontier) | 10 v26 T3 jobs | `13/20` (`65.0%`) / `13/19` (`68.4%`) | `17/20` (`85.0%`) / `16/19` (`84.2%`) | `20/20` (`100%`) | `0.8226` / `0.8280` |
+| `T3` (`20` all / `19` excl. demo) | `gemini-4-neon` (Frontier) | 9 v26 T3 Pass-1 jobs (+ 2 Pass-2) | `13/20` (`65.0%`) / `13/19` (`68.4%`) | `17/20` (`85.0%`) / `16/19` (`84.2%`) | `20/20` (`100%`) | `0.8226` / `0.8280` |
 
 Two lessons stand out for RLVR curriculum designers:
 - **Hard-guarded partial credit eliminates the open-weight cold-start cliff:** Under binary `0/1` grading, `Qwen 3.6 Plus` receives **`0 / 20` (`0.0%`)** reward on `T1` (pure zero gradient). Under `mme-grader`'s hard-guarded partial rubric, `Qwen 3.6 Plus` earns valid, grounded partial signal on **`11 / 20` (`55.0%`)** of full `T1` tasks—while `0` ungrounded guesses or hedged answers pass the hard `0.0` guard.
