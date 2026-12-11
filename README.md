@@ -15,6 +15,7 @@ Every environment ships as a Docker-packaged MCP runtime with a deterministic co
 - **Technical Reports:** [EFM-TR-01: Zero Gradient](./reports/01-zero-gradient-at-the-frontier.md) ([PDF](./reports/01-zero-gradient-at-the-frontier.pdf)) · [EFM-TR-02: 4K Schematics](./reports/02-no-planted-traps-4k-schematics.md) ([PDF](./reports/02-no-planted-traps-4k-schematics.pdf)) · [EFM-TR-03: Domains Are Dead](./reports/03-domains-are-dead-generalist-reasoning-stack.md) ([PDF](./reports/03-domains-are-dead-generalist-reasoning-stack.pdf)) · [EFM-TR-05: Single-GPU Formal Proof RLVR](./reports/05-single-gpu-formal-proof-rlvr.md) ([PDF](./reports/05-single-gpu-formal-proof-rlvr.pdf))
 - **YouTube Technical Series:** [@english_for_machines](https://www.youtube.com/@english_for_machines) (14 deep-dive episodes + 24 Shorts)
 - **Machine-Readable Catalog (for buyer agents):** [llms.txt](./llms.txt) | [catalog.json](./catalog.json)
+- **MME Grader 0.3.2 Plain-English Guide (Dark Mode PDF):** [mme-grader-plain-english-guide.pdf](./reports/mme-grader-plain-english-guide.pdf) — how our compiled Rust 4K multimodal & engineering constraint verifier blocks shortcuts with zero LLM judges
 - **Engineering Reference:** [ARCHITECTURE.md](./ARCHITECTURE.md)
 - **Private 4K `Agentic-MME` Worlds, Lean-Verified `efmc` Design Tasks & Bespoke Lab Environments:** DM [@Machinegodx](https://x.com/Machinegodx) on X, open an issue on this repository, or submit an offer directly on any [DataVendor](https://datavendor.ai) listing
 
