@@ -11,7 +11,10 @@
 
 Every environment ships as a Docker-packaged MCP runtime with a deterministic code verifier (**standalone compiled Rust** or **Lean 4 formal kernel**, with **0 LLM judges**) and a **runnable free sample** on [DataVendor](https://datavendor.ai) so teams can run the grader locally before buying.
 
-- **Open-Source Benchmarks (`627` Records Tasks) & Zero-Dep Rust Verifier:** [Harbor Hub (`icodeservice4u`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-records) + full Rust source in [`verifiers/factory_core/`](./verifiers/factory_core/) — all 9 synthetic worlds (Golden ladders + all 39 Small/Mid/Frontier fails), zero external crates, zero LLM judges
+- **Open-Source Benchmarks (Harbor Hub + Kaggle Benchmarks, 0 LLM Judges):**
+  - **Enterprise & Science Records (`627` Tasks):** [Harbor Hub (`icodeservice4u/efm-records`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-records) + zero-dep Rust verifier in [`verifiers/factory_core/`](./verifiers/factory_core/)
+  - **Formal Math v0.1 (`45` Lean 4 Obligations, Rust `efmc 0.3.2`):** [Harbor Hub (`icodeservice4u/efm-formal-math-v01`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-formal-math-v01) · [Kaggle Benchmark Leaderboard](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-formal-math-v0-1) · [Kaggle Dataset (Usability 10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-formal-math-v0-1-45-lean-4-obligations)
+  - **Zero-Judge Engineering Audits (`BSP3-0101`, 3D+2D Nuclear Seismic Clearance):** [Harbor Hub (`icodeservice4u/efm-zero-judge-engineering-audits`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-zero-judge-engineering-audits) · [Kaggle Benchmark Leaderboard](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-zero-judge-engineering-audits) · [Kaggle Dataset (Usability 10.0)](https://www.kaggle.com/datasets/michaelspletstoser/bsp3-0101-nuclear-3d-2d-seismic-clearance)
 - **Technical Reports:** [EFM-TR-01: Zero Gradient](./reports/01-zero-gradient-at-the-frontier.md) ([PDF](./reports/01-zero-gradient-at-the-frontier.pdf)) · [EFM-TR-02: 4K Schematics](./reports/02-no-planted-traps-4k-schematics.md) ([PDF](./reports/02-no-planted-traps-4k-schematics.pdf)) · [EFM-TR-03: Domains Are Dead](./reports/03-domains-are-dead-generalist-reasoning-stack.md) ([PDF](./reports/03-domains-are-dead-generalist-reasoning-stack.pdf)) · [EFM-TR-05: Single-GPU Formal Proof RLVR](./reports/05-single-gpu-formal-proof-rlvr.md) ([PDF](./reports/05-single-gpu-formal-proof-rlvr.pdf))
 - **YouTube Technical Series:** [@english_for_machines](https://www.youtube.com/@english_for_machines) (14 deep-dive episodes + 24 Shorts)
 - **Machine-Readable Catalog (for buyer agents):** [llms.txt](./llms.txt) | [catalog.json](./catalog.json)
@@ -38,7 +41,8 @@ Every environment ships as a Docker-packaged MCP runtime with a deterministic co
 | Family | Scale & Verification | Highlights | Start Here (Free Sample) |
 |---|---|---|---|
 | **Zero-Luck Adversarial Text Games** | `100,500` procedural seeds (`Upstream`) + `10` kinematic tiers (`Park It`) | Exact minimax oracle, `66` shortcut bots blocked at `0.0%`, reference solver `500/500`, compiled Rust engine | [Upstream](https://datavendor.ai/listings/6928638f-dcce-4f4b-94ce-569fb6264d4e) / [Park It](https://datavendor.ai/listings/862872f3-d36a-4492-8b9b-0cf932c42fac) |
-| **Formal Math (Lean 4 + Rust Checker)** | `40` Golden Lean 4 obligations + `39` verified proof traces (`17` DPO pairs) | Cleanroom proof language checks 6-proof suite in `31 ms` vs `23.8 s` (`750x` faster), compiles zero-sorry to Lean 4 | [Formal Math Pack](https://datavendor.ai/listings/1f95a11a-b083-4179-b4e3-b73a1d2942be) / [Math Traces](https://datavendor.ai/listings/aed1e6cd-1906-45dd-bd47-68e8657e8aaa) |
+| **Formal Math v0.1 *(Open Source — Lean 4 + Rust `efmc 0.3.2`)*** | `45` Lean 4 obligations (`S01`–`S05`, Tiers 1–5; `45/45` cloud oracle `1.000`, `nop` `0.000`) | Cleanroom `.efm` proof language checks in `31 ms`, compiles zero-sorry to Lean 4 `v4.36.0`; retired from paid catalog and open-sourced | [Harbor Hub](https://hub.harborframework.com/datasets/icodeservice4u/efm-formal-math-v01) · [Kaggle Benchmark](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-formal-math-v0-1) · [Kaggle Dataset](https://www.kaggle.com/datasets/michaelspletstoser/efm-formal-math-v0-1-45-lean-4-obligations) |
+| **Zero-Judge 3D+2D Engineering Audits *(Open Source)*** | `BSP3-0101` nuclear auxiliary gallery 3D cutaway + 2D blueprint + deterministic `efm-ir-kernel` Rust proof verifier | `19`-model Kaggle leaderboard (`10/19` pass, `9/19` fail), `0` LLM judges, `0/350` exploit bypasses | [Kaggle Benchmark](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-zero-judge-engineering-audits) · [Harbor Hub](https://hub.harborframework.com/datasets/icodeservice4u/efm-zero-judge-engineering-audits) |
 | **4K Multimodal VLM Tool Use** | Post-v9.5 Exclusive Frontier (`2` `0/2` Neon fails + free Neon-fail sample `MME_082`) & Mid (`3` `0/2` Flash fails + free `MME_077` sample) | 4–5 sheet archival schematics, standalone compiled Rust grader (`mme-grader 0.1.0`, `--locked`, `0` LLM judges), calibrated Gemini 4 Neon & 3.8 Flash fails | [Frontier Pack (Free Neon-Fail Sample)](https://datavendor.ai/listings/9839fc60-29c7-43a2-9b0f-920457b6c147) / [Mid Pack (Flash Fails)](https://datavendor.ai/listings/d42569e8-771a-4558-a23e-faff9f7c384b) |
 | **Enterprise & Science Synthetic Companies *(Open Source)*** | `627` QA-certified tasks (`588` Golden + `39` Small/Mid/Frontier fails) across `9` invented companies | Up to `362` cross-linked files + `4` stateful simulated apps, compiled Rust grader (`factory_core`), `37.1%` open-weight headroom | [Harbor Hub (`icodeservice4u`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-records) |
 | **Verified MIT DeepSeek Agent Traces** | `700` code-verified passing SFT traces + `154` DPO pairs (`1,000` graded runs) | Strictly separate SKU from open-source tasks; 100% permissively licensed MIT DeepSeek provenance on zero-PII synthetic worlds | [All-Domains Traces](https://datavendor.ai/listings/416f5a24-a36f-4f40-83c4-f7c1505ae3d8) / [Cross-Domain Sampler](https://datavendor.ai/listings/fe9e3889-242b-4e97-945c-1337c37ff731) |
@@ -64,9 +68,9 @@ All **627 QA-certified Enterprise & Science Records tasks** from [EFM-TR-01](./r
 
 ---
 
-## Live DataVendor Catalog (15 Paid Listings)
+## Live DataVendor Catalog (13 Paid Listings)
 
-Every paid listing accepts offers on DataVendor and includes a **free sample containing the deterministic grader**. Exclusive packs are sold once and removed from every hosted platform within 30 days of sale. Task packs contain **0 model traces**; Agent Traces are sold separately with clean MIT open-weight provenance.
+Every paid listing accepts offers on DataVendor and includes a **free sample containing the deterministic grader**. Exclusive packs are sold once and removed from every hosted platform within 30 days of sale. Task packs contain **0 model traces**; Agent Traces are sold separately with clean MIT open-weight provenance. *(Note: the legacy `.efm` v0.3.2 Formal Math listings were retired on 2026-12-12 and open-sourced on Harbor Hub + Kaggle Benchmarks.)*
 
 ### Exclusive Environments (Sold Once)
 
@@ -82,12 +86,6 @@ Every paid listing accepts offers on DataVendor and includes a **free sample con
 | **Frontier** | **VLM (4K)** | **2** | **Gemini 4 Neon `0/2` pass on `MME_083` & `MME_084` (`0/4` total; Rust grader, 8/8 HUD QA; free runnable Neon-fail sample `MME_082`)** | **`$40,000`** | [Try Neon-Fail Sample](https://datavendor.ai/listings/9839fc60-29c7-43a2-9b0f-920457b6c147) |
 | **Mid** | **VLM (4K)** | **3** | **Gemini 3.8 Flash `0/2` pass on all 3; Gemini 4 Neon passes all (Rust grader, 8/8 HUD QA)** | **`$15,000`** | [Try Sample](https://datavendor.ai/listings/d42569e8-771a-4558-a23e-faff9f7c384b) |
 
-### Formal Math Golden Task Pack (Non-Exclusive, Lean 4 + Rust `efmc`)
-
-| Listing | Tasks | List Price | Free Sample |
-|---|---:|---:|---|
-| Formal Math Golden Task Pack (Lean 4) | 40 | `$40,000` | [Try Sample](https://datavendor.ai/listings/1f95a11a-b083-4179-b4e3-b73a1d2942be) |
-
 ### Verified Agent Traces (MIT DeepSeek Provenance, For Offline SFT & DPO)
 
 | Listing | Verified Passes | Graded Runs | DPO Pairs | List Price | Free Sample |
@@ -101,7 +99,6 @@ Every paid listing accepts offers on DataVendor and includes a **free sample con
 | Cross-Domain Agent Traces Sampler | 70 | 124 | 54 | `$3,500` | [Try Sample](https://datavendor.ai/listings/fe9e3889-242b-4e97-945c-1337c37ff731) |
 | Security Firm Agent Traces | 70 | 112 | 18 | `$3,500` | [Try Sample](https://datavendor.ai/listings/b537d19d-3783-47af-92d0-8f6b98f2f989) |
 | Finance Firm Agent Traces | 61 | 104 | 17 | `$3,050` | [Try Sample](https://datavendor.ai/listings/cedb2035-d7a9-435b-bd24-b97672727748) |
-| **Formal Math Agent Traces (Lean 4)** | 39 | 80 | 17 | `$1,950` | [Try Sample](https://datavendor.ai/listings/aed1e6cd-1906-45dd-bd47-68e8657e8aaa) |
 
 ---
 
