@@ -1,0 +1,18 @@
+[package]
+name = "factory_core"
+version = "0.1.0"
+edition = "2021"
+publish = false
+build = false
+description = "The core of the task factory. ops/aqc_patch2.md is its spec."
+
+[lib]
+name = "factory_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "factory_core"
+path = "src/main.rs"
+
+# No dependencies yet. DEPENDENCIES.md lists each crate the lockfile may hold, and tests/dependencies.rs checks it.
+[dependencies]
