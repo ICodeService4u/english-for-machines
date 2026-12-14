@@ -28,4 +28,4 @@ cargo build --release --locked --target x86_64-unknown-linux-musl
 
 ## License
 
-Licensed under the same license as this repository ([`LICENSE`](../../LICENSE)). Copy it, fork it, and stop using LLM judges on deterministic tasks.
+Licensed under the **Apache License 2.0** ([`LICENSE`](./LICENSE)), matching the Kaggle `efm-records` distribution. Copy it, fork it, and stop using LLM judges on deterministic tasks.
