@@ -35,7 +35,7 @@ An effective frontier benchmark substrate must invert that geometry:
 
 ## 2. Synthetic Schematic Architecture & Compiled Rust Verification
 
-All tasks in this study belong to `ICodeService4u/Agentic-MME` and were generated from original clean-IP procedural CAD, cyanotype, Gerber, civil topography, and archival scan renderers (zero real blueprints, zero copyrighted sheets, zero EXIF metadata).
+All tasks in this study belong to our Agentic-MME benchmark suite and were generated from original clean-IP procedural CAD, cyanotype, Gerber, civil topography, and archival scan renderers (zero real blueprints, zero copyrighted sheets, zero EXIF metadata).
 
 ### 2.1 High-Resolution Drawing Corpus & MCP Tool Surface
 Agents interact with hermetic Docker-packaged HUD MCP environments (`--auto-respond`, `reasoning_effort=high`, `max_tokens=64000`, `max_steps=100` on v9.5 and `max_steps=200` on `eng_blueprints_v1`):

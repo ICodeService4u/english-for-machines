@@ -143,7 +143,7 @@ The **entire study**—Stage 0 Base eval (`350` tasks), Stage 1 QLoRA SFT (`60` 
 
 ## Appendix: Locked Artifact & Checkpoint Provenance
 
-Every number in this report maps to an immutable local trace file and SHA-256 adapter weight digest recorded in our research manifest (`results/checkpoints_manifest.json` in `ICodeService4u/shannon`):
+Every number in this report maps to an immutable local trace file and SHA-256 adapter weight digest recorded in our internal research manifest (available for institutional verification on request):
 
 | Artifact / Checkpoint | Step / Scope | SHA-256 Digest (`adapter_model.safetensors`) |
 |---|---|---|
