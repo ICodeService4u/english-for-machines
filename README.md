@@ -57,6 +57,7 @@ Every environment ships as a Docker-packaged MCP runtime with a deterministic co
 | **Cyber Protocol v0.1 *(Open Source — Defensive Lean 4 + Rust `efmc 0.3.2`)*** | `23` defensive protocol proofs (`104` Lean 4 sub-obligations across `S01`–`S03`; `23/23` cloud oracle `1.000`, `nop` `0.000`) | 100% defensive, refusal-free formal safety proofs across rate-limiters/DoS, BFT quorum slashing (incl. skew-transformed non-SOS sextics), IAM trust lattices, and anti-jamming MINLP schedules | [Harbor Hub](https://hub.harborframework.com/datasets/icodeservice4u/efm-cyber-protocol-bin-v1) · [Kaggle Benchmark](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-cyber-protocol-v0-1) · [Kaggle Dataset](https://www.kaggle.com/datasets/michaelspletstoser/efm-cyber-protocol-v0-1-23-lean-4-safety-proofs) |
 | **Zero-Judge 3D+2D Engineering Audits *(Open Source)*** | `BSP3-0101` nuclear auxiliary gallery 3D cutaway + 2D blueprint + deterministic `efm-ir-kernel` Rust proof verifier | `19`-model Kaggle leaderboard (`10/19` pass, `9/19` fail), `0` LLM judges, `0/350` exploit bypasses | [Kaggle Benchmark](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-zero-judge-engineering-audits) · [Harbor Hub](https://hub.harborframework.com/datasets/icodeservice4u/efm-engineering-audits-v1) |
 | **4K Multimodal VLM Tool Use** | Post-v9.5 Exclusive Frontier (`2` `0/2` Neon fails + free Neon-fail sample `MME_082`) | 4–5 sheet archival schematics, standalone compiled Rust grader (`mme-grader 0.1.0`, `--locked`, `0` LLM judges), calibrated Gemini 4 Neon & 3.8 Flash fails | [Frontier Pack (Free Neon-Fail Sample)](https://datavendor.ai/listings/9839fc60-29c7-43a2-9b0f-920457b6c147) |
+| **Exclusive Formal Science Frontier Packs** | `10` exclusive Gemini 4 Neon fails (`4` Mathlib 4 `M14`–`M17`, `4` `CBRN-Zero` Chemistry `C11`/`C12`/`C16`/`C19`, `2` Physics & Astro `PH09`/`AS10`) | Isolated Lean `v4.35`/`v4.36` + Leaner `0.7.0` / compiled Rust `efmc 0.4.0` kernel verifiers (`0` LLM judges, `0 sorryAx`), `10/10` oracle `1.000`, `0/10` nop, `0` verifier FNs | [Mathlib 4](https://datavendor.ai/listings/ffb70037-b5b0-496f-97aa-3ee561dd24a8) · [Chemistry](https://datavendor.ai/listings/d405c368-370f-4f50-bc55-cdd4abc504b6) · [Physics & Astro](https://datavendor.ai/listings/ea7e024a-71ee-4393-98ca-8dbb931c2415) |
 | **Enterprise & Science Synthetic Companies *(Open Source)*** | `627` QA-certified tasks (`588` Golden + `39` Small/Mid/Frontier fails) across `9` invented companies | Up to `362` cross-linked files + `4` stateful simulated apps, compiled Rust grader (`factory_core`), `37.1%` open-weight headroom | [Harbor Hub (`icodeservice4u`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-records) |
 | **Verified MIT DeepSeek Agent Traces** | `700` code-verified passing SFT traces + `154` DPO pairs (`1,000` graded runs) | Strictly separate SKU from open-source tasks; 100% permissively licensed MIT DeepSeek provenance on zero-PII synthetic worlds | [All-Domains Traces](https://datavendor.ai/listings/416f5a24-a36f-4f40-83c4-f7c1505ae3d8) / [Cross-Domain Sampler](https://datavendor.ai/listings/fe9e3889-242b-4e97-945c-1337c37ff731) |
 
@@ -81,9 +82,18 @@ All **627 QA-certified Enterprise & Science Records tasks** from [EFM-TR-01](./r
 
 ---
 
-## Live DataVendor Catalog (12 Paid Listings)
+## Live DataVendor Catalog (15 Paid Listings)
 
 Every paid listing accepts offers on DataVendor and includes a **free sample containing the deterministic grader**. Exclusive packs are sold once and removed from every hosted platform within 30 days of sale. Task packs contain **0 model traces**; Agent Traces are sold separately with clean MIT open-weight provenance. *(Note: the legacy `.efm` v0.3.2 Formal Math listings were retired on 2026-12-12 and open-sourced on Harbor Hub + Kaggle Benchmarks.)*
+
+### Exclusive Frontier Fail Packs (Sold Once, Zero Model Traces)
+
+| Tier | Domain | Tasks | Measured Failure Calibration | List Price | Free Sample |
+|---|---|---:|---|---:|---|
+| **Frontier** | **Mathlib 4 (Lean 4)** | **4** | **Gemini 4 Neon `0/4` pass on `M14`–`M17` (`45m` Vertex AI; Lean `v4.35.0` + Mathlib 4 + Leaner `0.7.0`, `4/4` oracle `1.000`, `0/4` nop, `0` verifier FNs; free runnable `M01` sample)** | **`$80,000`** | [Try M01 Sample](https://datavendor.ai/listings/ffb70037-b5b0-496f-97aa-3ee561dd24a8) |
+| **Frontier** | **Chemistry Theory (`CBRN-Zero`)** | **4** | **Gemini 4 Neon `0/4` pass on `C11`, `C12`, `C16`, `C19` (`45m` Vertex AI; compiled Rust `efmc 0.4.0` + Lean `v4.36.0`, `4/4` oracle `1.000`, `0/4` nop, 100% CBRN-safe pure math; free runnable `C01` sample)** | **`$80,000`** | [Try C01 Sample](https://datavendor.ai/listings/d405c368-370f-4f50-bc55-cdd4abc504b6) |
+| **Frontier** | **Physics & Astrophysics** | **2** | **Gemini 4 Neon `0/2` pass on `PH09`, `AS10` (`30m` Harbor Cloud; compiled Rust `efmc 0.4.0` + Lean `v4.36.0`, `2/2` oracle `1.000`, `0/2` nop, exact SI/astro units; free runnable `PH01` sample)** | **`$40,000`** | [Try PH01 Sample](https://datavendor.ai/listings/ea7e024a-71ee-4393-98ca-8dbb931c2415) |
+| **Frontier** | **VLM (4K)** | **2** | **Gemini 4 Neon `0/2` pass on `MME_083` & `MME_084` (`0/4` total; Rust grader, 8/8 HUD QA; free runnable Neon-fail sample `MME_082`)** | **`$40,000`** | [Try Neon-Fail Sample](https://datavendor.ai/listings/9839fc60-29c7-43a2-9b0f-920457b6c147) |
 
 ### Exclusive Environments (Sold Once)
 
@@ -91,12 +101,6 @@ Every paid listing accepts offers on DataVendor and includes a **free sample con
 |---|---|---|---|
 | **Upstream, Exclusive: Fault-Finding Game** | `100,500` seeds, adversarial minimax, `0/5` Sonnet 5.5, `3/5` Opus 5.5 | `$250,000` | [Try Sample](https://datavendor.ai/listings/6928638f-dcce-4f4b-94ce-569fb6264d4e) |
 | **Park It, Exclusive: Kinematic Parking Game** | `2` tasks, `10` tiers, `10,500` seeds, `0/12` Haiku, `2/12` Sonnet, `7/12` Opus | `$150,000` | [Try Sample](https://datavendor.ai/listings/862872f3-d36a-4492-8b9b-0cf932c42fac) |
-
-### Exclusive 4K Multimodal VLM Fail Packs (Sold Once, Zero Model Traces)
-
-| Tier | Domain | Tasks | Measured Failure Calibration | List Price | Free Sample |
-|---|---|---:|---|---:|---|
-| **Frontier** | **VLM (4K)** | **2** | **Gemini 4 Neon `0/2` pass on `MME_083` & `MME_084` (`0/4` total; Rust grader, 8/8 HUD QA; free runnable Neon-fail sample `MME_082`)** | **`$40,000`** | [Try Neon-Fail Sample](https://datavendor.ai/listings/9839fc60-29c7-43a2-9b0f-920457b6c147) |
 
 ### Verified Agent Traces (MIT DeepSeek Provenance, For Offline SFT & DPO)
 
