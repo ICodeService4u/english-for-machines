@@ -7,27 +7,27 @@
 >
 > — English for Machines
 
-**Code-graded RL environments and verified agent traces for reinforcement learning with verifiable rewards (RLVR), offline SFT/DPO, and deterministic AI agent evaluation.**
+## Be the tide. Raise all intelligence.
 
-Every environment ships as a Docker-packaged MCP runtime with a deterministic code verifier (**standalone compiled Rust** or **Lean 4 formal kernel**, with **0 LLM judges**) and a **runnable free sample** on [DataVendor](https://datavendor.ai) so teams can run the grader locally before buying.
+**Frontier data is dead. English for Machines is an independent open-frontier RLVR and deterministic verifier engineering lab.**
 
-- **Open-Source Benchmarks (Harbor Hub + Kaggle Benchmarks, 9 Suites / `782` Tasks, 0 LLM Judges):**
-  - **EFM Mathlib-Leaner v0.1 (`10` Full Mathlib 4 + Leaner `0.7.0` Proof Tasks, `M01`–`M10`, 0 `sorryAx`):** [Harbor Hub (`icodeservice4u/efm-mathlib-leaner-bin-v1`)](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-mathlib-leaner-bin-v1/latest/readme) · [Kaggle Dataset](https://www.kaggle.com/datasets/michaelspletstoser/efm-mathlib-leaner-v01) · [Quickstart Notebook](https://www.kaggle.com/code/michaelspletstoser/efm-mathlib-leaner-v0-1-quickstart-explorer)
-  - **EFM Chem-Theory v0.1 (`10` Pure Mathematical Theoretical Chemistry Proofs, `C01`–`C10`, `CBRN-Zero`, Lean 4 + Rust `efmc 0.3.2`):** [Harbor Hub (`icodeservice4u/efm-chem-theory-bin-v1`)](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-chem-theory-bin-v1/latest/readme) · [Kaggle Dataset](https://www.kaggle.com/datasets/michaelspletstoser/efm-chem-theory-v01) · [Quickstart Notebook](https://www.kaggle.com/code/michaelspletstoser/efm-chem-theory-v0-1-quickstart-explorer)
-  - **Formal Math v0.3 (`20` Frontier Lean 4 Obligations, `P01`–`P20`, Rust `efmc 0.3.2`):** [Harbor Hub (`icodeservice4u/efm-formal-math-bin-v3`)](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-formal-math-bin-v3/latest/readme) · [Kaggle Dataset](https://www.kaggle.com/datasets/michaelspletstoser/efm-formal-math-v03) · [Quickstart Notebook](https://www.kaggle.com/code/michaelspletstoser/efm-formal-math-v0-3-quickstart-explorer)
+We build open-frontier reinforcement learning with verifiable rewards (RLVR), standalone compiled **Rust** and **Lean 4** verifiers (**`0` LLM judges**, **`$0.00` per-rollout judge API cost**, **`0` external LLM API calls** in clean-room procedural synthesis, **`0` closed-model teacher distillation**), and sovereign open-weight post-training infrastructure that raises the floor for open weights and independent labs.
+
+- **Open-Source Benchmark Commons (Harbor Hub + Kaggle Benchmarks, `9` Suites / `782` Verified Tasks, `9/9` Kaggle Usability `10.0`, `5` Live Kaggle Benchmarks, `0` LLM Judges):**
+  - **EFM Mathlib-Leaner v0.1 (`10` Full Mathlib 4 + Leaner `0.7.0` Proof Tasks, `M01`–`M10`, `0` `sorryAx`):** [Harbor Hub (`icodeservice4u/efm-mathlib-leaner-bin-v1`)](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-mathlib-leaner-bin-v1/latest/readme) · [Kaggle Dataset (Usability 10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-mathlib-leaner-v01) · [Quickstart Notebook](https://www.kaggle.com/code/michaelspletstoser/efm-mathlib-leaner-v0-1-quickstart-explorer)
+  - **EFM Chem-Theory v0.1 (`10` Pure Mathematical Theoretical Chemistry Proofs, `C01`–`C10`, `CBRN-Zero`, Lean 4 + Rust `efmc 0.3.2`):** [Harbor Hub (`icodeservice4u/efm-chem-theory-bin-v1`)](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-chem-theory-bin-v1/latest/readme) · [Kaggle Dataset (Usability 10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-chem-theory-v01) · [Quickstart Notebook](https://www.kaggle.com/code/michaelspletstoser/efm-chem-theory-v0-1-quickstart-explorer)
+  - **Formal Math v0.3 (`20` Frontier Lean 4 Obligations, `P01`–`P20`, Rust `efmc 0.3.2`):** [Harbor Hub (`icodeservice4u/efm-formal-math-bin-v3`)](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-formal-math-bin-v3/latest/readme) · [Kaggle Dataset (Usability 10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-formal-math-v03) · [Quickstart Notebook](https://www.kaggle.com/code/michaelspletstoser/efm-formal-math-v0-3-quickstart-explorer)
   - **EFM-IR v0.1: Proof-Carrying Prose (`26` Zero-Judge Regulatory & Safety Audits, Rust `efm-ir` `<0.15 ms`, `0/364` shortcut bypasses):** [Harbor Hub (`icodeservice4u/efm-prose-audits-v1`)](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-prose-audits-v1/latest/readme) · [Kaggle Benchmark Leaderboard](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-ir-v0-1-proof-carrying-prose) · [Kaggle Dataset (Usability 10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-ir-v01-proof-carrying-prose)
   - **Enterprise & Science Records (`627` Tasks):** [Harbor Hub (`icodeservice4u/efm-records`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-records) · [Kaggle Dataset (Usability 10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-records) + zero-dep Rust verifier in [`verifiers/factory_core/`](./verifiers/factory_core/)
   - **Formal Math v0.1 (`45` Lean 4 Obligations, Rust `efmc 0.3.2`):** [Harbor Hub (`icodeservice4u/efm-formal-math-bin-v1`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-formal-math-bin-v1) · [Kaggle Benchmark Leaderboard](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-formal-math-v0-1) · [Kaggle Dataset (Usability 10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-formal-math-v0-1-45-lean-4-obligations)
   - **Formal Math v0.2 (`20` Frontier Lean 4 Obligations, `S06`–`S07`, Rust `efmc 0.3.2`):** [Harbor Hub (`icodeservice4u/efm-formal-math-bin-v2`)](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-formal-math-bin-v2/latest/readme) · [Kaggle Benchmark Leaderboard](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-formal-math-v0-2) · [Kaggle Dataset (Usability 10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-formal-math-v0-2-20-frontier-lean-4-proofs)
   - **Cyber Protocol v0.1 (`23` Defensive Lean 4 Safety Proofs, Rust `efmc 0.3.2`):** [Harbor Hub (`icodeservice4u/efm-cyber-protocol-bin-v1`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-cyber-protocol-bin-v1) · [Kaggle Benchmark Leaderboard](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-cyber-protocol-v0-1) · [Kaggle Dataset (Usability 10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-cyber-protocol-v0-1-23-lean-4-safety-proofs)
   - **Zero-Judge Engineering Audits (`BSP3-0101`, 3D+2D Nuclear Seismic Clearance):** [Harbor Hub (`icodeservice4u/efm-engineering-audits-v1`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-engineering-audits-v1) · [Kaggle Benchmark Leaderboard](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-zero-judge-engineering-audits) · [Kaggle Dataset (Usability 10.0)](https://www.kaggle.com/datasets/michaelspletstoser/bsp3-0101-nuclear-3d-2d-seismic-clearance)
-- **Technical Reports:** [EFM-TR-01: Zero Gradient](./reports/01-zero-gradient-at-the-frontier.md) ([PDF](./reports/01-zero-gradient-at-the-frontier.pdf)) · [EFM-TR-02: 4K Schematics](./reports/02-no-planted-traps-4k-schematics.md) ([PDF](./reports/02-no-planted-traps-4k-schematics.pdf)) · [EFM-TR-03: Domains Are Dead](./reports/03-domains-are-dead-generalist-reasoning-stack.md) ([PDF](./reports/03-domains-are-dead-generalist-reasoning-stack.pdf)) · [EFM-TR-04: Project Laura](./reports/04-project-laura-vision-tower-lora-disentanglement.md) ([PDF](./reports/04-project-laura-vision-tower-lora-disentanglement.pdf)) · [EFM-TR-05: Single-GPU Formal Proof RLVR](./reports/05-single-gpu-formal-proof-rlvr.md) ([PDF](./reports/05-single-gpu-formal-proof-rlvr.pdf)) · [EFM-TR-06: Procedural Grading (PDF)](./reports/06-procedural-grading-study.pdf)
-- **Position paper** — [Who Defines the Reward?](./reports/who-defines-the-reward.pdf) by Brian Kam (PDF, December 2026)
-- **YouTube Technical Series:** [@english_for_machines](https://www.youtube.com/@english_for_machines) (18 deep-dive episodes + 31 Shorts)
-- **Machine-Readable Catalog (for buyer agents):** [llms.txt](./llms.txt) | [catalog.json](./catalog.json)
+- **Empirical Technical Reports (`6` Reports):** [EFM-TR-01: Zero Gradient](./reports/01-zero-gradient-at-the-frontier.md) ([PDF](./reports/01-zero-gradient-at-the-frontier.pdf)) · [EFM-TR-02: 4K Schematics](./reports/02-no-planted-traps-4k-schematics.md) ([PDF](./reports/02-no-planted-traps-4k-schematics.pdf)) · [EFM-TR-03: Domains Are Dead](./reports/03-domains-are-dead-generalist-reasoning-stack.md) ([PDF](./reports/03-domains-are-dead-generalist-reasoning-stack.pdf)) · [EFM-TR-04: Project Laura](./reports/04-project-laura-vision-tower-lora-disentanglement.md) ([PDF](./reports/04-project-laura-vision-tower-lora-disentanglement.pdf)) · [EFM-TR-05: Single-GPU Formal Proof RLVR](./reports/05-single-gpu-formal-proof-rlvr.md) ([PDF](./reports/05-single-gpu-formal-proof-rlvr.pdf)) · [EFM-TR-06: Procedural Grading (PDF)](./reports/06-procedural-grading-study.pdf)
+- **Position Paper:** [Who Defines the Reward?](./reports/who-defines-the-reward.pdf) by Brian Kam (PDF, December 2026)
+- **YouTube Engineering Series:** [@english_for_machines](https://www.youtube.com/@english_for_machines) (`18` public deep-dive episodes + `32` Shorts)
 - **MME Grader 0.3.2 Plain-English Guide (Dark Mode PDF):** [mme-grader-plain-english-guide.pdf](./reports/mme-grader-plain-english-guide.pdf) — how our compiled Rust 4K multimodal & engineering constraint verifier blocks shortcuts with zero LLM judges
-- **Engineering Reference:** [ARCHITECTURE.md](./ARCHITECTURE.md)
-- **Private 4K `Agentic-MME` Worlds, Lean-Verified `efmc` Design Tasks & Bespoke Lab Environments:** DM [@Machinegodx](https://x.com/Machinegodx) on X, open an issue on this repository, or submit an offer directly on any [DataVendor](https://datavendor.ai) listing
+- **Architecture & Machine-Readable Index:** [ARCHITECTURE.md](./ARCHITECTURE.md) · [llms.txt](./llms.txt) · [catalog.json](./catalog.json)
 
 ---
 
@@ -44,26 +44,25 @@ Every environment ships as a Docker-packaged MCP runtime with a deterministic co
 
 ---
 
-## Environment & Trace Families
+## Open-Source Benchmark Commons (`9` Suites / `782` Tasks, `0` LLM Judges)
 
-| Family | Scale & Verification | Highlights | Start Here (Free Sample) |
+Every public suite runs offline inside a network-isolated container (`network_mode = "no-network"`, `verifier.environment_mode = "separate"`) with compiled Rust or Lean 4 verification (**`$0.00` per-rollout judge API cost**).
+
+| Suite | Scale & Verification | Highlights | Open Access |
 |---|---|---|---|
-| **Zero-Luck Adversarial Text Games** | `100,500` procedural seeds (`Upstream`) + `10` kinematic tiers (`Park It`) | Exact minimax oracle, `66` shortcut bots blocked at `0.0%`, reference solver `500/500`, compiled Rust engine | [Upstream](https://datavendor.ai/listings/6928638f-dcce-4f4b-94ce-569fb6264d4e) / [Park It](https://datavendor.ai/listings/862872f3-d36a-4492-8b9b-0cf932c42fac) |
-| **Formal Math v0.1 *(Open Source — Lean 4 + Rust `efmc 0.3.2`)*** | `45` Lean 4 obligations (`S01`–`S05`, Tiers 1–5; `45/45` cloud oracle `1.000`, `nop` `0.000`) | Cleanroom `.efm` proof language checks in `31 ms`, compiles zero-sorry to Lean 4 `v4.36.0`; retired from paid catalog and open-sourced | [Harbor Hub](https://hub.harborframework.com/datasets/icodeservice4u/efm-formal-math-bin-v1) · [Kaggle Benchmark](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-formal-math-v0-1) · [Kaggle Dataset](https://www.kaggle.com/datasets/michaelspletstoser/efm-formal-math-v0-1-45-lean-4-obligations) |
-| **Formal Math v0.2 *(Open Source — Frontier Lean 4 + Rust `efmc 0.3.2`)*** | `20` frontier obligations (`S06`–`S07`, Tiers 6–10 + historical pilot split; `20/20` cloud oracle `1.000`, `nop` `0.000`) | 5–6 var non-SOS Artin multipliers, Weyl-chamber quartics, and extremal `k=11`/`k=12` Sidon+sum-free witnesses (`0 sorryAx`, Lean 4 `v4.36.0`) | [Harbor Hub](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-formal-math-bin-v2/latest/readme) · [Kaggle Benchmark](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-formal-math-v0-2) · [Kaggle Dataset](https://www.kaggle.com/datasets/michaelspletstoser/efm-formal-math-v0-2-20-frontier-lean-4-proofs) |
-| **Formal Math v0.3 *(Open Source — Frontier Lean 4 + Rust `efmc 0.3.2`)*** | `20` next-gen frontier obligations (`P01`–`P20`; `20/20` cloud oracle `1.000`, `nop` `0.000`, `9/10` solo Gemini 4 Neon on `P11`–`P20`) | Multi-stage algebraic inequalities, non-SOS multiplier witnesses, and coupled invariant proofs (`0 sorryAx`, Lean 4 `v4.36.0`) | [Harbor Hub](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-formal-math-bin-v3/latest/readme) · [Kaggle Dataset](https://www.kaggle.com/datasets/michaelspletstoser/efm-formal-math-v03) |
-| **Mathlib-Leaner v0.1 *(Open Source — Full Mathlib 4 + Leaner `0.7.0`)*** | `10` native Mathlib 4 proof tasks (`M01`–`M10`; `10/10` oracle, `0/10` nop, `10/10` solo Gemini 4 Neon) | Full Mathlib 4 kernel verification with anti-cheat guards blocking `sorry`, `debug.skipKernelTC`, metaprogramming, and signature shadowing | [Harbor Hub](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-mathlib-leaner-bin-v1/latest/readme) · [Kaggle Dataset](https://www.kaggle.com/datasets/michaelspletstoser/efm-mathlib-leaner-v01) |
-| **Chem-Theory v0.1 *(Open Source — Mathematical Chemistry, `CBRN-Zero`)*** | `10` theoretical chemistry proofs (`C01`–`C10`; `10/10` oracle, `0/10` nop, `9/10` solo Gemini 4 Neon) | Pure symbolic CRNT mass-action Lyapunov stability, stoichiometry conservation cones, thermodynamics convexity, and Hückel molecular graph bounds (`0` wet-lab procedures) | [Harbor Hub](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-chem-theory-bin-v1/latest/readme) · [Kaggle Dataset](https://www.kaggle.com/datasets/michaelspletstoser/efm-chem-theory-v01) |
-| **Cyber Protocol v0.1 *(Open Source — Defensive Lean 4 + Rust `efmc 0.3.2`)*** | `23` defensive protocol proofs (`104` Lean 4 sub-obligations across `S01`–`S03`; `23/23` cloud oracle `1.000`, `nop` `0.000`) | 100% defensive, refusal-free formal safety proofs across rate-limiters/DoS, BFT quorum slashing (incl. skew-transformed non-SOS sextics), IAM trust lattices, and anti-jamming MINLP schedules | [Harbor Hub](https://hub.harborframework.com/datasets/icodeservice4u/efm-cyber-protocol-bin-v1) · [Kaggle Benchmark](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-cyber-protocol-v0-1) · [Kaggle Dataset](https://www.kaggle.com/datasets/michaelspletstoser/efm-cyber-protocol-v0-1-23-lean-4-safety-proofs) |
-| **Zero-Judge 3D+2D Engineering Audits *(Open Source)*** | `BSP3-0101` nuclear auxiliary gallery 3D cutaway + 2D blueprint + deterministic `efm-ir-kernel` Rust proof verifier | `19`-model Kaggle leaderboard (`10/19` pass, `9/19` fail), `0` LLM judges, `0/350` exploit bypasses | [Kaggle Benchmark](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-zero-judge-engineering-audits) · [Harbor Hub](https://hub.harborframework.com/datasets/icodeservice4u/efm-engineering-audits-v1) |
-| **4K Multimodal VLM Tool Use** | Post-v9.5 Exclusive Frontier (`2` `0/2` Neon fails + free Neon-fail sample `MME_082`) | 4–5 sheet archival schematics, standalone compiled Rust grader (`mme-grader 0.1.0`, `--locked`, `0` LLM judges), calibrated Gemini 4 Neon & 3.8 Flash fails | [Frontier Pack (Free Neon-Fail Sample)](https://datavendor.ai/listings/9839fc60-29c7-43a2-9b0f-920457b6c147) |
-| **Exclusive Formal Science Frontier Packs** | `10` exclusive Gemini 4 Neon fails (`4` Mathlib 4 `M14`–`M17`, `4` `CBRN-Zero` Chemistry `C11`/`C12`/`C16`/`C19`, `2` Physics & Astro `PH09`/`AS10`) | Isolated Lean `v4.35`/`v4.36` + Leaner `0.7.0` / compiled Rust `efmc 0.4.0` kernel verifiers (`0` LLM judges, `0 sorryAx`), `10/10` oracle `1.000`, `0/10` nop, `0` verifier FNs | [Mathlib 4](https://datavendor.ai/listings/ffb70037-b5b0-496f-97aa-3ee561dd24a8) · [Chemistry](https://datavendor.ai/listings/d405c368-370f-4f50-bc55-cdd4abc504b6) · [Physics & Astro](https://datavendor.ai/listings/ea7e024a-71ee-4393-98ca-8dbb931c2415) |
-| **Enterprise & Science Synthetic Companies *(Open Source)*** | `627` QA-certified tasks (`588` Golden + `39` Small/Mid/Frontier fails) across `9` invented companies | Up to `362` cross-linked files + `4` stateful simulated apps, compiled Rust grader (`factory_core`), `37.1%` open-weight headroom | [Harbor Hub (`icodeservice4u`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-records) |
-| **Verified MIT DeepSeek Agent Traces** | `700` code-verified passing SFT traces + `154` DPO pairs (`1,000` graded runs) | Strictly separate SKU from open-source tasks; 100% permissively licensed MIT DeepSeek provenance on zero-PII synthetic worlds | [All-Domains Traces](https://datavendor.ai/listings/416f5a24-a36f-4f40-83c4-f7c1505ae3d8) / [Cross-Domain Sampler](https://datavendor.ai/listings/fe9e3889-242b-4e97-945c-1337c37ff731) |
+| **Enterprise & Science Records** | `627` QA-certified tasks (`588` Golden + `39` calibrated fails) across `9` synthetic companies | Up to `362` cross-linked files + `4` stateful simulated apps, open-source zero-dep Rust verifier [`factory_core`](./verifiers/factory_core/) | [Harbor Hub](https://hub.harborframework.com/datasets/icodeservice4u/efm-records) · [Kaggle Dataset (10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-records) |
+| **Formal Math v0.1** | `45` Lean 4 obligations (`S01`–`S05`, Tiers 1–5; `45/45` oracle `1.000`, `nop` `0.000`) | Clean-room `.efm` proof language checks in `31 ms`, lowers zero-sorry to Lean 4 `v4.36.0` | [Harbor Hub](https://hub.harborframework.com/datasets/icodeservice4u/efm-formal-math-bin-v1) · [Kaggle Benchmark](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-formal-math-v0-1) · [Kaggle Dataset (10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-formal-math-v0-1-45-lean-4-obligations) |
+| **Formal Math v0.2** | `20` frontier obligations (`S06`–`S07`, Tiers 6–10 + historical pilot split; `20/20` oracle `1.000`, `nop` `0.000`) | 5–6 var non-SOS Artin multipliers, Weyl-chamber quartics, and extremal `k=11`/`k=12` Sidon+sum-free witnesses (`0 sorryAx`, Lean 4 `v4.36.0`) | [Harbor Hub](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-formal-math-bin-v2/latest/readme) · [Kaggle Benchmark](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-formal-math-v0-2) · [Kaggle Dataset (10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-formal-math-v0-2-20-frontier-lean-4-proofs) |
+| **Formal Math v0.3** | `20` next-gen frontier obligations (`P01`–`P20`; `20/20` oracle `1.000`, `nop` `0.000`) | Multi-stage algebraic inequalities, non-SOS multiplier witnesses, and coupled invariant proofs (`0 sorryAx`, Lean 4 `v4.36.0`) | [Harbor Hub](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-formal-math-bin-v3/latest/readme) · [Kaggle Dataset (10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-formal-math-v03) · [Notebook](https://www.kaggle.com/code/michaelspletstoser/efm-formal-math-v0-3-quickstart-explorer) |
+| **Mathlib-Leaner v0.1** | `10` native Mathlib 4 proof tasks (`M01`–`M10`; `10/10` oracle, `0/10` nop) | Full Mathlib 4 + Leaner `0.7.0` kernel verification with anti-cheat guards blocking `sorry`, `debug.skipKernelTC`, metaprogramming, and signature shadowing | [Harbor Hub](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-mathlib-leaner-bin-v1/latest/readme) · [Kaggle Dataset (10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-mathlib-leaner-v01) · [Notebook](https://www.kaggle.com/code/michaelspletstoser/efm-mathlib-leaner-v0-1-quickstart-explorer) |
+| **Chem-Theory v0.1** | `10` theoretical chemistry proofs (`C01`–`C10`, `CBRN-Zero`; `10/10` oracle, `0/10` nop) | Pure symbolic CRNT mass-action Lyapunov stability, stoichiometry conservation cones, thermodynamics convexity, and Hückel molecular graph bounds (`0` wet-lab procedures) | [Harbor Hub](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-chem-theory-bin-v1/latest/readme) · [Kaggle Dataset (10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-chem-theory-v01) · [Notebook](https://www.kaggle.com/code/michaelspletstoser/efm-chem-theory-v0-1-quickstart-explorer) |
+| **Cyber Protocol v0.1** | `23` defensive protocol proofs (`104` Lean 4 sub-obligations across `S01`–`S03`; `23/23` oracle `1.000`, `nop` `0.000`) | 100% defensive, refusal-free formal safety proofs across rate-limiters/DoS, BFT quorum slashing, IAM trust lattices, and anti-jamming schedules | [Harbor Hub](https://hub.harborframework.com/datasets/icodeservice4u/efm-cyber-protocol-bin-v1) · [Kaggle Benchmark](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-cyber-protocol-v0-1) · [Kaggle Dataset (10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-cyber-protocol-v0-1-23-lean-4-safety-proofs) |
+| **EFM-IR v0.1: Proof-Carrying Prose** | `26` regulatory & safety audit tasks (`20` Core T1 + `6` Frontier T2/T3) | Compiled zero-dependency Rust `efm-ir` verifier (`<0.15 ms`, `0` LLM judges, `0/364` shortcut bypasses) | [Harbor Hub](https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-prose-audits-v1/latest/readme) · [Kaggle Benchmark](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-ir-v0-1-proof-carrying-prose) · [Kaggle Dataset (10.0)](https://www.kaggle.com/datasets/michaelspletstoser/efm-ir-v01-proof-carrying-prose) |
+| **Zero-Judge 3D+2D Engineering Audits** | `BSP3-0101` nuclear auxiliary gallery 3D cutaway + 2D blueprint + `efm-ir-kernel` Rust verifier | `19`-model Kaggle leaderboard (`10/19` pass, `9/19` fail), `0` LLM judges, `0/350` exploit bypasses | [Kaggle Benchmark](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-zero-judge-engineering-audits) · [Harbor Hub](https://hub.harborframework.com/datasets/icodeservice4u/efm-engineering-audits-v1) · [Kaggle Dataset (10.0)](https://www.kaggle.com/datasets/michaelspletstoser/bsp3-0101-nuclear-3d-2d-seismic-clearance) |
 
 ---
 
-## Open-Source Benchmark on Harbor Hub (`627` Records Tasks)
+## Open-Source Records Suite Breakdown (`627` Tasks + Zero-Dep Rust `factory_core`)
 
 All **627 QA-certified Enterprise & Science Records tasks** from [EFM-TR-01](./reports/01-zero-gradient-at-the-frontier.md) and [EFM-TR-03](./reports/03-domains-are-dead-generalist-reasoning-stack.md)—including every Golden difficulty ladder (`588` tasks) **and** every calibrated Small (`31`), Mid (`6`), and Frontier (`2`) fail—are open-sourced on **[Harbor Hub (`icodeservice4u`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-records)**, and the full zero-dependency Rust verifier source (`factory_core`, `0` external crates) is right here in [`verifiers/factory_core/`](./verifiers/factory_core/).
 
@@ -82,45 +81,9 @@ All **627 QA-certified Enterprise & Science Records tasks** from [EFM-TR-01](./r
 
 ---
 
-## Live DataVendor Catalog (15 Paid Listings)
-
-Every paid listing accepts offers on DataVendor and includes a **free sample containing the deterministic grader**. Exclusive packs are sold once and removed from every hosted platform within 30 days of sale. Task packs contain **0 model traces**; Agent Traces are sold separately with clean MIT open-weight provenance. *(Note: the legacy `.efm` v0.3.2 Formal Math listings were retired on 2026-12-12 and open-sourced on Harbor Hub + Kaggle Benchmarks.)*
-
-### Exclusive Frontier Fail Packs (Sold Once, Zero Model Traces)
-
-| Tier | Domain | Tasks | Measured Failure Calibration | List Price | Free Sample |
-|---|---|---:|---|---:|---|
-| **Frontier** | **Mathlib 4 (Lean 4)** | **4** | **Gemini 4 Neon `0/4` pass on `M14`–`M17` (`45m` Vertex AI; Lean `v4.35.0` + Mathlib 4 + Leaner `0.7.0`, `4/4` oracle `1.000`, `0/4` nop, `0` verifier FNs; free runnable `M01` sample)** | **`$80,000`** | [Try M01 Sample](https://datavendor.ai/listings/ffb70037-b5b0-496f-97aa-3ee561dd24a8) |
-| **Frontier** | **Chemistry Theory (`CBRN-Zero`)** | **4** | **Gemini 4 Neon `0/4` pass on `C11`, `C12`, `C16`, `C19` (`45m` Vertex AI; compiled Rust `efmc 0.4.0` + Lean `v4.36.0`, `4/4` oracle `1.000`, `0/4` nop, 100% CBRN-safe pure math; free runnable `C01` sample)** | **`$80,000`** | [Try C01 Sample](https://datavendor.ai/listings/d405c368-370f-4f50-bc55-cdd4abc504b6) |
-| **Frontier** | **Physics & Astrophysics** | **2** | **Gemini 4 Neon `0/2` pass on `PH09`, `AS10` (`30m` Harbor Cloud; compiled Rust `efmc 0.4.0` + Lean `v4.36.0`, `2/2` oracle `1.000`, `0/2` nop, exact SI/astro units; free runnable `PH01` sample)** | **`$40,000`** | [Try PH01 Sample](https://datavendor.ai/listings/ea7e024a-71ee-4393-98ca-8dbb931c2415) |
-| **Frontier** | **VLM (4K)** | **2** | **Gemini 4 Neon `0/2` pass on `MME_083` & `MME_084` (`0/4` total; Rust grader, 8/8 HUD QA; free runnable Neon-fail sample `MME_082`)** | **`$40,000`** | [Try Neon-Fail Sample](https://datavendor.ai/listings/9839fc60-29c7-43a2-9b0f-920457b6c147) |
-
-### Exclusive Environments (Sold Once)
-
-| Listing | Scope | List Price | Free Sample |
-|---|---|---|---|
-| **Upstream, Exclusive: Fault-Finding Game** | `100,500` seeds, adversarial minimax, `0/5` Sonnet 5.5, `3/5` Opus 5.5 | `$250,000` | [Try Sample](https://datavendor.ai/listings/6928638f-dcce-4f4b-94ce-569fb6264d4e) |
-| **Park It, Exclusive: Kinematic Parking Game** | `2` tasks, `10` tiers, `10,500` seeds, `0/12` Haiku, `2/12` Sonnet, `7/12` Opus | `$150,000` | [Try Sample](https://datavendor.ai/listings/862872f3-d36a-4492-8b9b-0cf932c42fac) |
-
-### Verified Agent Traces (MIT DeepSeek Provenance, For Offline SFT & DPO)
-
-| Listing | Verified Passes | Graded Runs | DPO Pairs | List Price | Free Sample |
-|---|---:|---:|---:|---:|---|
-| **All-Domains Agent Traces Bundle (7 Domains)** | 661 | 920 | 137 | `$26,440` | [Try Sample](https://datavendor.ai/listings/416f5a24-a36f-4f40-83c4-f7c1505ae3d8) |
-| SaaS Agent Traces | 119 | 180 | 29 | `$5,950` | [Try Sample](https://datavendor.ai/listings/10baa4e6-0bf9-4919-9eb5-9121553eb189) |
-| Sky Lab Agent Traces | 114 | 136 | 18 | `$5,700` | [Try Sample](https://datavendor.ai/listings/451b5124-d2c0-46a3-9570-8cd159158a75) |
-| Assay Lab Agent Traces | 111 | 138 | 17 | `$5,550` | [Try Sample](https://datavendor.ai/listings/f42459a6-fb17-4b7e-8f53-7451f6bbf29c) |
-| Biocompute Lab Agent Traces | 110 | 146 | 24 | `$5,500` | [Try Sample](https://datavendor.ai/listings/d01f4c4c-108b-4b75-a59a-e313a81d5cd8) |
-| Water Lab Agent Traces | 76 | 104 | 14 | `$3,800` | [Try Sample](https://datavendor.ai/listings/db75be61-4778-4c62-b45f-6293a9f54bd9) |
-| Cross-Domain Agent Traces Sampler | 70 | 124 | 54 | `$3,500` | [Try Sample](https://datavendor.ai/listings/fe9e3889-242b-4e97-945c-1337c37ff731) |
-| Security Firm Agent Traces | 70 | 112 | 18 | `$3,500` | [Try Sample](https://datavendor.ai/listings/b537d19d-3783-47af-92d0-8f6b98f2f989) |
-| Finance Firm Agent Traces | 61 | 104 | 17 | `$3,050` | [Try Sample](https://datavendor.ai/listings/cedb2035-d7a9-435b-bd24-b97672727748) |
-
----
-
 ## YouTube Engineering Deep-Dive Series
 
-Watch the complete playlists (**18 public deep-dive episodes + 31 Shorts**, newest first): **[RLVR and Verifiable RL Environments](https://www.youtube.com/playlist?list=PLNqOe9ya2ie8)** · **[Engineering Verifiable RL Worlds & Graders](https://www.youtube.com/playlist?list=PLMntZPKNixsA)** · **[60-Second Shorts](https://www.youtube.com/playlist?list=PLGqIdEQhVT1Y)**
+Watch the complete playlists (**18 public deep-dive episodes + 32 Shorts**, newest first): **[RLVR and Verifiable RL Environments](https://www.youtube.com/playlist?list=PLNqOe9ya2ie8)** · **[Engineering Verifiable RL Worlds & Graders](https://www.youtube.com/playlist?list=PLMntZPKNixsA)** · **[60-Second Shorts](https://www.youtube.com/playlist?list=PLGqIdEQhVT1Y)**
 
 | Runtime | Episode | Core Topic |
 |---:|---|---|
@@ -147,19 +110,18 @@ Watch the complete playlists (**18 public deep-dive episodes + 31 Shorts**, newe
 ## Team
 
 - **Michael (`ICodeService4u`)** — Founder & Principal Research Engineer
-- **Brian (`brian1001-work`)** — Lead Research Engineer *(multimodal VLM frontier tasks, formal math `efmc` / Lean 4 discovery ladders, and kinematic game environments)*
+- **Brian (`brian1001-work`)** — Lead Research Engineer *(multimodal VLM verification, formal math `efmc` / Lean 4 discovery ladders, and kinematic game environments)*
 
 ---
 
-## Direct & Custom Lab Inquiries
+## Open-Frontier Collaboration & Verifier Engineering
 
-For **private 4K `Agentic-MME` multimodal worlds**, **Lean-verified `efmc` design tasks**, **bespoke deterministic RLVR environments**, or multi-domain licensing:
+For **open-frontier RLVR collaborations**, **custom deterministic Rust or Lean 4 verifiers**, **sovereign open-weight post-training**, or inquiries about existing MIT open-weight agent trace archives (indexed in [llms.txt](./llms.txt) and [catalog.json](./catalog.json)):
 - **X (DMs open):** [@Machinegodx](https://x.com/Machinegodx)
-- **Self-Serve Offers & Free Samples:** [DataVendor](https://datavendor.ai) (every listing accepts offers directly)
 - **GitHub Issues:** Open an issue in [ICodeService4u/english-for-machines](https://github.com/ICodeService4u/english-for-machines/issues)
 
 ---
 
 ## Disclaimer & Provenance
 
-Everything in our synthetic worlds is invented: companies, people, clients, vendors, lab records, filings, exhibits, and figures contain **zero real PII, real company data, or third-party proprietary task content**. English for Machines is an independent seller listing environments and traces on DataVendor.
+Everything in our synthetic worlds is invented: companies, people, clients, vendors, lab records, filings, exhibits, and figures contain **zero real PII, zero real company data, zero third-party proprietary task content, and zero closed-model teacher distillation**.
