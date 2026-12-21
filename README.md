@@ -25,7 +25,7 @@ We build open-frontier reinforcement learning with verifiable rewards (RLVR), st
   - **Zero-Judge Engineering Audits (`BSP3-0101`, 3D+2D Nuclear Seismic Clearance):** [Harbor Hub (`icodeservice4u/efm-engineering-audits-v1`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-engineering-audits-v1) · [Kaggle Benchmark Leaderboard](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-zero-judge-engineering-audits) · [Kaggle Dataset (Usability 10.0)](https://www.kaggle.com/datasets/michaelspletstoser/bsp3-0101-nuclear-3d-2d-seismic-clearance)
 - **Empirical Technical Reports (`6` Reports):** [EFM-TR-01: Zero Gradient](./reports/01-zero-gradient-at-the-frontier.md) ([PDF](./reports/01-zero-gradient-at-the-frontier.pdf)) · [EFM-TR-02: 4K Schematics](./reports/02-no-planted-traps-4k-schematics.md) ([PDF](./reports/02-no-planted-traps-4k-schematics.pdf)) · [EFM-TR-03: Domains Are Dead](./reports/03-domains-are-dead-generalist-reasoning-stack.md) ([PDF](./reports/03-domains-are-dead-generalist-reasoning-stack.pdf)) · [EFM-TR-04: Project Laura](./reports/04-project-laura-vision-tower-lora-disentanglement.md) ([PDF](./reports/04-project-laura-vision-tower-lora-disentanglement.pdf)) · [EFM-TR-05: Single-GPU Formal Proof RLVR](./reports/05-single-gpu-formal-proof-rlvr.md) ([PDF](./reports/05-single-gpu-formal-proof-rlvr.pdf)) · [EFM-TR-06: Procedural Grading (PDF)](./reports/06-procedural-grading-study.pdf)
 - **Position Paper:** [Who Defines the Reward?](./reports/who-defines-the-reward.pdf) by Brian Kam (PDF, December 2026)
-- **YouTube Engineering Series:** [@english_for_machines](https://www.youtube.com/@english_for_machines) (`18` public deep-dive episodes + `32` Shorts)
+- **YouTube Engineering Series:** [@english_for_machines](https://www.youtube.com/@english_for_machines) (`19` public deep-dive episodes + `34` Shorts)
 - **MME Grader 0.3.2 Plain-English Guide (Dark Mode PDF):** [mme-grader-plain-english-guide.pdf](./reports/mme-grader-plain-english-guide.pdf) — how our compiled Rust 4K multimodal & engineering constraint verifier blocks shortcuts with zero LLM judges
 - **Architecture & Machine-Readable Index:** [ARCHITECTURE.md](./ARCHITECTURE.md) · [llms.txt](./llms.txt) · [catalog.json](./catalog.json)
 
@@ -83,10 +83,11 @@ All **627 QA-certified Enterprise & Science Records tasks** from [EFM-TR-01](./r
 
 ## YouTube Engineering Deep-Dive Series
 
-Watch the complete playlists (**18 public deep-dive episodes + 32 Shorts**, newest first): **[RLVR and Verifiable RL Environments](https://www.youtube.com/playlist?list=PLNqOe9ya2ie8)** · **[Engineering Verifiable RL Worlds & Graders](https://www.youtube.com/playlist?list=PLMntZPKNixsA)** · **[60-Second Shorts](https://www.youtube.com/playlist?list=PLGqIdEQhVT1Y)**
+Watch the complete playlists (**19 public deep-dive episodes + 34 Shorts**, newest first): **[RLVR and Verifiable RL Environments](https://www.youtube.com/playlist?list=PLNqOe9ya2ie8)** · **[Engineering Verifiable RL Worlds & Graders](https://www.youtube.com/playlist?list=PLMntZPKNixsA)** · **[60-Second Shorts](https://www.youtube.com/playlist?list=PLGqIdEQhVT1Y)**
 
 | Runtime | Episode | Core Topic |
 |---:|---|---|
+| 21:51 | [One Missing vLLM Flag Silently Dropped 192 Vision LoRA Layers](https://www.youtube.com/watch?v=Dw4IXzuck4M) | `EFM-TR-04` (*Project Laura*): `vLLM` silently dropping `192` ViT MLP LoRA tensors, `+24.2 pp` zero-retrain recovery (`+66.7 pp` piping), and unmerged vs. `bf16` merge drift |
 | 12:58 | [One 24GB GPU and Zero LLM Judges. Training 7B Formal Lean 4 Provers](https://www.youtube.com/watch?v=gKZNUmp7Fx8) | `EFM-TR-05` (*Project Shannon*): `0/80` → `61/80` (`76.25%`) on 1× L4 (`20.58` CU), `68/68` zero-sorry Lean 4 (`24.8×` faster Rust), PEFT reference-KL bug |
 | 23:16 | [Why Small AI Labs Should Own Their RLVR Training Stack](https://www.youtube.com/watch?v=oSxrYvvGbm4) | Public hubs as storefronts vs. owning hermetic sandboxes, compiled verifiers, and sovereign LoRA/GRPO loops in-house |
 | 19:13 | [Why Formally Verified Systems Still Get Hacked and How RLVR Fixes It](https://www.youtube.com/watch?v=dMGcCP2JT-Q) | Specification gaps (`Rattle`, `OpenSSL 4.1.0`, `Percolator`) and the 5-gate adversarial RLVR spec-hardening loop |
