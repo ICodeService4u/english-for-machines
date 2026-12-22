@@ -15,9 +15,8 @@ copies or substantial portions of the Documentation.
 NOTE: This MIT license applies to the public catalog documentation, technical reports,
 and JSON/text manifests in this repository. The open-source Records verifier crate in
 `verifiers/factory_core/` is separately licensed under the Apache License 2.0
-(see `verifiers/factory_core/LICENSE`). Individual commercial RL environment packs,
-exclusive fail packs, and verified agent trace datasets listed on DataVendor are
-governed by their respective DataVendor listing licenses.
+(see `verifiers/factory_core/LICENSE`). Individual bespoke post-training sprints and
+custom private RLVR environments are governed by their respective engagement agreements.
 
 THE DOCUMENTATION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,

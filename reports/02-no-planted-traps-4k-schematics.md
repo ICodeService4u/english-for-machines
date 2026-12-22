@@ -119,7 +119,7 @@ Two lessons stand out for RLVR curriculum designers:
 To illustrate **perception–retrieval decoupling** concretely without disclosing any private exclusive buyer task (`MME_083`, `MME_084`, `NAV-102`, `NAV-211`, `NAV-115`, `NAV-212`, `PCB-102`, `NAV-209`), we present full step-level forensics from our two designated public non-exclusive Frontier fail showcase tasks.
 
 ### 4.1 Public Showcase 1: `MME_082` (*Cryo-Plant Unit 14 `CRYO-480X`*, v9.5)
-- **Task & Ground Truth:** 3D X-ray control cabinet cutaway + 3 curved backplane wiring harnesses (`E-201`), canonical answer **`$5,202 USD` (`±5`)**. Public free sample on DataVendor listing [`9839fc60`](https://datavendor.ai/listings/9839fc60-29c7-43a2-9b0f-920457b6c147).
+- **Task & Ground Truth:** 3D X-ray control cabinet cutaway + 3 curved backplane wiring harnesses (`E-201`), canonical answer **`$5,202 USD` (`±5`)** — our designated public non-exclusive Frontier fail showcase (`MME_082`).
 - **Gemini 4 Neon Run #1 (`b9501f73` / `f6b1b5da`, `49.6 min`, `$6.63`, `100` tool calls) — `0.000` REAL FAIL:**
   - Read `100%` of Sheet 1 accurately (revision `R4C`, all 3 louvers, all 10 pneumatic tubes, all 12 fuses, all 6 rotary contactors, all `TB-1` jumpers, all 3 bulkhead clock shifts).
   - Retrieved all 3 governing docs (`S1+S2 = 2/2`), satisfied every visual checkpoint (`VIS = 3/3`), and passed interleaving (`IL = 3/3`) with `0` errors.
@@ -152,8 +152,7 @@ Notice the identical signature across both showcases (and across all 8 private e
 Every claim in this report is anchored to frozen commits, HUD v17–v26 job IDs, compiled Rust verifiers (`mme-grader`), and public runnable free samples (containing zero exclusive buyer tasks):
 
 - **Companion Report (9-World Enterprise Records Saturation):** [EFM-TR-01: Zero Gradient at the Frontier](./01-zero-gradient-at-the-frontier.md) · [PDF](./01-zero-gradient-at-the-frontier.pdf)
-- **Public Gemini 4 Neon Fail Showcase (`MME_082`, runnable offline via compiled Rust verifier):** [Exclusive Frontier VLM Pack (`9839fc60`, free `example/MME_082/` sample)](https://datavendor.ai/listings/9839fc60-29c7-43a2-9b0f-920457b6c147)
-- **Open-Source 3D+2D Zero-Judge Engineering Audit (`BSP3-0101`):** [Harbor Hub (`efm-engineering-audits-v1`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-engineering-audits-v1) · [Kaggle Benchmark Leaderboard](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-zero-judge-engineering-audits)
+- **Open-Source 3D+2D Zero-Judge Engineering Audit (`BSP3-0101`):** [Harbor Hub (`efm-engineering-audits-v1`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-engineering-audits-v1) · [Prime Intellect Hub](https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-engineering-audits) · [Kaggle Benchmark Leaderboard](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-zero-judge-engineering-audits)
 - **HUD v26 Certification Traceability (`eng_blueprints_v1`, `Agentic-MME@0a572b6`, build `fb192165`):**
   - `T1` Open-Weight (`Qwen 3.6 Plus`): `4429f23a` · `T1` Small (`Claude Haiku 5.5`): `98c91f55`
   - `T2` Frontier (`Gemini 4 Neon`): `b77716b0`, `36769272`, `a3121da2`, `993bcf5b`

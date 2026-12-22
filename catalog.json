@@ -1,14 +1,15 @@
 {
-  "schema_version": "2.0.0",
+  "schema_version": "2.1.0",
   "organization": "English for Machines",
   "mission": "Be the tide. Raise all intelligence.",
-  "about": "Frontier data is dead. English for Machines is an independent open-frontier RLVR and deterministic verifier engineering lab building compiled Rust and Lean 4 verifiers (0 LLM judges, $0.00 per-rollout judge API cost, 0 external LLM API calls in clean-room procedural synthesis, 0 closed-model teacher distillation) and sovereign open-weight post-training. Nine open-source zero-LLM-judge benchmark suites (782 verified tasks, 9/9 Kaggle Datasets at Usability 10.0, 5 live Kaggle Benchmarks) and six empirical technical reports (EFM-TR-01 through EFM-TR-06) are published openly on GitHub, Harbor Hub, and Kaggle.",
-  "updated_at": "2026-12-21T21:10:00-07:00",
+  "about": "Frontier data is dead. English for Machines is an independent open-frontier RLVR and deterministic verifier engineering lab building compiled Rust and Lean 4 verifiers (0 LLM judges, $0.00 per-rollout judge API cost, 0 external LLM API calls in clean-room procedural synthesis, 0 closed-model teacher distillation) and sovereign open-weight post-training. Thirteen open-source zero-LLM-judge benchmark suites (822 verified tasks, 12 Prime Intellect Environments Hub packages, 5 live Kaggle Benchmarks) and six empirical technical reports (EFM-TR-01 through EFM-TR-06) are published openly on GitHub, Harbor Hub, Prime Intellect Environments Hub, and Kaggle.",
+  "updated_at": "2026-12-22T16:42:00-07:00",
   "contact": {
     "email": "michaelspletstoser@gmail.com",
     "x": "https://x.com/Machinegodx",
     "github": "https://github.com/ICodeService4u/english-for-machines",
     "harbor_hub": "https://hub.harborframework.com/orgs/icodeservice4u",
+    "prime_intellect_hub": "https://app.primeintellect.ai/dashboard/environments?ex_q=icodeservice4u",
     "kaggle": "https://www.kaggle.com/michaelspletstoser",
     "youtube": "https://www.youtube.com/@english_for_machines"
   },
@@ -21,6 +22,7 @@
       "llm_judges": 0,
       "kaggle_usability": 10.0,
       "harbor_url": "https://hub.harborframework.com/datasets/icodeservice4u/efm-records",
+      "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-records",
       "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-records"
     },
     {
@@ -31,6 +33,7 @@
       "llm_judges": 0,
       "kaggle_usability": 10.0,
       "harbor_url": "https://hub.harborframework.com/datasets/icodeservice4u/efm-formal-math-bin-v1",
+      "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-formal-math",
       "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-formal-math-v0-1-45-lean-4-obligations",
       "kaggle_benchmark_url": "https://www.kaggle.com/benchmarks/michaelspletstoser/efm-formal-math-v0-1"
     },
@@ -42,6 +45,7 @@
       "llm_judges": 0,
       "kaggle_usability": 10.0,
       "harbor_url": "https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-formal-math-bin-v2/latest/readme",
+      "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-formal-math",
       "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-formal-math-v0-2-20-frontier-lean-4-proofs",
       "kaggle_benchmark_url": "https://www.kaggle.com/benchmarks/michaelspletstoser/efm-formal-math-v0-2"
     },
@@ -53,8 +57,29 @@
       "llm_judges": 0,
       "kaggle_usability": 10.0,
       "harbor_url": "https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-formal-math-bin-v3/latest/readme",
+      "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-formal-math-v3",
       "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-formal-math-v03",
       "quickstart_notebook_url": "https://www.kaggle.com/code/michaelspletstoser/efm-formal-math-v0-3-quickstart-explorer"
+    },
+    {
+      "id": "efm-physics-theory-v01",
+      "name": "EFM Physics-Theory v0.1",
+      "tasks": 10,
+      "verifier": "Compiled Rust efmc 0.3.2 (SI-dimensional checks) -> Lean 4 v4.36.0 (0 sorryAx)",
+      "llm_judges": 0,
+      "harbor_url": "https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-physics-theory-bin-v1/latest/readme",
+      "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-physics-theory",
+      "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-physics-theory-v01"
+    },
+    {
+      "id": "efm-astrophysics-theory-v01",
+      "name": "EFM Astrophysics-Theory v0.1",
+      "tasks": 10,
+      "verifier": "Compiled Rust efmc 0.3.2 (SI-dimensional checks) -> Lean 4 v4.36.0 (0 sorryAx)",
+      "llm_judges": 0,
+      "harbor_url": "https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-astrophysics-theory-bin-v1/latest/readme",
+      "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-astrophysics-theory",
+      "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-astrophysics-theory-v01"
     },
     {
       "id": "efm-mathlib-leaner-v01",
@@ -64,8 +89,19 @@
       "llm_judges": 0,
       "kaggle_usability": 10.0,
       "harbor_url": "https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-mathlib-leaner-bin-v1/latest/readme",
+      "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-mathlib-leaner",
       "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-mathlib-leaner-v01",
       "quickstart_notebook_url": "https://www.kaggle.com/code/michaelspletstoser/efm-mathlib-leaner-v0-1-quickstart-explorer"
+    },
+    {
+      "id": "efm-mathlib-leaner-v02",
+      "name": "EFM Mathlib-Leaner v0.2",
+      "tasks": 10,
+      "verifier": "Native Mathlib 4 + Leaner 0.7.0 kernel verification (0 sorryAx)",
+      "llm_judges": 0,
+      "harbor_url": "https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-mathlib-leaner-bin-v2/latest/readme",
+      "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-mathlib-leaner-v2",
+      "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-mathlib-leaner-v02"
     },
     {
       "id": "efm-chem-theory-v01",
@@ -75,8 +111,19 @@
       "llm_judges": 0,
       "kaggle_usability": 10.0,
       "harbor_url": "https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-chem-theory-bin-v1/latest/readme",
+      "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-chem-theory",
       "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-chem-theory-v01",
       "quickstart_notebook_url": "https://www.kaggle.com/code/michaelspletstoser/efm-chem-theory-v0-1-quickstart-explorer"
+    },
+    {
+      "id": "efm-chem-theory-v02",
+      "name": "EFM Chem-Theory v0.2 (CBRN-Zero)",
+      "tasks": 10,
+      "verifier": "Compiled Rust efmc 0.3.2 -> Lean 4 v4.36.0 (0 sorryAx)",
+      "llm_judges": 0,
+      "harbor_url": "https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-chem-theory-bin-v2/latest/readme",
+      "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-chem-theory-v2",
+      "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-chem-theory-v02"
     },
     {
       "id": "efm-cyber-protocol-v01",
@@ -86,6 +133,7 @@
       "llm_judges": 0,
       "kaggle_usability": 10.0,
       "harbor_url": "https://hub.harborframework.com/datasets/icodeservice4u/efm-cyber-protocol-bin-v1",
+      "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-cyber-protocol",
       "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-cyber-protocol-v0-1-23-lean-4-safety-proofs",
       "kaggle_benchmark_url": "https://www.kaggle.com/benchmarks/michaelspletstoser/efm-cyber-protocol-v0-1"
     },
@@ -97,6 +145,7 @@
       "llm_judges": 0,
       "kaggle_usability": 10.0,
       "harbor_url": "https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-prose-audits-v1/latest/readme",
+      "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-prose-audits",
       "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-ir-v01-proof-carrying-prose",
       "kaggle_benchmark_url": "https://www.kaggle.com/benchmarks/michaelspletstoser/efm-ir-v0-1-proof-carrying-prose"
     },
@@ -108,6 +157,7 @@
       "llm_judges": 0,
       "kaggle_usability": 10.0,
       "harbor_url": "https://hub.harborframework.com/datasets/icodeservice4u/efm-engineering-audits-v1",
+      "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-engineering-audits",
       "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/bsp3-0101-nuclear-3d-2d-seismic-clearance",
       "kaggle_benchmark_url": "https://www.kaggle.com/benchmarks/michaelspletstoser/efm-zero-judge-engineering-audits"
     }
