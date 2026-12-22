@@ -115,9 +115,19 @@ Watch the complete playlists (**19 public deep-dive episodes + 34 Shorts**, newe
 
 ---
 
-## Open-Frontier Collaboration & Verifier Engineering
+## Post-Training as a Service (PTaaS) & Verifier Engineering
 
-For **open-frontier RLVR collaborations**, **custom deterministic Rust or Lean 4 verifiers**, **sovereign open-weight post-training**, or inquiries about existing MIT open-weight agent trace archives (indexed in [llms.txt](./llms.txt) and [catalog.json](./catalog.json)):
+Bring one high-value workflow and an open-weight base model (`Qwen`, `Inkling`, `Llama`, `Nemotron`). We engineer the ungameable zero-judge verifier, run sovereign RLVR post-training on your GPUs/VPC or managed training APIs (**Tinker**, **Together Post-Training**, **Prime Intellect**, **Modal**), and hand back a verified specialist checkpoint with full parity and forensic audits — **zero LLM judges (`$0.00` per-rollout judge API cost)** and **zero closed-model teacher distillation**.
+
+| Engagement | Scope | Deliverables |
+|---|---|---|
+| **Boutique RLVR Post-Training Sprint** *(Fixed Milestone, 2–4 Weeks)* | Turn one high-cost production workflow into a verified open-weight specialist model | Compiled Rust/Python zero-judge verifier, calibrated task gym (`0` external LLM API calls in synthesis), sovereign ReST-EM / GRPO checkpoint (LoRA or merged), PyTorch-vs-serving parity gate, and held-out forensic scorecard |
+| **Zero-Judge Verifier & RLVR Gym** *(Fixed Milestone, 2–4 Weeks)* | Replace flaky LLM-as-a-judge rubrics with deterministic code verification | Clean-room procedural task factory, standalone compiled Rust/Lean 4/Python verifier in hermetic `no-network` Docker / Harbor v1.4 containers, `oracle == 1.000` / `nop == 0.000` & anti-shortcut checks |
+| **Eval & Serving-Parity Forensic Audit** *(Fixed Milestone, 1–2 Weeks)* | Diagnose silent accuracy drops, judge inverse scaling, and reward-hacking loopholes | Counterfactual judge-failure audit (`EFM-TR-06` methodology), serving-vs-training adapter parity check (`EFM-TR-04` methodology), and hardened verification spec |
+| **Continuous Post-Training Retainer** *(Monthly)* | Keep specialist checkpoints ahead of shifting production edge cases | Monthly failure-mode mining, difficulty-ladder refresh, and fresh verified checkpoint drops |
+
+**Collaborate or scope a sprint** *(or inquire about existing MIT open-weight agent trace archives indexed in [llms.txt](./llms.txt) and [catalog.json](./catalog.json))*:
+- **Email:** `michaelspletstoser@gmail.com`
 - **X (DMs open):** [@Machinegodx](https://x.com/Machinegodx)
 - **GitHub Issues:** Open an issue in [ICodeService4u/english-for-machines](https://github.com/ICodeService4u/english-for-machines/issues)
 

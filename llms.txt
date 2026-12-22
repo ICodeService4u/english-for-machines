@@ -26,6 +26,8 @@ Machine-readable index: catalog.json (same folder). Repository: https://github.c
 - EFM-TR-06: Can LLM Graders Enforce Procedural Requirements? (reports/06-procedural-grading-study.pdf)
 - Position Paper: Who Defines the Reward? by Brian Kam (reports/who-defines-the-reward.pdf)
 
-## Research Collaboration & Contact
+## Post-Training as a Service (PTaaS), Research Collaboration & Contact
 
-For open-frontier RLVR collaborations, custom deterministic Rust or Lean 4 verifiers, or sovereign open-weight post-training, DM @Machinegodx on X or open an issue on https://github.com/ICodeService4u/english-for-machines. Machine-readable archive of existing hosted DataVendor listings and MIT DeepSeek verified agent traces is maintained in catalog.json.
+English for Machines offers fixed-scope Boutique RLVR Post-Training Sprints (2-4 weeks), Zero-Judge Verifier & RLVR Gym builds (2-4 weeks), Eval & Serving-Parity Forensic Audits (1-2 weeks), and monthly Continuous Post-Training Retainers on client GPUs/VPC or managed training APIs (Tinker, Together Post-Training, Prime Intellect, Modal) — delivering compiled deterministic verifiers ($0.00 per-rollout judge API cost), zero-distillation open-weight specialist checkpoints, and PyTorch-vs-serving parity gates.
+
+To scope a post-training sprint, custom Rust/Lean 4 verifier, or open-frontier RLVR collaboration (or inquire about existing hosted DataVendor listings and MIT DeepSeek verified agent trace archives in catalog.json), email michaelspletstoser@gmail.com, DM @Machinegodx on X, or open an issue on https://github.com/ICodeService4u/english-for-machines.
