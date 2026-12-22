@@ -126,7 +126,7 @@ Bring one high-value workflow and an open-weight base model (`Qwen`, `Inkling`, 
 | **Eval & Serving-Parity Forensic Audit** *(Fixed Milestone, 1–2 Weeks)* | Diagnose silent accuracy drops, judge inverse scaling, and reward-hacking loopholes | Counterfactual judge-failure audit (`EFM-TR-06` methodology), serving-vs-training adapter parity check (`EFM-TR-04` methodology), and hardened verification spec |
 | **Continuous Post-Training Retainer** *(Monthly)* | Keep specialist checkpoints ahead of shifting production edge cases | Monthly failure-mode mining, difficulty-ladder refresh, and fresh verified checkpoint drops |
 
-**Collaborate or scope a sprint** *(or inquire about existing MIT open-weight agent trace archives indexed in [llms.txt](./llms.txt) and [catalog.json](./catalog.json))*:
+**Collaborate or scope a sprint** *(machine-readable catalog in [llms.txt](./llms.txt) and [catalog.json](./catalog.json))*:
 - **Email:** `michaelspletstoser@gmail.com`
 - **X (DMs open):** [@Machinegodx](https://x.com/Machinegodx)
 - **GitHub Issues:** Open an issue in [ICodeService4u/english-for-machines](https://github.com/ICodeService4u/english-for-machines/issues)
