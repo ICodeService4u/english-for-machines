@@ -83,10 +83,11 @@ All **627 QA-certified Enterprise & Science Records tasks** from [EFM-TR-01](./r
 
 ## YouTube Engineering Deep-Dive Series
 
-Watch the complete playlists (**19 public deep-dive episodes + 34 Shorts**, newest first): **[RLVR and Verifiable RL Environments](https://www.youtube.com/playlist?list=PLNqOe9ya2ie8)** · **[Engineering Verifiable RL Worlds & Graders](https://www.youtube.com/playlist?list=PLMntZPKNixsA)** · **[60-Second Shorts](https://www.youtube.com/playlist?list=PLGqIdEQhVT1Y)**
+Watch the complete playlists (**20 public deep-dive episodes + 34 Shorts**, newest first): **[RLVR and Verifiable RL Environments](https://www.youtube.com/playlist?list=PLNqOe9ya2ie8)** · **[Engineering Verifiable RL Worlds & Graders](https://www.youtube.com/playlist?list=PLMntZPKNixsA)** · **[60-Second Shorts](https://www.youtube.com/playlist?list=PLGqIdEQhVT1Y)**
 
 | Runtime | Episode | Core Topic |
 |---:|---|---|
+| 20:29 | [Why Post-Training as a Service Fails Without Compiled Verifiers](https://www.youtube.com/watch?v=3wHScfnbW4Q) | 3-layer 2026 PTaaS stack (`Tinker`, `Prime Intellect`, `Together`, `CoreWeave`, `Modal`) vs. 4 verifier walls (`EFM-TR-04`/`05`/`06`), **Julie** (`13.1% -> 36.9%`), and zero-judge PTaaS sprints |
 | 21:51 | [One Missing vLLM Flag Silently Dropped 192 Vision LoRA Layers](https://www.youtube.com/watch?v=Dw4IXzuck4M) | `EFM-TR-04` (*Project Laura*): `vLLM` silently dropping `192` ViT MLP LoRA tensors, `+24.2 pp` zero-retrain recovery (`+66.7 pp` piping), and unmerged vs. `bf16` merge drift |
 | 12:58 | [One 24GB GPU and Zero LLM Judges. Training 7B Formal Lean 4 Provers](https://www.youtube.com/watch?v=gKZNUmp7Fx8) | `EFM-TR-05` (*Project Shannon*): `0/80` → `61/80` (`76.25%`) on 1× L4 (`20.58` CU), `68/68` zero-sorry Lean 4 (`24.8×` faster Rust), PEFT reference-KL bug |
 | 23:16 | [Why Small AI Labs Should Own Their RLVR Training Stack](https://www.youtube.com/watch?v=oSxrYvvGbm4) | Public hubs as storefronts vs. owning hermetic sandboxes, compiled verifiers, and sovereign LoRA/GRPO loops in-house |
