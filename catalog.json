@@ -2,7 +2,7 @@
   "schema_version": "2.1.0",
   "organization": "English for Machines",
   "mission": "Be the tide. Raise all intelligence.",
-  "about": "Frontier data is dead. English for Machines is an independent open-frontier RLVR and deterministic verifier engineering lab building compiled Rust and Lean 4 verifiers (0 LLM judges, $0.00 per-rollout judge API cost, 0 external LLM API calls in clean-room procedural synthesis, 0 closed-model teacher distillation) and sovereign open-weight post-training. Thirteen open-source zero-LLM-judge benchmark suites (822 verified tasks, 12 Prime Intellect Environments Hub packages, 5 live Kaggle Benchmarks) and six empirical technical reports (EFM-TR-01 through EFM-TR-06) are published openly on GitHub, Harbor Hub, Prime Intellect Environments Hub, and Kaggle.",
+  "about": "Frontier data is dead. English for Machines is an independent open-frontier RLVR and deterministic verifier engineering lab building compiled Rust and Lean 4 verifiers (0 LLM judges, $0.00 per-rollout judge API cost, 0 external LLM API calls in clean-room procedural synthesis, 0 closed-model teacher distillation) and sovereign open-weight post-training. Thirteen open-source zero-LLM-judge benchmark suites (822 verified tasks, 12 Prime Intellect Environments Hub packages, 13/13 Kaggle Datasets at Usability 10.0, 5 live Kaggle Benchmarks) and six empirical technical reports (EFM-TR-01 through EFM-TR-06) are published openly on GitHub, Harbor Hub, Prime Intellect Environments Hub, and Kaggle.",
   "updated_at": "2026-12-22T16:42:00-07:00",
   "contact": {
     "email": "michaelspletstoser@gmail.com",
@@ -69,7 +69,9 @@
       "llm_judges": 0,
       "harbor_url": "https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-physics-theory-bin-v1/latest/readme",
       "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-physics-theory",
-      "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-physics-theory-v01"
+      "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-physics-theory-v01",
+      "kaggle_usability": 10.0,
+      "quickstart_notebook_url": "https://www.kaggle.com/code/michaelspletstoser/efm-physics-theory-v0-1-quickstart-explorer"
     },
     {
       "id": "efm-astrophysics-theory-v01",
@@ -79,7 +81,9 @@
       "llm_judges": 0,
       "harbor_url": "https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-astrophysics-theory-bin-v1/latest/readme",
       "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-astrophysics-theory",
-      "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-astrophysics-theory-v01"
+      "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-astrophysics-theory-v01",
+      "kaggle_usability": 10.0,
+      "quickstart_notebook_url": "https://www.kaggle.com/code/michaelspletstoser/efm-astrophysics-theory-v0-1-quickstart-explorer"
     },
     {
       "id": "efm-mathlib-leaner-v01",
@@ -101,7 +105,9 @@
       "llm_judges": 0,
       "harbor_url": "https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-mathlib-leaner-bin-v2/latest/readme",
       "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-mathlib-leaner-v2",
-      "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-mathlib-leaner-v02"
+      "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-mathlib-leaner-v02",
+      "kaggle_usability": 10.0,
+      "quickstart_notebook_url": "https://www.kaggle.com/code/michaelspletstoser/efm-mathlib-leaner-v0-2-quickstart-explorer"
     },
     {
       "id": "efm-chem-theory-v01",
@@ -123,7 +129,9 @@
       "llm_judges": 0,
       "harbor_url": "https://hub.harborframework.com/orgs/icodeservice4u/datasets/efm-chem-theory-bin-v2/latest/readme",
       "prime_hub_url": "https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-chem-theory-v2",
-      "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-chem-theory-v02"
+      "kaggle_dataset_url": "https://www.kaggle.com/datasets/michaelspletstoser/efm-chem-theory-v02",
+      "kaggle_usability": 10.0,
+      "quickstart_notebook_url": "https://www.kaggle.com/code/michaelspletstoser/efm-chem-theory-v0-2-quickstart-explorer"
     },
     {
       "id": "efm-cyber-protocol-v01",
