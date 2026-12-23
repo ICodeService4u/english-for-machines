@@ -2,8 +2,8 @@
   "schema_version": "2.1.0",
   "organization": "English for Machines",
   "mission": "Be the tide. Raise all intelligence.",
-  "about": "Frontier data is dead. English for Machines is an independent open-frontier RLVR and deterministic verifier engineering lab building compiled Rust and Lean 4 verifiers (0 LLM judges, $0.00 per-rollout judge API cost, 0 external LLM API calls in clean-room procedural synthesis, 0 closed-model teacher distillation) and sovereign open-weight post-training. Thirteen open-source zero-LLM-judge benchmark suites (822 verified tasks, 12 Prime Intellect Environments Hub packages, 13/13 Kaggle Datasets at Usability 10.0, 5 live Kaggle Benchmarks) and six empirical technical reports (EFM-TR-01 through EFM-TR-06) are published openly on GitHub, Harbor Hub, Prime Intellect Environments Hub, and Kaggle.",
-  "updated_at": "2026-12-22T16:42:00-07:00",
+  "about": "Frontier data is dead. English for Machines is an independent open-frontier RLVR and deterministic verifier engineering lab building compiled Rust and Lean 4 verifiers (0 LLM judges, $0.00 per-rollout judge API cost, 0 external LLM API calls in clean-room procedural synthesis, 0 closed-model teacher distillation) and sovereign open-weight post-training. Thirteen open-source zero-LLM-judge benchmark suites (822 verified tasks, 12 Prime Intellect Environments Hub packages, 13/13 Kaggle Datasets at Usability 10.0, 5 live Kaggle Benchmarks) and seven empirical technical reports (EFM-TR-01 through EFM-TR-07) are published openly on GitHub, Harbor Hub, Prime Intellect Environments Hub, and Kaggle.",
+  "updated_at": "2026-12-23T12:03:00-07:00",
   "contact": {
     "email": "michaelspletstoser@gmail.com",
     "x": "https://x.com/Machinegodx",
@@ -205,6 +205,12 @@
       "id": "EFM-TR-06",
       "title": "Can LLM Graders Enforce Procedural Requirements? Deterministic Verification vs. Model Judgment Across 720 Multi-Turn Engineering Traces",
       "pdf": "reports/06-procedural-grading-study.pdf"
+    },
+    {
+      "id": "EFM-TR-07",
+      "title": "Per-Fold Delta LoRA for Native Looped Transformers: Training-Time Interference Scaffolding and Zero-Overhead Inference Removal",
+      "markdown": "reports/07-per-fold-delta-lora-looped-transformers.md",
+      "pdf": "reports/07-per-fold-delta-lora-looped-transformers.pdf"
     },
     {
       "id": "position-paper-01",

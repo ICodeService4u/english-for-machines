@@ -1,6 +1,6 @@
 # English for Machines
 
-> Be the tide. Raise all intelligence. Frontier data is dead. English for Machines is an independent open-frontier RLVR and deterministic verifier engineering lab building compiled Rust and Lean 4 verifiers (0 LLM judges, $0.00 per-rollout judge API cost, 0 external LLM API calls in clean-room procedural synthesis, 0 closed-model teacher distillation) and sovereign open-weight post-training. Thirteen open-source zero-LLM-judge suites (822 verified tasks, 12 Prime Intellect Environments Hub packages, 13/13 Kaggle Datasets at Usability 10.0, 5 live Kaggle Benchmarks) and six empirical technical reports (EFM-TR-01 through EFM-TR-06) are published openly on GitHub, Harbor Hub (https://hub.harborframework.com/orgs/icodeservice4u), Prime Intellect Environments Hub (https://app.primeintellect.ai/dashboard/environments?ex_q=icodeservice4u), and Kaggle.
+> Be the tide. Raise all intelligence. Frontier data is dead. English for Machines is an independent open-frontier RLVR and deterministic verifier engineering lab building compiled Rust and Lean 4 verifiers (0 LLM judges, $0.00 per-rollout judge API cost, 0 external LLM API calls in clean-room procedural synthesis, 0 closed-model teacher distillation) and sovereign open-weight post-training. Thirteen open-source zero-LLM-judge suites (822 verified tasks, 12 Prime Intellect Environments Hub packages, 13/13 Kaggle Datasets at Usability 10.0, 5 live Kaggle Benchmarks) and seven empirical technical reports (EFM-TR-01 through EFM-TR-07) are published openly on GitHub, Harbor Hub (https://hub.harborframework.com/orgs/icodeservice4u), Prime Intellect Environments Hub (https://app.primeintellect.ai/dashboard/environments?ex_q=icodeservice4u), and Kaggle.
 
 Machine-readable index: catalog.json (same folder). Repository: https://github.com/ICodeService4u/english-for-machines.
 
@@ -28,6 +28,7 @@ Machine-readable index: catalog.json (same folder). Repository: https://github.c
 - EFM-TR-04: Project Laura: Vision-Tower LoRA Disentanglement on Qwen2.5-VL-7B (reports/04-project-laura-vision-tower-lora-disentanglement.md)
 - EFM-TR-05: Single-GPU Formal Proof RLVR (Project Shannon) (reports/05-single-gpu-formal-proof-rlvr.md)
 - EFM-TR-06: Can LLM Graders Enforce Procedural Requirements? (reports/06-procedural-grading-study.pdf)
+- EFM-TR-07: Per-Fold Delta LoRA for Native Looped Transformers: Training-Time Interference Scaffolding and Zero-Overhead Inference Removal (reports/07-per-fold-delta-lora-looped-transformers.md)
 - Position Paper: Who Defines the Reward? by Brian Kam (reports/who-defines-the-reward.pdf)
 
 ## Post-Training as a Service (PTaaS), Research Collaboration & Contact
