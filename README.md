@@ -30,7 +30,7 @@ We build open-frontier reinforcement learning with verifiable rewards (RLVR), st
   - **Zero-Judge Engineering Audits (`BSP3-0101`, 3D+2D Nuclear Seismic Clearance):** [Harbor Hub (`icodeservice4u/efm-engineering-audits-v1`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-engineering-audits-v1) · [Prime Hub (`icodeservice4u/efm-engineering-audits`)](https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-engineering-audits) · [Kaggle Benchmark Leaderboard](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-zero-judge-engineering-audits) · [Kaggle Dataset (Usability 10.0)](https://www.kaggle.com/datasets/michaelspletstoser/bsp3-0101-nuclear-3d-2d-seismic-clearance)
 - **Empirical Technical Reports (`6` Reports):** [EFM-TR-01: Zero Gradient](./reports/01-zero-gradient-at-the-frontier.md) ([PDF](./reports/01-zero-gradient-at-the-frontier.pdf)) · [EFM-TR-02: 4K Schematics](./reports/02-no-planted-traps-4k-schematics.md) ([PDF](./reports/02-no-planted-traps-4k-schematics.pdf)) · [EFM-TR-03: Domains Are Dead](./reports/03-domains-are-dead-generalist-reasoning-stack.md) ([PDF](./reports/03-domains-are-dead-generalist-reasoning-stack.pdf)) · [EFM-TR-04: Project Laura](./reports/04-project-laura-vision-tower-lora-disentanglement.md) ([PDF](./reports/04-project-laura-vision-tower-lora-disentanglement.pdf)) · [EFM-TR-05: Single-GPU Formal Proof RLVR](./reports/05-single-gpu-formal-proof-rlvr.md) ([PDF](./reports/05-single-gpu-formal-proof-rlvr.pdf)) · [EFM-TR-06: Procedural Grading (PDF)](./reports/06-procedural-grading-study.pdf)
 - **Position Paper:** [Who Defines the Reward?](./reports/who-defines-the-reward.pdf) by Brian Kam (PDF, December 2026)
-- **YouTube Engineering Series:** [@english_for_machines](https://www.youtube.com/@english_for_machines) (`21` public deep-dive episodes + `35` Shorts)
+- **YouTube Engineering Series:** [@english_for_machines](https://www.youtube.com/@english_for_machines) (`21` public deep-dive episodes + `36` Shorts)
 - **MME Grader 0.3.2 Plain-English Guide (Dark Mode PDF):** [mme-grader-plain-english-guide.pdf](./reports/mme-grader-plain-english-guide.pdf) — how our compiled Rust 4K multimodal & engineering constraint verifier blocks shortcuts with zero LLM judges
 - **Architecture & Machine-Readable Index:** [ARCHITECTURE.md](./ARCHITECTURE.md) · [llms.txt](./llms.txt) · [catalog.json](./catalog.json)
 
@@ -92,7 +92,7 @@ All **627 QA-certified Enterprise & Science Records tasks** from [EFM-TR-01](./r
 
 ## YouTube Engineering Deep-Dive Series
 
-Watch the complete playlists (**21 public deep-dive episodes + 35 Shorts**, newest first): **[RLVR and Verifiable RL Environments](https://www.youtube.com/playlist?list=PLNqOe9ya2ie8)** · **[Engineering Verifiable RL Worlds & Graders](https://www.youtube.com/playlist?list=PLMntZPKNixsA)** · **[60-Second Shorts](https://www.youtube.com/playlist?list=PLGqIdEQhVT1Y)**
+Watch the complete playlists (**21 public deep-dive episodes + 36 Shorts**, newest first): **[RLVR and Verifiable RL Environments](https://www.youtube.com/playlist?list=PLNqOe9ya2ie8)** · **[Engineering Verifiable RL Worlds & Graders](https://www.youtube.com/playlist?list=PLMntZPKNixsA)** · **[60-Second Shorts](https://www.youtube.com/playlist?list=PLGqIdEQhVT1Y)**
 
 | Runtime | Episode | Core Topic |
 |---:|---|---|
