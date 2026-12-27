@@ -2,8 +2,8 @@
   "schema_version": "2.1.0",
   "organization": "English for Machines",
   "mission": "Be the tide. Raise all intelligence.",
-  "about": "Frontier data is dead. English for Machines is an independent open-frontier RLVR and deterministic verifier engineering lab building compiled Rust and Lean 4 verifiers (0 LLM judges, $0.00 per-rollout judge API cost, 0 external LLM API calls in clean-room procedural synthesis, 0 closed-model teacher distillation) and sovereign open-weight post-training. Thirteen open-source zero-LLM-judge benchmark suites (822 verified tasks, 12 Prime Intellect Environments Hub packages, 13/13 Kaggle Datasets at Usability 10.0, 5 live Kaggle Benchmarks) and seven empirical technical reports (EFM-TR-01 through EFM-TR-07) are published openly on GitHub, Harbor Hub, Prime Intellect Environments Hub, and Kaggle.",
-  "updated_at": "2026-12-23T12:03:00-07:00",
+  "about": "Frontier data is dead. English for Machines is an independent open-frontier RLVR and deterministic verifier engineering lab building compiled Rust and Lean 4 verifiers (0 LLM judges, $0.00 per-rollout judge API cost, 0 external LLM API calls in clean-room procedural synthesis, 0 closed-model teacher distillation) and sovereign open-weight post-training. Thirteen open-source zero-LLM-judge benchmark suites (822 verified tasks, 12 Prime Intellect Environments Hub packages, 13/13 Kaggle Datasets at Usability 10.0, 5 live Kaggle Benchmarks) and eleven empirical technical reports (EFM-TR-01 through EFM-TR-11) are published openly on GitHub, Harbor Hub, Prime Intellect Environments Hub, and Kaggle.",
+  "updated_at": "2026-12-26T19:55:00-07:00",
   "contact": {
     "email": "michaelspletstoser@gmail.com",
     "x": "https://x.com/Machinegodx",
@@ -211,6 +211,30 @@
       "title": "Per-Fold Delta LoRA for Native Looped Transformers: Training-Time Interference Scaffolding and Zero-Overhead Inference Removal",
       "markdown": "reports/07-per-fold-delta-lora-looped-transformers.md",
       "pdf": "reports/07-per-fold-delta-lora-looped-transformers.pdf"
+    },
+    {
+      "id": "EFM-TR-08",
+      "title": "Why Programmatic Tool Calling Failed in Single-GPU 4K RLVR: Context-Budget Cliffs, Prompt-Tax Accounting, and Clean Opt-In Rollback",
+      "markdown": "reports/08-programmatic-tool-calling-4k-context-cliff.md",
+      "pdf": "reports/08-programmatic-tool-calling-4k-context-cliff.pdf"
+    },
+    {
+      "id": "EFM-TR-09",
+      "title": "Low-KL Procedural RLVR on Raw Base Weights: Locally Linear Weight Breeding, Zero-RLHF Executive Control, Sycophancy Recovery, and Reversible Rollback",
+      "markdown": "reports/09-low-kl-procedural-rlvr-linear-weight-breeding-julie.md",
+      "pdf": "reports/09-low-kl-procedural-rlvr-linear-weight-breeding-julie.pdf"
+    },
+    {
+      "id": "EFM-TR-10",
+      "title": "Desktop Discovery Forge: Putting Bell's Theorem, Monism, Ramsey R(5,5), Turan ex(Q_8, C_4), Erdos M_2, and the Zero-Free Reversible Language ONE on Deterministic Rust and Lean 4 Trial",
+      "markdown": "reports/10-desktop-discovery-forge-reversible-qca-bell-one.md",
+      "pdf": "reports/10-desktop-discovery-forge-reversible-qca-bell-one.pdf"
+    },
+    {
+      "id": "EFM-TR-11",
+      "title": "As Below, So Between, So Above: Putting Quantum Mechanics, Condensed Matter, and General Relativity on Deterministic Trial Across 33 Rust Experiments and 24 Standalone Lean 4.37.1 Proofs",
+      "markdown": "reports/11-as-below-so-between-so-above-33-rust-24-lean4.md",
+      "pdf": "reports/11-as-below-so-between-so-above-33-rust-24-lean4.pdf"
     },
     {
       "id": "position-paper-01",
