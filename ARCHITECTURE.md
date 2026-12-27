@@ -35,6 +35,6 @@ All in-house sovereign RLVR runs (`EFM-TR-04`, `05`, `07`, `08`, `09`) operate u
 
 ## 4. Machine-Readable Discovery
 
-Research teams, evaluation harnesses, and agents can inspect all `13` open-source suites (`822` verified tasks), `11` technical reports (`EFM-TR-01`–`11`), and PTaaS engineering scopes directly via:
+Research teams, evaluation harnesses, and agents can inspect all `13` open-source suites (`822` verified tasks), `12` technical reports (`EFM-TR-01`–`12`), and PTaaS engineering scopes directly via:
 - [`llms.txt`](./llms.txt)
 - [`catalog.json`](./catalog.json)
