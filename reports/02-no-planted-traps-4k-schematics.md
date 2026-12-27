@@ -41,7 +41,7 @@ All tasks in this study belong to our Agentic-MME benchmark suite and were gener
 Agents interact with hermetic Docker-packaged HUD MCP environments (`--auto-respond`, `reasoning_effort=high`, `max_tokens=64000`, `max_steps=100` on v9.5 and `max_steps=200` on `eng_blueprints_v1`):
 - **Visual & Compute Tools:** `view_image`, `zoom`, `crop`, `rotate`, `ocr_region`, `search`, `fetch_doc`, `run_python` (with NumPy/OpenCV/Pillow inside the container), and `submit_answer`. Wire images are capped at `1536 px / 240 KB` per MCP return to prevent multi-turn payload overflow (`HTTP 413`) over 100–200 step rollouts.
 - **v9.5 Archival Series (`MME_071–084`):** 4–5 multi-sheet archival scans per task at native 4K resolution paired with a `764`-document corpus (3 active edition-governed docs + decoys).
-- **`eng_blueprints_v1` Curriculum (`60` tasks, frozen at `Agentic-MME@0a572b6` / HUD v26):** `4` engineering worlds × `5` procedural seeds × `3` progressive curriculum rungs (`T1` single-sheet baseline, `T2` multi-sheet visual synthesis with 4 sub-answers, `T3` full cross-sheet engineering takeoff with 5 sub-answers) paired with `285` pack-scoped decoy corpus documents:
+- **`eng_blueprints_v1` Curriculum (`60` tasks, frozen HUD v26 build):** `4` engineering worlds × `5` procedural seeds × `3` progressive curriculum rungs (`T1` single-sheet baseline, `T2` multi-sheet visual synthesis with 4 sub-answers, `T3` full cross-sheet engineering takeoff with 5 sub-answers) paired with `285` pack-scoped decoy corpus documents:
   - *Naval Hull (`NAV-1`, `5` seeds / `15` tasks):* 5 cyanotype sheets per seed (`2800×1860`).
   - *Patrol Cutter (`NAV-2`, `5` seeds / `15` tasks):* 5 naval architecture sheets per seed (`2800×1860`).
   - *PCB Gerber (`PCB`, `5` seeds / `15` tasks):* 5 multi-layer board & schematic sheets per seed (`2800×1868`).
@@ -99,7 +99,7 @@ Why? Because frontier VLMs have largely mastered multi-step symbolic synthesis, 
 
 ### 3.3 Key Finding 2: Banded RLVR Scaling Across the Full Model Ladder (`60/60` `eng_blueprints_v1`)
 
-Across all `60/60` tasks (`20` complete seeds × `3` rungs across `4` worlds — structured commercially as a consolidated **`57`-task Exclusive All-in-One Pack** of `19` seeds plus the **`nav1_s02` 3-rung public demo** `NAV-104/105/106`; `20/20` audited passing traces—all `18` passing T3 traces plus `2` Pass-2 T2 traces—verified `reward_hacking = PASSED` across `5` passing-trace QA runs + `8ddfc6a3`):
+Across all `60/60` tasks (`20` complete seeds × `3` rungs across `4` worlds — spanning `19` private holdout seeds / `57` tasks plus the designated **`nav1_s02` 3-rung public demo** `NAV-104/105/106`; `20/20` audited passing traces—all `18` passing T3 traces plus `2` Pass-2 T2 traces—verified `reward_hacking = PASSED` across `5` passing-trace QA runs + `8ddfc6a3`):
 
 | Rung & Scope | Model | HUD Job(s) | Strict `1.000` | `r_final = 1.0` | Non-Zero Partial (`> 0`) | Mean Reward |
 |---|---|---|---:|---:|---:|---:|
@@ -153,7 +153,7 @@ Every claim in this report is anchored to frozen commits, HUD v17–v26 job IDs,
 
 - **Companion Report (9-World Enterprise Records Saturation):** [EFM-TR-01: Zero Gradient at the Frontier](./01-zero-gradient-at-the-frontier.md) · [PDF](./01-zero-gradient-at-the-frontier.pdf)
 - **Open-Source 3D+2D Zero-Judge Engineering Audit (`BSP3-0101`):** [Harbor Hub (`efm-engineering-audits-v1`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-engineering-audits-v1) · [Prime Intellect Hub](https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-engineering-audits) · [Kaggle Benchmark Leaderboard](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-zero-judge-engineering-audits)
-- **HUD v26 Certification Traceability (`eng_blueprints_v1`, `Agentic-MME@0a572b6`, build `fb192165`):**
+- **HUD v26 Certification Traceability (`eng_blueprints_v1`, frozen build `fb192165`):**
   - `T1` Open-Weight (`Qwen 3.6 Plus`): `4429f23a` · `T1` Small (`Claude Haiku 5.5`): `98c91f55`
   - `T2` Frontier (`Gemini 4 Neon`): `b77716b0`, `36769272`, `a3121da2`, `993bcf5b`
   - `T3` Frontier (`Gemini 4 Neon`): `d0694ab5`, `d8b91649`, `ad31d707`, `979c8a63`, `98914184`, `4de6fbdd`, `b19fdaec`, `0ea8d87e`, `20713c6e`, `776cd598`, `56fa2b56`

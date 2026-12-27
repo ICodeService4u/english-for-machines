@@ -33,7 +33,7 @@ All unseen holdout evaluations share an identical paired benchmark (`24` complet
 | `Julie-r18` | `—` *(unlogged)* | `42 / 96` (`43.75%`) | **`50 / 96` (`52.08%`)** | **`+8.33 pp`** | Training-time regularizer |
 | **`Julie-r19`** | **`0.03510` (`13×`)** | **`48 / 96` (`50.00%`)** | `43 / 96` (`44.79%`) | **`-5.21 pp` (SIGN FLIP)** | **Load-bearing reasoning organs** |
 
-*\*Note: `45/96` is the frozen `Arm B step_0048` paired causal-ablation re-evaluation (`EFM-TR-07` §5.2), matching the exact seed/protocol used for `Zero-Delta` (`52/96`); the original online Gate 4 eval was `49/96`.*
+*Note: `45/96` is the frozen `Arm B step_0048` paired causal-ablation re-evaluation (`EFM-TR-07` §5.2), matching the exact seed/protocol used for `Zero-Delta` (`52/96`); the original online Gate 4 eval was `49/96`.*
 
 Across early rounds, unbolting per-fold deltas consistently improved unseen holdout accuracy (`3/3` replications). By `Julie-r19`, once cumulative fold-delta norm crossed `~0.035`, stripping the deltas actively damaged accuracy (`-5/96`), marking an empirical phase transition from interference scaffold to co-adapted internal circuit.
 
@@ -41,15 +41,15 @@ Across early rounds, unbolting per-fold deltas consistently improved unseen hold
 
 ## 2. Locally Linear Weight Breeding (`61 / 96` = `63.54%`) vs. `TIES` and SFT Overwrite
 
-Because `Julie-r12-v2` (records/IAM specialist: `51/96`, `records 39/40`, `cyber 9/32`, `formal_math 3/24`) and `Julie-r18` (post-`sympy` math/cyber specialist: `50/96` ZD, `records 30/40` normal) both stayed inside a tight low-KL basin (`kl_k3 < 0.016`) anchored to frozen `Inkling-2-Mini-Base`, plain `50/50` linear averaging combined both specialists without destructive interference:
+Because `Julie-r12-v2` (records/IAM specialist: `51/96`, `records 39/40`, `cyber 9/32`, `formal_math 3/24`) and `Julie-r18` (post-`sympy` math/cyber specialist: `50/96` ZD, `records 37/40`, `cyber 8/32`, `formal_math 5/24`) both stayed inside a tight low-KL basin (`kl_k3 < 0.016`) anchored to frozen `Inkling-2-Mini-Base`, plain `50/50` linear averaging combined both specialists without destructive interference:
 
-| Model / Merge Strategy | Overall (`96`) | `records` (`40`) | `cyber_proto` (`32`) | `formal_math` (`24`) | Paired McNemar vs. Linear Merge |
+| Model / Merge Strategy | Overall (`96`) | `records` (`40`) | `cyber_proto` (`32`) | `formal_math` (`24`) | Delta vs. Linear (`Row − Linear`) |
 |---|---:|---:|---:|---:|---|
 | **`merged_r12_r18_linear` (50/50 Shared-Trunk Linear)** | **`61 / 96` (`63.54%`)** | **`40 / 40` (`100.0%`)** | **`12 / 32` (`37.5%`)** | **`9 / 24` (`37.5%`)** | Reference (`95% CI [53.6%, 72.5%]`) |
-| `merged_r12_r18_ties` (TIES sign-elect/trim) | `53 / 96` (`55.21%`) | — | — | — | `-8/96` (`-8.33 pp` worse than linear) |
-| Prior All-Time Record (`TR-07` ZD) | `52 / 96` (`54.17%`) | `39 / 40` (`97.5%`) | `9 / 32` (`28.1%`) | `4 / 24` (`16.7%`) | `+9/96` (`+9.38 pp`, **`p = 0.0117`**) |
-| Parent A (`Julie-r12-v2`) | `51 / 96` (`53.13%`) | `39 / 40` (`97.5%`) | `9 / 32` (`28.1%`) | `3 / 24` (`12.5%`) | `+10/96` (`+10.42 pp`, **`p = 0.0063`**) |
-| Parent B (`Julie-r18` ZD) | `50 / 96` (`52.08%`) | — | — | — | `+11/96` (`+11.46 pp`, **`p = 0.0127`**) |
+| `merged_r12_r18_r15_ties` (3-way TIES sign-elect/trim) | `53 / 96` (`55.21%`) | `39 / 40` (`97.5%`) | `10 / 32` (`31.3%`) | `4 / 24` (`16.7%`) | `-8/96` (`-8.33 pp` vs. linear) |
+| Prior All-Time Record (`TR-07` ZD) | `52 / 96` (`54.17%`) | `39 / 40` (`97.5%`) | `9 / 32` (`28.1%`) | `4 / 24` (`16.7%`) | `-9/96` (`-9.38 pp`, **`p = 0.0117`**) |
+| Parent A (`Julie-r12-v2`) | `51 / 96` (`53.12%`) | `39 / 40` (`97.5%`) | `9 / 32` (`28.1%`) | `3 / 24` (`12.5%`) | `-10/96` (`-10.42 pp`, **`p = 0.0063`**) |
+| Parent B (`Julie-r18` ZD) | `50 / 96` (`52.08%`) | `37 / 40` (`92.5%`) | `8 / 32` (`25.0%`) | `5 / 24` (`20.8%`) | `-11/96` (`-11.46 pp`, **`p = 0.0127`**) |
 | `Julie-r20` (Blanket Stage A SFT overwrite) | `52 / 96` (`54.17%`) | `39 / 40` (`97.5%`) | `10 / 32` (`31.3%`) | `3 / 24` (`12.5%`) | `-9/96` (SFT clobbered `formal_math`) |
 | `Julie-r22` (Direct RLVR, 3 cold-start regimes) | `53 / 96` (`55.21%`) | `40 / 40` (`100.0%`) | `10 / 32` (`31.3%`) | `3 / 24` (`12.5%`) | `-8/96` (`0/17` active `formal_math` groups) |
 

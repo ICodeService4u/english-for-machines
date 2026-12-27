@@ -7,31 +7,34 @@
 >
 > — English for Machines
 
-This document summarizes the engineering standards shared across English for Machines' RL environments and verified agent trace lines.
+This document summarizes the deterministic verification and sovereign RLVR engineering standards shared across English for Machines' open-source benchmark commons (`13` suites / `822` verified tasks), sovereign open-weight post-training (**Julie**), and Post-Training as a Service (PTaaS) engagements.
 
 ## 1. Zero LLM Judges — Deterministic Code Verification Only
 
-Every task pass/fail decision (`0` or `1`) is decided entirely in deterministic code — with strict binary (`0.0`/`1.0`) evaluation and optional hard-guarded partial RLVR shaping where `passed == True` iff `reward == 1.0`:
+Every task pass/fail decision (`0` or `1`) is decided entirely in deterministic compiled code (**`$0.00` per-rollout judge API cost**, **`0` external LLM API calls** in clean-room procedural synthesis, **`0` closed-model teacher distillation**), with strict binary (`0.0`/`1.0`) evaluation and optional hard-guarded partial RLVR shaping where `passed == True` iff `reward == 1.0`:
 
-- **Compiled Zero-Dependency Rust (`factory_core` — open-sourced under [`verifiers/factory_core/`](./verifiers/factory_core/)):** Enterprise and science records environments ship with a self-contained Rust grader (`cargo build --release --locked`, zero external crates) that verifies workspace SHA-256 digests, parses exact integer/fixed-point figures without IEEE-754 float drift, checks simulated app states, and runs identically across Linux, macOS, and Windows.
-- **Cleanroom Proof Checker + Lean 4 Kernel:** Formal math environments pair a millisecond Rust front-end (`31 ms` vs `23.8 s` on a 6-proof suite; `24.8×` wall-clock / `~99×` per-core over 4-worker Lean 4 on 68 proofs) with full zero-sorry Lean 4 kernel verification and a SHA-256 cryptographic statement lock.
-- **Adversarial Minimax Game Engines:** Text game environments (`Upstream`, `Park It`) run in compiled Rust with procedural seed generation (`100,500` seeds), exact minimax sample budgets, and pre-ship validation gates proving `66` scripted shortcut bots score `0.0%` while the exact reference solver scores `500/500`.
-- **Multiplicative 4K Multimodal Grading:** Vision-language environments (`3840x2400` exhibits + archived governing docs) compute `reward = M_final * M_visual * M_search * M_interleaving` (with hard `0.0` anti-gaming guards on ungrounded guesses and hedging), enforcing crop containment, crop-area bounds, document retrieval, and multi-exhibit interleaving to block guessing, hedging, and decoy exploits.
+- **Compiled Zero-Dependency Rust (`factory_core` — open-sourced under [`verifiers/factory_core/`](./verifiers/factory_core/)):** Enterprise and science records suites (`627` tasks) ship with a self-contained Rust grader (`cargo build --release --locked`, `0` external crates) that verifies workspace SHA-256 digests, parses exact integer/fixed-point figures without IEEE-754 float drift, checks simulated app states, and runs identically across Linux, macOS, and Windows.
+- **Clean-Room Formal Proof Checker + Lean 4 Kernel (`efmc 0.3.2` + Mathlib 4 / Leaner `0.7.0`):** Formal math, defensive protocol safety, theoretical physics, astrophysics, and theoretical chemistry suites pair a millisecond Rust front-end (`31 ms` vs `23.8 s` on a 6-proof suite; `24.8×` wall-clock / `~99×` per-core over 4-worker Lean 4 on 68 proofs) with full zero-sorry Lean 4 kernel verification (`0 sorryAx`, standard axioms `[propext, Classical.choice, Quot.sound]` only) and a SHA-256 cryptographic statement lock.
+- **Proof-Carrying Prose (`EFM-IR`):** Regulatory and safety audit tasks compile structured evidence claims through a zero-dependency Rust IR checker (`< 0.15 ms`, `0 / 364` shortcut bypasses, `0` LLM judges).
+- **Reversible Circuit & Scientific Discovery Verifiers (`onec` + Pure Lean 4.37.1):** Zero-free reversible circuit synthesis (`onec`, `0.27 ms` in-process / `6.6–7.1 ms` CLI) and parameterized Micro/Meso/Macro physics & extremal combinatorics verifiers check exact bijections, rational bounds (`u128`), and algebraic witnesses with `24/24` archived Lean 4.37.1 reference templates.
+- **Multiplicative 4K Multimodal Grading (`mme-grader`):** Vision-language engineering audits (`3840x2400` exhibits + archived governing docs) compute `reward = M_final * M_visual * M_search * M_interleaving` with hard `0.0` anti-gaming guards on ungrounded guesses, hedging, and oversized crops (`0 / 350` exploit bypasses on `BSP3-0101`).
 
-## 2. Proven Both Ways & Rule P6 (Zero Format-Fail Poison)
+## 2. Proven Both Ways & Fair-Grading Law (Zero Form-Fault Poison)
 
-Before any task ships:
-1. **Reference Pass:** The canonical reference reply passes every check (`reward = 1.0`).
-2. **Untouched Fail:** An untouched desk or no-tool run fails (`reward = 0.0`).
-3. **Rule P6 (Wrong Value Only):** Every calibrated failure in an Exclusive Fail Pack is audited to be a genuinely wrong value or missing state transition — never a formatting mismatch or brittle parser glitch that would poison RLVR gradients.
+Before any benchmark task or RLVR factory ships:
+1. **Reference Pass (`oracle == 1.000`):** The canonical reference solution passes every check (`reward = 1.0`).
+2. **Untouched Fail (`nop == 0.000`):** An untouched workspace or no-tool run fails (`reward = 0.0`).
+3. **Fair-Grading Law (Wrong Value Only):** Every failure is forensically audited to be a genuinely wrong value, missing state transition, or invalid proof — never a formatting mismatch, phrasing nitpick, or brittle parser glitch that would poison RLVR gradients.
+4. **Hermetic Isolation:** Public Harbor Hub and Prime Intellect Environments Hub suites run offline (`network_mode = "no-network"`, `verifier.environment_mode = "separate"`) with compiled binaries and zero leaked answer keys.
 
-## 3. Strict Separation Between RL Tasks and Agent Traces
+## 3. Sovereign Open-Weight Post-Training (`Julie`) & Clean-Room Provenance
 
-- **Task Packs (Exclusive & Golden):** Ship **zero model traces**. They contain the frozen synthetic world, Docker MCP tool runtime, compiled deterministic grader, reference reply, and documentation.
-- **Verified Agent Trace Packs:** Sold as separate non-exclusive SKUs generated exclusively on **permissively licensed open-weight models (MIT DeepSeek)** inside invented zero-PII worlds. Each pack includes code-verified passing SFT trajectories (`reward = 1.0`), graded trajectories, and matched **DPO preference pairs** (winning vs. failing trajectory on the exact same task) with full model and grader provenance.
+All in-house sovereign RLVR runs (`EFM-TR-04`, `05`, `07`, `08`, `09`) operate under strict clean-room rules:
+- **Zero closed-model distillation:** Training corpora and online RLVR rollouts use zero outputs from closed proprietary APIs — strictly open-weight models (`Inkling-2-Mini-Base`, `Qwen2.5-7B`, `Qwen2.5-VL-7B`) graded by compiled deterministic verifiers.
+- **Training-vs-Serving Parity Gates:** Every checkpoint passes strict PyTorch-vs-serving logit/parity checks before any evaluation score is logged (`EFM-TR-04`, `EFM-TR-07`), alongside cryptographic SHA-256 run ledgers and held-out McNemar promotion gates (`EFM-TR-08`).
 
 ## 4. Machine-Readable Discovery
 
-Buyer agents and evaluation harnesses can inspect the complete public listing catalog directly via:
+Research teams, evaluation harnesses, and agents can inspect all `13` open-source suites (`822` verified tasks), `11` technical reports (`EFM-TR-01`–`11`), and PTaaS engineering scopes directly via:
 - [`llms.txt`](./llms.txt)
 - [`catalog.json`](./catalog.json)
