@@ -10,14 +10,14 @@
 
 ## Abstract
 
-Programmatic Tool Calling (PTC) inside a persistent per-episode Python runtime has emerged as a high-leverage agent harness on long-context frontier models (`32K–128K` context windows). We implemented a hardened, zero-crash persistent Python PTC runtime (`127/127` adversarial sandbox security tests passing, preloaded symbolic math, isolated `-I -S` execution) behind an opt-in flag inside our single-GPU sovereign RLVR training loop (**Julie**, built on `thinkingmachines/Inkling-2-Mini-Base`, `4,096`-token context budget, `1× 96 GB` RTX PRO 6000 Blackwell GPU, `100%` clean-room procedural synthesis with zero external LLM API calls and `$0.00` per-rollout judge API cost).
+Programmatic Tool Calling (PTC) inside a persistent per-episode Python runtime has emerged as a high-leverage agent harness on long-context frontier models (`32K–128K` context windows). We implemented a hardened, zero-crash persistent Python PTC runtime (isolated `-I -S` execution with audit hooks, preloaded symbolic math, and adversarial sandbox tests passing) behind an opt-in flag inside our single-GPU sovereign RLVR training loop (**Julie**, built on `thinkingmachines/Inkling-2-Mini-Base`, `4,096`-token context budget, `1× 96 GB` RTX PRO 6000 Blackwell GPU, `100%` clean-room procedural synthesis with zero external LLM API calls and `$0.00` per-rollout judge API cost).
 
 In a controlled paired-seed promotion gate (`96` completely unseen holdout rollouts per arm across `24` tasks × `k = 4`, identical seed `20261236`), **our promotion gate rejected PTC (`AB_REJECTED`)**:
 
 1. **Overall unseen strict binary pass rate dropped `-8.33 pp`:** Baseline (`Julie-r15`, PTC OFF) scored **`45 / 96` (`46.88%`, 95% Wilson CI `[37.21%, 56.78%]`)** vs. Treatment (`Julie-r17`, PTC ON) **`37 / 96` (`38.54%`, 95% CI `[29.43%, 48.54%]`)** — paired exact two-sided McNemar `p = 0.1153` (`14` baseline-only wins vs. `6` treatment-only wins).
 2. **Zero sandbox bugs, `5.0×` context-limit explosion:** Forensic audit of all `190` Stage B RLVR traces recorded **`0` PTC runtime crashes** and **`0` symbolic-math import errors**. Instead, fixed PTC API prompt and scaffolding overhead caused `4,096`-token `context_limit` aborts to explode **`5.0×`** overall (**`4 / 96 = 4.2%` → `20 / 96 = 20.8%`**) and **`4.75×`** on hard formal-math and defensive-cyber proofs (**`4 / 56 = 7.1%` → `19 / 56 = 33.9%`**), collapsing `formal_math` from `7 / 24` (`29.2%`) down to `1 / 24` (`4.2%`).
 3. **Asymmetric prompt tax (`3.16%` adoption vs. `100%` tax):** Across `190` online RLVR traces after 1-epoch clean-room warm-up, Julie invoked programmatic `efm.*` helpers on only **`6 / 190` episodes (`3.16%`)**, meaning `96.8%` of rollouts paid the fixed context overhead without collecting multi-turn savings.
-4. **Honest scientific caveat & hardware throughput audit:** Because `r15` and `r17` also differed in Stage A warm-up mix and training seed batch, we report this explicitly as an empirical Gate 4 rejection field note pending a frozen-checkpoint `4K` vs. `16K` context-crossover ablation. Alongside the A/B, hardware profiling documented a **`3.9×` compute-unit-per-step penalty** on `A100-SXM4-80GB` (`2.46 tok/s @ 13.10 CU/hr`) versus `RTX PRO 6000 Blackwell 96 GB` (`8.79–9.05 tok/s @ 12.35 CU/hr`) on eager-attention looped MoE decoding.
+4. **Honest scientific caveat & hardware throughput audit:** Because `r15` and `r17` also differed in Stage A warm-up mix and training seed batch, we report this explicitly as an empirical Gate 4 rejection field note pending a frozen-checkpoint `4K` vs. `16K` context-crossover ablation. Alongside the A/B, hardware profiling documented a **`3.8–3.9×` compute-unit-per-step penalty** on `A100-SXM4-80GB` (`2.46 tok/s @ 13.10 CU/hr`) versus `RTX PRO 6000 Blackwell 96 GB` (`8.79–9.05 tok/s @ 12.35 CU/hr`; `3.90×` at `9.05 tok/s`) on eager-attention looped MoE decoding.
 
 Publishing negative promotion-gate results alongside wins illustrates why harness scaffolding is never free: every token spent documenting a richer runtime directly subtracts from reasoning headroom under tight single-GPU context budgets.
 
@@ -29,7 +29,7 @@ Across our first 15 sovereign RLVR rounds on `Inkling-2-Mini-Base`, stateless JS
 
 Under our **4-Gate Research Decision Rule**, we implemented persistent Python PTC strictly behind an opt-in configuration flag (`default = false`) with three engineering safeguards:
 
-- **Hardened Sandbox Isolation:** Executed inside `-I -S` isolated Python processes with audit hooks and an allowlisted module finder preloading `sympy` while blocking training frameworks, internal harness packages, network access, and frame inspection (`127 / 127` adversarial security tests passing).
+- **Hardened Sandbox Isolation:** Executed inside `-I -S` isolated Python processes with audit hooks and an allowlisted module finder preloading `sympy` while blocking training frameworks, internal harness packages, network access, and frame inspection.
 - **Clean-Room Stage A Warm-Up (`0` Closed-Model Traces):** 1-epoch supervised warm-up (`136` verified clean-room trajectories combining `68` deterministic PTC oracle scripts and `68` harvested prior-round winning trajectories, zero external LLM API calls, zero closed-model teacher distillation).
 - **Stage B Online Dr. GRPO (`48` Steps):** Ran on a single `96 GB` Blackwell GPU (`kl_k3 = 0.00900`, `parity_status = PASS`, `0` NaNs, `0` passing `sorryAx`, `58 / 190 = 30.5%` training clean pass rate).
 
@@ -51,7 +51,7 @@ Both arms were evaluated on the identical frozen unseen holdout suite (`24` task
 | Hard `cyber + math` `context_limit` Aborts (`56`) | **`4 / 56` (`7.1%`)** | **`19 / 56` (`33.9%`)** | **`+15` (`4.75×` surge)** |
 
 - **Paired Contingency Table (`n = 96`):** `both_pass = 31`, `baseline_only = 14`, `treatment_only = 6`, `both_fail = 45` (exact two-sided McNemar `p = 0.1153`).
-- **Notable Bright Spot:** Treatment recorded our first unseen pass on `cyber_rate_limiter_dos` (`1 / 8`), confirming the persistent sandbox worked cleanly when invoked.
+- **Notable Bright Spot:** Treatment recorded our first unseen pass on `cyber_rate_limiter_dos` (`1 / 8`), which also persisted in the subsequent non-PTC `Julie-r18` checkpoint (`1 / 8`).
 - **Promotion Gate Verdict:** **`AB_REJECTED`** — keep PTC `default = false` under `4,096`-token single-GPU budgets.
 
 ---
@@ -70,8 +70,8 @@ Inspecting 100% of training and holdout traces ruled out software bugs:
 
 Because PTC was gated strictly behind an opt-in flag:
 
-- **Zero wasted lineage:** We rolled back to `Julie-r15` (`45 / 96`) with zero weight contamination and launched `Julie-r18` cleanly without PTC prompt overhead, immediately dropping `context_limit` aborts `5.0×` back down to `4 / 96` and lifting unseen holdout to **`50 / 96` (`52.08%`)** (Zero-Delta) — which then became one parent of our `61 / 96` (`63.54%`) linear-merge champion ([EFM-TR-09](./09-low-kl-procedural-rlvr-linear-weight-breeding-julie.md)).
-- **Surrounding upgrades kept active:** Safe `-I -S` `sympy` preloading, per-family saturation throttling (`>= 80%` pass rate throttled to prevent intra-domain collapse), and verifier form-fault fixes all stayed live on `main`.
+- **Zero wasted lineage:** We rolled back to `Julie-r15` (`45 / 96` Normal mode) with zero weight contamination and launched `Julie-r18` cleanly without PTC prompt overhead, immediately dropping `context_limit` aborts `5.0×` back down to `4 / 96`. Under identical Normal mode, `Julie-r18` scored `42 / 96` (`43.75%`, with `formal_math` under-sampled mid-run), while unbolting per-fold deltas (`Zero-Delta`, `EFM-TR-07`) lifted `Julie-r18` to **`50 / 96` (`52.08%`)** — which then became one parent of our `61 / 96` (`63.54%`) linear-merge champion ([EFM-TR-09](./09-low-kl-procedural-rlvr-linear-weight-breeding-julie.md)).
+- **Surrounding upgrades kept active:** Safe `-I -S` `sympy` preloading, per-family saturation throttling to prevent intra-domain collapse, and verifier form-fault fixes all stayed live on `main`.
 - **Dormant Crossover Readiness:** Keeping PTC tested and dormant (`default = false`) lets us run an exact frozen-checkpoint `4K` vs. `16K` context-crossover experiment as soon as sequence length scales past `8,192` tokens.
 
 ---
