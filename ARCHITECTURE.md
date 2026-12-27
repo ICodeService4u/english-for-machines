@@ -16,7 +16,7 @@ Every task pass/fail decision (`0` or `1`) is decided entirely in deterministic 
 - **Compiled Zero-Dependency Rust (`factory_core` — open-sourced under [`verifiers/factory_core/`](./verifiers/factory_core/)):** Enterprise and science records suites (`627` tasks) ship with a self-contained Rust grader (`cargo build --release --locked`, `0` external crates) that verifies workspace SHA-256 digests, parses exact integer/fixed-point figures without IEEE-754 float drift, checks simulated app states, and runs identically across Linux, macOS, and Windows.
 - **Clean-Room Formal Proof Checker + Lean 4 Kernel (`efmc 0.3.2` + Mathlib 4 / Leaner `0.7.0`):** Formal math, defensive protocol safety, theoretical physics, astrophysics, and theoretical chemistry suites pair a millisecond Rust front-end (`31 ms` vs `23.8 s` on a 6-proof suite; `24.8×` wall-clock / `~99×` per-core over 4-worker Lean 4 on 68 proofs) with full zero-sorry Lean 4 kernel verification (`0 sorryAx`, standard axioms `[propext, Classical.choice, Quot.sound]` only) and a SHA-256 cryptographic statement lock.
 - **Proof-Carrying Prose (`EFM-IR`):** Regulatory and safety audit tasks compile structured evidence claims through a zero-dependency Rust IR checker (`< 0.15 ms`, `0 / 364` shortcut bypasses, `0` LLM judges).
-- **Reversible Circuit & Scientific Discovery Verifiers (`onec` + Pure Lean 4.37.1):** Zero-free reversible circuit synthesis (`onec`, `0.27 ms` in-process / `6.6–7.1 ms` CLI) and parameterized Micro/Meso/Macro physics & extremal combinatorics verifiers check exact bijections, rational bounds (`u128`), and algebraic witnesses with `24/24` archived Lean 4.37.1 reference templates.
+- **Reversible Circuit & Scientific Discovery Verifiers (`onec` + Pure Lean 4.37.1):** Zero-free reversible circuit synthesis (`onec`, `0.27 ms` in-process / `6.6–7.1 ms` CLI) and parameterized 4-Realm Quartet (Micro/Meso/Macro/Bio) & extremal combinatorics verifiers check exact bijections, rational bounds (`u128`), and algebraic witnesses across `44/44` families with `32/32` archived Lean 4.37.1 reference templates.
 - **Multiplicative 4K Multimodal Grading (`mme-grader`):** Vision-language engineering audits (`3840x2400` exhibits + archived governing docs) compute `reward = M_final * M_visual * M_search * M_interleaving` with hard `0.0` anti-gaming guards on ungrounded guesses, hedging, and oversized crops (`0 / 350` exploit bypasses on `BSP3-0101`).
 
 ## 2. Proven Both Ways & Fair-Grading Law (Zero Form-Fault Poison)
@@ -35,6 +35,6 @@ All in-house sovereign RLVR runs (`EFM-TR-04`, `05`, `07`, `08`, `09`) operate u
 
 ## 4. Machine-Readable Discovery
 
-Research teams, evaluation harnesses, and agents can inspect all `13` open-source suites (`822` verified tasks), `12` technical reports (`EFM-TR-01`–`12`), and PTaaS engineering scopes directly via:
+Research teams, evaluation harnesses, and agents can inspect all `13` open-source suites (`822` verified tasks), `13` technical reports (`EFM-TR-01`–`13`), and PTaaS engineering scopes directly via:
 - [`llms.txt`](./llms.txt)
 - [`catalog.json`](./catalog.json)
