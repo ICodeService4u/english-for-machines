@@ -88,7 +88,7 @@ Take four completely different professional domains from `EFM-TR-01`, all execut
 | **Accounting Firm** (*Finance R2*) | 4 file + 4 live apps (30 tools) | 85 | **0** | **100.0%** |
 | **Combined Across 4 Unrelated Domains** | **Up to 362 files + 4 apps** | **371** | **0 / 371** | **100.0%** |
 
-*\*Note on ladder gating: HUD screening follows our Small (`Claude Haiku 5.5`) → Mid (`Sonnet 5.5` / `Gemini 3.8 Flash`) → Frontier (`Opus 5.5` / `Gemini 4 Neon`) escalation ladder, so tasks cleared by Small or Mid are not re-billed on HUD Frontier; every Mid-rung fail in Sky Lab and SaaS passed HUD Frontier, and in-house Frontier swept `44 / 44` Tier-5 tasks across Chemistry Lab (`20/20`) and Accounting Firm (`24/24`).*
+*(Note on ladder gating: HUD screening follows our Small (`Claude Haiku 5.5`) → Mid (`Sonnet 5.5` / `Gemini 3.8 Flash`) → Frontier (`Opus 5.5` / `Gemini 4 Neon`) escalation ladder, so tasks cleared by Small or Mid are not re-billed on HUD Frontier; every Mid-rung fail in Sky Lab and SaaS passed HUD Frontier, and in-house Frontier swept `44 / 44` Tier-5 tasks across Chemistry Lab (`20/20`) and Accounting Firm (`24/24`).)*
 
 Changing the domain skin across *Astrophysics*, *SaaS*, *Chemistry*, and *Accounting* changes frontier failure rate by **exactly `0.0` percentage points**. Even across all 9 synthetic worlds (`764` clean tasks), total frontier fails sit at `0.26%` (`2/764`).
 
