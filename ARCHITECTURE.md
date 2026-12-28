@@ -29,12 +29,12 @@ Before any benchmark task or RLVR factory ships:
 
 ## 3. Sovereign Open-Weight Post-Training (`Julie`) & Clean-Room Provenance
 
-All in-house sovereign RLVR runs (`EFM-TR-04`, `05`, `07`, `08`, `09`, `13`, `14`) operate under strict clean-room rules:
+All in-house sovereign RLVR runs (`EFM-TR-04`, `05`, `07`, `08`, `09`, `13`, `14`, `15`) operate under strict clean-room rules:
 - **Zero closed-model distillation:** Training corpora and online RLVR rollouts use zero outputs from closed proprietary APIs — strictly open-weight models (`Inkling-2-Mini-Base`, `Qwen2.5-7B`, `Qwen2.5-VL-7B`) graded by compiled deterministic verifiers.
-- **Training-vs-Serving Parity Gates:** Every checkpoint passes strict PyTorch-vs-serving logit/parity checks before any evaluation score is logged (`EFM-TR-04`, `EFM-TR-07`), alongside cryptographic SHA-256 run ledgers and held-out McNemar promotion gates (`EFM-TR-08`, `EFM-TR-14`).
+- **Training-vs-Serving Parity Gates:** Every checkpoint passes strict PyTorch-vs-serving logit/parity checks before any evaluation score is logged (`EFM-TR-04`, `EFM-TR-07`), alongside cryptographic SHA-256 run ledgers and held-out McNemar promotion gates (`EFM-TR-08`, `EFM-TR-14`, `EFM-TR-15`).
 
 ## 4. Machine-Readable Discovery
 
-Research teams, evaluation harnesses, and agents can inspect all `13` open-source suites (`822` verified tasks), `14` technical reports (`EFM-TR-01`–`14`), and PTaaS engineering scopes directly via:
+Research teams, evaluation harnesses, and agents can inspect all `13` open-source suites (`822` verified tasks), `15` technical reports (`EFM-TR-01`–`15`), and PTaaS engineering scopes directly via:
 - [`llms.txt`](./llms.txt)
 - [`catalog.json`](./catalog.json)
