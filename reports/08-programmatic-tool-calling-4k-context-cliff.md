@@ -31,7 +31,7 @@ Under our **4-Gate Research Decision Rule**, we implemented persistent Python PT
 
 - **Hardened Sandbox Isolation:** Executed inside `-I -S` isolated Python processes with audit hooks and an allowlisted module finder preloading `sympy` while blocking training frameworks, internal harness packages, network access, and frame inspection.
 - **Clean-Room Stage A Warm-Up (`0` Closed-Model Traces):** 1-epoch supervised warm-up (`136` verified clean-room trajectories combining `68` deterministic PTC oracle scripts and `68` harvested prior-round winning trajectories, zero external LLM API calls, zero closed-model teacher distillation).
-- **Stage B Online Dr. GRPO (`48` Steps):** Ran on a single `96 GB` Blackwell GPU (`kl_k3 = 0.00900`, `parity_status = PASS`, `0` NaNs, `0` passing `sorryAx`, `58 / 190 = 30.5%` training clean pass rate).
+- **Stage B Online Dr. GRPO (`48` Steps):** Ran on a single `96 GB` Blackwell GPU (`kl_k3 = 0.00900`, `parity_status = PASS`, `0` NaNs, `0` passing `sorryAx`, `58 / 190 = 30.5%` training clean pass rate across `190` valid traces out of `192` rollout slots).
 
 ---
 
@@ -46,12 +46,12 @@ Both arms were evaluated on the identical frozen unseen holdout suite (`24` task
 | Defensive `cyber_proto` (`32`) | `4 / 32` (`12.5%`) | `5 / 32` (`15.6%`) | `+1` (`+3.1 pp`) |
 | `formal_math` (`24`) | **`7 / 24` (`29.2%`)** | **`1 / 24` (`4.2%`)** | **`-6` (`-25.0 pp`)** |
 | `t4_extremal` Hard Subset (`8`) | **`5 / 8` (`62.5%`)** | **`0 / 8` (`0.0%`)** | **`-5` (`-62.5 pp`)** |
-| Clean `finish` Stops | `89 / 96` (`92.7%`) | `75 / 96` (`78.1%`) | `-14` |
+| Clean `finish` Stops | `89 / 96` (`92.7%`) | `75 / 96` (`78.1%`) | `-14` (`-14.6 pp`) |
 | **`4,096`-Token `context_limit` Aborts** | **`4 / 96` (`4.2%`)** | **`20 / 96` (`20.8%`)** | **`+16` (`5.0×` surge)** |
 | Hard `cyber + math` `context_limit` Aborts (`56`) | **`4 / 56` (`7.1%`)** | **`19 / 56` (`33.9%`)** | **`+15` (`4.75×` surge)** |
 
 - **Paired Contingency Table (`n = 96`):** `both_pass = 31`, `baseline_only = 14`, `treatment_only = 6`, `both_fail = 45` (exact two-sided McNemar `p = 0.1153`).
-- **Notable Bright Spot:** Treatment recorded our first unseen pass on `cyber_rate_limiter_dos` (`1 / 8`), which also persisted in the subsequent non-PTC `Julie-r18` checkpoint (`1 / 8`).
+- **Notable Bright Spot:** Treatment recorded our first unseen pass on `cyber_rate_limiter_dos` (`1 / 8`, confirmed in `r17_gate4_holdout.json`), which also persisted as the first non-PTC pass in the subsequent `Julie-r18` checkpoint (`1 / 8`).
 - **Promotion Gate Verdict:** **`AB_REJECTED`** — keep PTC `default = false` under `4,096`-token single-GPU budgets.
 
 ---

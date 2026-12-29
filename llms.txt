@@ -39,6 +39,7 @@ Machine-readable index: catalog.json (same folder). Repository: https://github.c
 - EFM-TR-15: Twelve Kilobytes Moves a 128-Expert Looped MoE: Native Router-Bias RLVR Doubles Zero-System-Prompt Accuracy, Eliminates Phantom Tool Calls, and Exposes the Top-8 Expert Boundary Cliff (reports/15-12kb-moe-router-bias-switchboard-top8-cliff.md)
 - EFM-TR-16: Falsifying Our Own Confound Hypothesis: Intrinsic Activation-Space Interference in Looped-Attention direct_sum, 100% Blind Top-1 Routing, and Julie's Record 8/19 Direct-Answer Unlock on Proof-Carrying E-Graph RLVR (reports/16-intrinsic-looped-attention-interference-blind-top1-routing-egraph.md)
 - Position Paper: Who Defines the Reward? by Brian Kam (reports/who-defines-the-reward.pdf)
+- Guide: MME Grader 0.3.2 Plain-English Guide (reports/mme-grader-plain-english-guide.pdf)
 
 ## Post-Training as a Service (PTaaS), Research Collaboration & Contact
 

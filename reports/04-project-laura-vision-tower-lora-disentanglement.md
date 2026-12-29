@@ -181,7 +181,7 @@ Between Historical Arm 3 (`rp=1.05`) and Controlled LM-Only (`rp=1.00`), overall
 | 2W Supervised (`SFT-2W`) | RTX PRO 6000 / A100 (80 GB) | Rank-64 LoRA (`584` fp32 tensors) | `400` trajectories (`200` Panel + `200` Piping) |
 | 2W GRPO (Steps 1–50; 51–97) | RTX PRO 6000 → A100 SXM4 (80 GB) | Resumed from Step 50 w/ clamped `k3` | Step 50 & Step 90 checkpoints evaluated |
 | Audit Stage 1 (Cross-Engine Parity) | RTX PRO 6000 Blackwell (96 GB) | HF Arms 1–2 vs. `vLLM` Arms 3, 4a, 4b | Preregistered `16`-task, `2,321`-token gate |
-| Audit Stage 2 (`65` Controlled Suites) | NVIDIA A100-SXM4 (80 GB) | Stage 2A Full (`584`) vs. 2B LM-Only (`392`) | `T=0.0`, `rp=1.00`, `100` paired scorecards |
+| Audit Stage 2 (`65` Controlled Suites) | NVIDIA A100-SXM4 (80 GB) | Stage 2A Full (`584`) vs. 2B LM-Only (`392`) | `T=0.0`, `rp=1.00` (`65` new suites + `35` hist. `rp=1.05` = `100` total scorecards) |
 
 *Pinned software environment:* `Python 3.13.18`, `PyTorch 2.14.0+cu130`, `Transformers 5.24.1`, `PEFT 0.22.0`, and `vLLM 0.35.0`. AI tools assisted with software engineering, diagnostic analysis, statistical scripting, plotting, editing, and typesetting; the authors take full responsibility for experimental design, verification criteria, execution, and interpretation.
 

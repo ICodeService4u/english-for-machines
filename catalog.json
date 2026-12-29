@@ -270,6 +270,11 @@
       "id": "position-paper-01",
       "title": "Who Defines the Reward? (by Brian Kam)",
       "pdf": "reports/who-defines-the-reward.pdf"
+    },
+    {
+      "id": "guide-01",
+      "title": "MME Grader 0.3.2 Plain-English Guide",
+      "pdf": "reports/mme-grader-plain-english-guide.pdf"
     }
   ],
   "services": [

@@ -10,7 +10,7 @@
 
 ## Abstract
 
-Can a single desktop CPU running zero-dependency Rust (`0` external crates, `< 105 MB` RAM, `$0.00` cloud compute) paired with standalone Lean 4.37.1 (`0 sorryAx`, `0 native_decide`, `0` external Lean dependencies) serve as an uncompromising empirical referee for foundational physics, extremal combinatorics, and reversible programming-language design?
+Can a single desktop CPU running zero-dependency Rust (`0` external crates, `< 105 MB` RAM, zero cloud compute) paired with standalone Lean 4.37.1 (`0 sorryAx`, `0 native_decide`, `0` external Lean dependencies) serve as an uncompromising empirical referee for foundational physics, extremal combinatorics, and reversible programming-language design?
 
 Across **`15.42 billion` archived deterministic Rust evaluations** (`8.12B` archived Bell / reversible-universe JSON receipts + `7.30B` hardware-bitboard Ramsey/Turán flips, plus an additional `1.038B`-trajectory unarchived confirmation sweep, exact `u128` combinatorics, and sub-millisecond reversible circuit compilation), we report four verified results:
 
@@ -28,7 +28,7 @@ Evaluating `2,487,709` bijective `{1, 2}^k` brickwork CA gates (`24/24` exhausti
 
 ### 1.2 Act 2 — The Anti-Conspiracy Swap-Out Gate (`638.9M` Archived Trajectories + `1.038B` Confirmation Sweep)
 Replacing prepared `(x, y)`-conditioned ensembles with setting-blind, translation-invariant past macro-states tested against `16` unseen chaotic reversible dial circuits at depths `D ∈ {1, 2, 4, 8, 16}` eliminated **`177,924 / 177,924`** archived forward `{1, 2}^k` configurations (**`0` survivors, `D_crit = 1`**, confirmed by an additional unarchived `120 s` `1.038B`-trajectory sweep):
-- **High-entropy pasts** wash mutual information below `0.005` bits by depth `D = 1` (exact `L = 18` Liouville enumeration over `262,144` states: `I = 0.0000`, `S_max = 2.0000`, `sig = 0.00e0`).
+- **Maximum-entropy & conservation-law pasts:** `uniform_iid` washes mutual information to exact zero (exact `L = 18` Liouville enumeration over `262,144` states: `I = 0.0000`, `S_max = 2.0000`, `sig = 0.00e0`), and at `L = 48` all `conserved_charge_half` configs and all nonlinear interacting gates across high-entropy/conservation-law pasts stay below `0.005` bits by `D = 1` (while small-`L` or transport-only `block_parity_even` / `conserved_charge_low` rows peak at `0.005–0.039` bits yet still fail Swap-Out at `D_crit = 1`).
 - **Low-entropy ordered pasts** (`ising_ferro_j12`, `domain_wall_2`) blow up no-signaling (`sig = 0.015` to `1.000 >> 1e-12` across all rows; `0.044` to `0.870` on the `L = 48, D = 16, T_past = 2` slice) while collapsing on swapped dials (`S_min = 0.002` to `1.982` across all `410` rows; `0.701` to `1.953` at `L = 48, D = 16, T_past = 2`).
 - **Adversarial anti-cheat proof:** An engineered single-dial cheater hitting `train_S = 2.828427` (`sig = 2.2e-15`) collapsed to `S_min = 1.8619` (`6/16`) on unseen swapped dials and was deterministically rejected.
 
@@ -41,6 +41,7 @@ Replacing prepared `(x, y)`-conditioned ensembles with setting-blind, translatio
 | **A2b** Bohmian Equilibrium Pad | `50/50`-masked `ER=EPR` | `S = 4.000` | **`100%` microstate FTL** (`sig = 2·δ_eq`) | **FALSIFIED** (non-local) |
 | **B2** Forward Multiway (`w = +1`) | Positive-only path sums | `S_min = 1.750 <= 2.00` | `0%` FTL | **FALSIFIED** |
 | **B1** Retrocausal `[1]` Loop | Timeless all-at-once boundary | `S = 2.828427` (`16/16`) | `sig = 2.78e-16`, **`I_eff = 0.0707` bits**, no `2√2` cap | **MIXED** (retrocausal cost) |
+| **C1a** 4-Phase `[-2,-1,1,2]` QCA | Local Clifford QCA (2-party CHSH) | `S_min = 2.000000` (`0/16`) | `0%` FTL, `1.11e-16` sig, `I_eff = 0.000` | **CLASSICAL LIMIT** (Gottesman-Knill) |
 | **C1b** 4-Phase `[-2,-1,1,2]` QCA | Local Clifford QCA (`N = 9`, GHZ) | **`M_3 = 4.000000` (`16/16`)** | **`0%` FTL, `0.00e0` sig, `I_eff = 0.000`** | **SURVIVED** |
 | **C2** 8-Phase Clifford+`T` QCA | Local Unitary QCA (`N = 8`, CHSH) | **`S = 2.828427` (`16/16`)** | **`0%` FTL, `<= 2.22e-16` sig, `I_eff = 0.000`** | **SURVIVED** |
 
@@ -53,7 +54,7 @@ Standalone Lean 4.37.1 (`0 sorryAx`, `0 native_decide`, `3.64 s` combined 3-modu
 | Problem | Desktop Rust Engine Receipt (`0` External Crates) | Standing Benchmark Comparison |
 |---|---|---|
 | Classical Ramsey (`9` targets) | `9/9` exact optima (`R(3,3)=6` .. `R(3,9)=36`, `R(4,5)=25`) in `< 0.4 s` | Exact match |
-| Hypercube `ex(Q_d, C_4)` | `Q_5 = 56` (`1 ms`), `Q_6 = 132` (`5 ms`), `Q_7 = 304` (`25 ms`) | Matches Nov 2026 Zhou et al. |
+| Hypercube `ex(Q_d, C_4)` | `Q_5 = 56` (`1 ms`), `Q_6 = 132` (`5 ms`), `Q_7 = 304` (`25 ms`) | Exact optima (`Q_7 = 304` matches Nov 2026 Zhou et al.) |
 | **`ex(Q_8, C_4)`** | **`682` edges verified** (`3.88B` flips) + **second distinct `682`-edge witness differing on `470` edges** | Matches Dec 2026 record (`683+` open) |
 | **`R(5, 5)` (`42v` & `43v`)** | Recovered Exoo's `42v` `(0R, 0B)` in **`1.518 s`**; `2.34B` flips on `43v` hit symmetric `E = 2` (`(0R,2B)` & `(2R,0B)`) | Matches McKay–Radziszowski conjecture `R(5,5)=43` |
 | Complete `ex(n, C_4)` | Exact `n = 31..38` (`1–61 ms`); **`K_41: 130 → 131`** verified | Improved our own Sweep #1 witness (`new_world_record_claimed: false`) |
