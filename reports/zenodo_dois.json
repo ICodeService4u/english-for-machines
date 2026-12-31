@@ -91,6 +91,14 @@
       "record_id": 25823439,
       "version": "1.1",
       "previous_record_id": 25820957
+    },
+    "EFM-TR-19": {
+      "file": "19-asymmetric-cross-modal-transfer-text-rlvr-vision-desa-tool-attenuation.pdf",
+      "doi": "10.5281/zenodo.25823947",
+      "concept_doi": "10.5281/zenodo.25823946",
+      "url": "https://zenodo.org/records/25823947",
+      "record_id": 25823947,
+      "version": "1.0"
     }
   }
 }
