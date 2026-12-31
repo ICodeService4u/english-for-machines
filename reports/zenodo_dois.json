@@ -113,6 +113,14 @@
       "url": "https://zenodo.org/records/25843162",
       "record_id": 25843162,
       "version": "1.0"
+    },
+    "EFM-PP-02": {
+      "file": "eval-driven-specification.pdf",
+      "doi": "10.5281/zenodo.25850549",
+      "concept_doi": "10.5281/zenodo.25850548",
+      "url": "https://zenodo.org/records/25850549",
+      "record_id": 25850549,
+      "version": "1.0"
     }
   }
 }

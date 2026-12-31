@@ -345,6 +345,15 @@
       "pdf": "reports/who-defines-the-reward.pdf"
     },
     {
+      "id": "position-paper-02",
+      "title": "Eval-Driven Specification: From Prompt-Layer LLM Judges to Compiled Zero-Judge Specifications and Single-GPU RLVR (EFM-PP-02)",
+      "markdown": "reports/eval-driven-specification.md",
+      "pdf": "reports/eval-driven-specification.pdf",
+      "doi": "10.5281/zenodo.25850549",
+      "doi_url": "https://doi.org/10.5281/zenodo.25850549",
+      "zenodo_url": "https://zenodo.org/records/25850549"
+    },
+    {
       "id": "guide-01",
       "title": "MME Grader 0.3.2 Plain-English Guide",
       "pdf": "reports/mme-grader-plain-english-guide.pdf"
