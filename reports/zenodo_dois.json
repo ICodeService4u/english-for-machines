@@ -76,15 +76,21 @@
     },
     "EFM-TR-17": {
       "file": "17-clean-room-python-rft-4-realm-discovery-quartet-rlvr.pdf",
-      "doi": "10.5281/zenodo.25820955",
-      "url": "https://zenodo.org/records/25820955",
-      "record_id": 25820955
+      "doi": "10.5281/zenodo.25823291",
+      "concept_doi": "10.5281/zenodo.25820954",
+      "url": "https://zenodo.org/records/25823291",
+      "record_id": 25823291,
+      "version": "1.1",
+      "previous_record_id": 25820955
     },
     "EFM-TR-18": {
       "file": "18-phase-c-vlm-dr-grpo-desa-spectral-multimodal-merge.pdf",
-      "doi": "10.5281/zenodo.25820957",
-      "url": "https://zenodo.org/records/25820957",
-      "record_id": 25820957
+      "doi": "10.5281/zenodo.25823439",
+      "concept_doi": "10.5281/zenodo.25820956",
+      "url": "https://zenodo.org/records/25823439",
+      "record_id": 25823439,
+      "version": "1.1",
+      "previous_record_id": 25820957
     }
   }
 }
