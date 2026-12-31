@@ -105,6 +105,14 @@
       "url": "https://zenodo.org/records/25823947",
       "record_id": 25823947,
       "version": "1.0"
+    },
+    "EFM-TR-20": {
+      "file": "20-complete-single-gpu-sovereign-rlvr-post-training-stack.pdf",
+      "doi": "10.5281/zenodo.25843162",
+      "concept_doi": "10.5281/zenodo.25843161",
+      "url": "https://zenodo.org/records/25843162",
+      "record_id": 25843162,
+      "version": "1.0"
     }
   }
 }
