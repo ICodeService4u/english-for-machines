@@ -2,8 +2,8 @@
   "schema_version": "2.1.0",
   "organization": "English for Machines",
   "mission": "Be the tide. Raise all intelligence.",
-  "about": "Frontier data is dead. English for Machines is an independent open-frontier RLVR and deterministic verifier engineering lab building compiled Rust and Lean 4 verifiers (0 LLM judges, $0.00 per-rollout judge API cost, 0 external LLM API calls in clean-room procedural synthesis, 0 closed-model teacher distillation) and sovereign open-weight post-training. Thirteen open-source zero-LLM-judge benchmark suites (822 verified tasks, 12 Prime Intellect Environments Hub packages, 13/13 Kaggle Datasets at Usability 10.0, 5 live Kaggle Benchmarks) and sixteen empirical technical reports (EFM-TR-01 through EFM-TR-16) are published openly on GitHub, Harbor Hub, Prime Intellect Environments Hub, and Kaggle.",
-  "updated_at": "2026-12-30T17:52:00-07:00",
+  "about": "Frontier data is dead. English for Machines is an independent open-frontier RLVR and deterministic verifier engineering lab building compiled Rust and Lean 4 verifiers (0 LLM judges, $0.00 per-rollout judge API cost, 0 external LLM API calls in clean-room procedural synthesis, 0 closed-model teacher distillation) and sovereign open-weight post-training. Thirteen open-source zero-LLM-judge benchmark suites (822 verified tasks, 12 Prime Intellect Environments Hub packages, 13/13 Kaggle Datasets at Usability 10.0, 5 live Kaggle Benchmarks) and eighteen empirical technical reports (EFM-TR-01 through EFM-TR-18) are published openly on GitHub, Harbor Hub, Prime Intellect Environments Hub, and Kaggle.",
+  "updated_at": "2026-12-30T20:42:23-0700",
   "contact": {
     "email": "michaelspletstoser@gmail.com",
     "x": "https://x.com/Machinegodx",
@@ -302,6 +302,24 @@
       "doi": "10.5281/zenodo.25817856",
       "doi_url": "https://doi.org/10.5281/zenodo.25817856",
       "zenodo_url": "https://zenodo.org/records/25817856"
+    },
+    {
+      "id": "EFM-TR-17",
+      "title": "From 0.0% to 93.2% Tool Adoption Without a Teacher: Clean-Room Oracle Python RFT, Online Dr. GRPO on the 44-Family 4-Realm Discovery Forge Quartet, and 100% Blind Top-1 Routing",
+      "markdown": "reports/17-clean-room-python-rft-4-realm-discovery-quartet-rlvr.md",
+      "pdf": "reports/17-clean-room-python-rft-4-realm-discovery-quartet-rlvr.pdf",
+      "doi": "10.5281/zenodo.25820955",
+      "doi_url": "https://doi.org/10.5281/zenodo.25820955",
+      "zenodo_url": "https://zenodo.org/records/25820955"
+    },
+    {
+      "id": "EFM-TR-18",
+      "title": "Unlocking Single-GPU Multimodal RLVR and Zero-Loss Spectral Merging: r23 Early-Stop Diagnostics, r24 Engineering-Drawing Dr. GRPO (+18.75 pp to 89.58%), and DESA Outperforming Linear Averaging on Both Vision and Text Readiness",
+      "markdown": "reports/18-phase-c-vlm-dr-grpo-desa-spectral-multimodal-merge.md",
+      "pdf": "reports/18-phase-c-vlm-dr-grpo-desa-spectral-multimodal-merge.pdf",
+      "doi": "10.5281/zenodo.25820957",
+      "doi_url": "https://doi.org/10.5281/zenodo.25820957",
+      "zenodo_url": "https://zenodo.org/records/25820957"
     },
     {
       "id": "position-paper-01",
