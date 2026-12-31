@@ -1,0 +1,78 @@
+{
+  "orcid": "0009-0007-4568-3318",
+  "orcid_url": "https://orcid.org/0009-0007-4568-3318",
+  "records": {
+    "EFM-TR-01": {
+      "file": "01-zero-gradient-at-the-frontier.pdf",
+      "doi": "10.5281/zenodo.25817822",
+      "url": "https://zenodo.org/records/25817822",
+      "record_id": 25817822
+    },
+    "EFM-TR-03": {
+      "file": "03-domains-are-dead-generalist-reasoning-stack.pdf",
+      "doi": "10.5281/zenodo.25817829",
+      "url": "https://zenodo.org/records/25817829",
+      "record_id": 25817829
+    },
+    "EFM-TR-07": {
+      "file": "07-per-fold-delta-lora-looped-transformers.pdf",
+      "doi": "10.5281/zenodo.25817831",
+      "url": "https://zenodo.org/records/25817831",
+      "record_id": 25817831
+    },
+    "EFM-TR-08": {
+      "file": "08-programmatic-tool-calling-4k-context-cliff.pdf",
+      "doi": "10.5281/zenodo.25817833",
+      "url": "https://zenodo.org/records/25817833",
+      "record_id": 25817833
+    },
+    "EFM-TR-09": {
+      "file": "09-low-kl-procedural-rlvr-linear-weight-breeding-julie.pdf",
+      "doi": "10.5281/zenodo.25817835",
+      "url": "https://zenodo.org/records/25817835",
+      "record_id": 25817835
+    },
+    "EFM-TR-10": {
+      "file": "10-desktop-discovery-forge-reversible-qca-bell-one.pdf",
+      "doi": "10.5281/zenodo.25817841",
+      "url": "https://zenodo.org/records/25817841",
+      "record_id": 25817841
+    },
+    "EFM-TR-11": {
+      "file": "11-as-below-so-between-so-above-33-rust-24-lean4.pdf",
+      "doi": "10.5281/zenodo.25817843",
+      "url": "https://zenodo.org/records/25817843",
+      "record_id": 25817843
+    },
+    "EFM-TR-12": {
+      "file": "12-biology-neural-dynamics-mind-11-rust-8-lean4.pdf",
+      "doi": "10.5281/zenodo.25817845",
+      "url": "https://zenodo.org/records/25817845",
+      "record_id": 25817845
+    },
+    "EFM-TR-13": {
+      "file": "13-multi-expert-lora-cosine-wall-top1-routing.pdf",
+      "doi": "10.5281/zenodo.25817847",
+      "url": "https://zenodo.org/records/25817847",
+      "record_id": 25817847
+    },
+    "EFM-TR-14": {
+      "file": "14-olora-weight-orthogonality-activation-interference.pdf",
+      "doi": "10.5281/zenodo.25817850",
+      "url": "https://zenodo.org/records/25817850",
+      "record_id": 25817850
+    },
+    "EFM-TR-15": {
+      "file": "15-12kb-moe-router-bias-switchboard-top8-cliff.pdf",
+      "doi": "10.5281/zenodo.25817852",
+      "url": "https://zenodo.org/records/25817852",
+      "record_id": 25817852
+    },
+    "EFM-TR-16": {
+      "file": "16-intrinsic-looped-attention-interference-blind-top1-routing-egraph.pdf",
+      "doi": "10.5281/zenodo.25817856",
+      "url": "https://zenodo.org/records/25817856",
+      "record_id": 25817856
+    }
+  }
+}
