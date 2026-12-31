@@ -2,7 +2,7 @@
 
 **Technical Report EFM-TR-08** · **English for Machines (Julie Sovereign RLVR Lineage)**  
 **Date:** December 24, 2026  
-**Author:** Michael Spletstoser (`ICodeService4u`), English for Machines  
+**Author:** Michael Spletstoser (`ICodeService4u`, ORCID: `0009-0007-4568-3318`), English for Machines  
 **Companion Reports:** [EFM-TR-01](./01-zero-gradient-at-the-frontier.md) · [EFM-TR-02](./02-no-planted-traps-4k-schematics.md) · [EFM-TR-03](./03-domains-are-dead-generalist-reasoning-stack.md) · [EFM-TR-04](./04-project-laura-vision-tower-lora-disentanglement.md) · [EFM-TR-05](./05-single-gpu-formal-proof-rlvr.md) · [EFM-TR-06 (PDF)](./06-procedural-grading-study.pdf) · [EFM-TR-07](./07-per-fold-delta-lora-looped-transformers.md) · [EFM-TR-09](./09-low-kl-procedural-rlvr-linear-weight-breeding-julie.md)  
 **Artifacts & Reproducibility:** [Storefront & Open Benchmarks](https://github.com/ICodeService4u/english-for-machines) · [PDF Version](./08-programmatic-tool-calling-4k-context-cliff.pdf)
 
@@ -51,7 +51,7 @@ Both arms were evaluated on the identical frozen unseen holdout suite (`24` task
 | Hard `cyber + math` `context_limit` Aborts (`56`) | **`4 / 56` (`7.1%`)** | **`19 / 56` (`33.9%`)** | **`+15` (`4.75×` surge)** |
 
 - **Paired Contingency Table (`n = 96`):** `both_pass = 31`, `baseline_only = 14`, `treatment_only = 6`, `both_fail = 45` (exact two-sided McNemar `p = 0.1153`).
-- **Notable Bright Spot:** Treatment recorded our first unseen pass on `cyber_rate_limiter_dos` (`1 / 8`, confirmed in `r17_gate4_holdout.json`), which also persisted as the first non-PTC pass in the subsequent `Julie-r18` checkpoint (`1 / 8`).
+- **Notable Bright Spot:** Treatment recorded our first unseen pass on `cyber_rate_limiter_dos` (`1 / 8`, confirmed in the paired holdout ledger), which also persisted as the first non-PTC pass in the subsequent `Julie-r18` checkpoint (`1 / 8`).
 - **Promotion Gate Verdict:** **`AB_REJECTED`** — keep PTC `default = false` under `4,096`-token single-GPU budgets.
 
 ---

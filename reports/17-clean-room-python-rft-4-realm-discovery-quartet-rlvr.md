@@ -83,7 +83,7 @@ Online `Dr. GRPO` added `+5/176` (`+2.84 pp`, `22` gained vs. `17` lost, `p = 0.
 
 ## 5. Forensic Audit, Cryptographic Custody & Economics
 
-- **100% Raw-Trace Audit & Custody:** Every Step 3b train, holdout, and probe trace was forensically audited with **`0`** `sorryAx` passes, **`0`** custom axiom violations, **`0`** spec-holes, **`0`** form faults, **`0`** NaNs, and **`0`** infra errors. All **`5 / 5`** SHA-256 run artifacts verified bit-identical (`merkle_root: 55f942f9c7b0b45e4933c8318cc077733510519b8152d842a618d37c66cc055e`) and hash-chained in `SIM_LEDGER.jsonl` (`SIM-0030`, commit `048049a`).
+- **100% Raw-Trace Audit & Custody:** Every Step 3b train, holdout, and probe trace was forensically audited with **`0`** `sorryAx` passes, **`0`** custom axiom violations, **`0`** spec-holes, **`0`** form faults, **`0`** NaNs, and **`0`** infra errors. All **`5 / 5`** SHA-256 run artifacts verified bit-identical (`merkle_root: 55f942f9c7b0b45e4933c8318cc077733510519b8152d842a618d37c66cc055e`) and hash-chained in `SIM_LEDGER.jsonl` (`SIM-0030`).
 - **Clean-Room Economics:** `100%` clean-room procedural synthesis (**zero external LLM API calls, zero closed-model teacher distillation**) paired with compiled deterministic zero-dependency Rust verifiers (**`$0.00` per-rollout judge API cost**).
 
 *Be the tide. Raise all intelligence.*

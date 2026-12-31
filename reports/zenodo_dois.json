@@ -16,9 +16,12 @@
     },
     "EFM-TR-07": {
       "file": "07-per-fold-delta-lora-looped-transformers.pdf",
-      "doi": "10.5281/zenodo.25817831",
-      "url": "https://zenodo.org/records/25817831",
-      "record_id": 25817831
+      "doi": "10.5281/zenodo.25840747",
+      "concept_doi": "10.5281/zenodo.25817830",
+      "url": "https://zenodo.org/records/25840747",
+      "record_id": 25840747,
+      "version": "1.1",
+      "previous_record_id": 25817831
     },
     "EFM-TR-08": {
       "file": "08-programmatic-tool-calling-4k-context-cliff.pdf",
@@ -52,9 +55,12 @@
     },
     "EFM-TR-13": {
       "file": "13-multi-expert-lora-cosine-wall-top1-routing.pdf",
-      "doi": "10.5281/zenodo.25817847",
-      "url": "https://zenodo.org/records/25817847",
-      "record_id": 25817847
+      "doi": "10.5281/zenodo.25840751",
+      "concept_doi": "10.5281/zenodo.25817846",
+      "url": "https://zenodo.org/records/25840751",
+      "record_id": 25840751,
+      "version": "1.1",
+      "previous_record_id": 25817847
     },
     "EFM-TR-14": {
       "file": "14-olora-weight-orthogonality-activation-interference.pdf",

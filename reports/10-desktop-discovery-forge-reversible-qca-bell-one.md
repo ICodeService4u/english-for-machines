@@ -2,7 +2,7 @@
 
 **Technical Report EFM-TR-10** · **English for Machines (Discovery Forge Series)**  
 **Date:** December 25, 2026  
-**Author:** Michael Spletstoser (`ICodeService4u`), English for Machines  
+**Author:** Michael Spletstoser (`ICodeService4u`, ORCID: `0009-0007-4568-3318`), English for Machines  
 **Companion Reports:** [EFM-TR-05](./05-single-gpu-formal-proof-rlvr.md) · [EFM-TR-07](./07-per-fold-delta-lora-looped-transformers.md) · [EFM-TR-09](./09-low-kl-procedural-rlvr-linear-weight-breeding-julie.md) · [EFM-TR-11](./11-as-below-so-between-so-above-33-rust-24-lean4.md)  
 **Artifacts & Reproducibility:** [Storefront & Open Benchmarks](https://github.com/ICodeService4u/english-for-machines) · [PDF Version](./10-desktop-discovery-forge-reversible-qca-bell-one.pdf)
 
@@ -66,7 +66,7 @@ Standalone Lean 4.37.1 (`0 sorryAx`, `0 native_decide`, `3.64 s` combined 3-modu
 ## 3. `ONE` (`onec`) & Sovereign Program-Level Test-Time Discovery
 
 - **Zero-Free Reversible Language (`onec`):** Forbids ASCII `'0'` at lex time, enforces linear wire conservation (`wire`, `swap`, `cnot`, `toffoli`, `fredkin`), provides automatic AST `invert`, executes `ONE-CIPHER` at **`8.12M` byte encryptions/sec** (`48.1%` avalanche) and `ONE-ADD` at **`9.27M` additions/sec** (local VM microbenchmarks), scores `T0–T4` RLVR synthesis in **`0.269–0.310 ms` in-process** (`0.590 ms` exhaustive `12`-wire `4,096`-state bijection; **`6.60–7.06 ms` end-to-end subprocess CLI median** across `T0–T4`, `7/7` cargo tests in `20 ms` total), and certifies `T4` bijections in Lean 4.37.1 (`0.613 s`, `0 sorryAx`).
-- **Self-Inverting `k`-Step RLVR Curriculum:** Forward-scrambling any solved state `k` steps automatically mints arbitrarily hard RLVR tasks with exact reversible inverses at zero external LLM API calls and `$0.00` per-rollout judge API cost — while our program-level test-time discovery loop lets a single-GPU open-weight model emit compact Python heuristics scored in `< 50 ms` by compiled Rust bitboards instead of guessing graphs token by token.
+- **Self-Inverting `k`-Step RLVR Curriculum:** Forward-scrambling any solved state `k` steps automatically mints arbitrarily hard RLVR tasks with exact reversible inverses at zero external LLM API calls, zero closed-model teacher distillation, and `$0.00` per-rollout judge API cost — while our program-level test-time discovery loop lets a single-GPU open-weight model emit compact Python heuristics scored in `< 50 ms` by compiled Rust bitboards instead of guessing graphs token by token.
 
 ---
 

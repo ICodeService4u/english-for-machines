@@ -2,7 +2,7 @@
 
 **Technical Report EFM-TR-07** · **English for Machines (Julie Sovereign RLVR Lineage)**  
 **Date:** December 23, 2026  
-**Author:** Michael Spletstoser (`ICodeService4u`), English for Machines  
+**Author:** Michael Spletstoser (`ICodeService4u`, ORCID: `0009-0007-4568-3318`), English for Machines  
 **Companion Reports:** [EFM-TR-01: Zero Gradient](./01-zero-gradient-at-the-frontier.md) · [EFM-TR-02: 4K Schematics](./02-no-planted-traps-4k-schematics.md) · [EFM-TR-03: Domains Are Dead](./03-domains-are-dead-generalist-reasoning-stack.md) · [EFM-TR-04: Project Laura](./04-project-laura-vision-tower-lora-disentanglement.md) *(led by Brian Kam)* · [EFM-TR-05: Single-GPU Formal Proof RLVR](./05-single-gpu-formal-proof-rlvr.md) · [EFM-TR-06: Procedural Grading (PDF)](./06-procedural-grading-study.pdf) *(co-authored with Brian Kam)*  
 **Artifacts & Reproducibility:** [Storefront & Open Benchmarks](https://github.com/ICodeService4u/english-for-machines) · [PDF Version](./07-per-fold-delta-lora-looped-transformers.pdf)
 
@@ -30,7 +30,7 @@ Native looped transformers such as **`thinkingmachines/Inkling-2-Mini-Base`** ac
 - The text tower contains **`96`** target attention projections (`q, k, v, o` across all `24` layers).
 - The middle block (**layers `6` through `17`**, `12` layers × `4` projections = **`48` looped attention projections**) executes **`T = 3` recursive passes (`Fold 0`, `Fold 1`, `Fold 2`)** per forward pass over the **same base weights**. The remaining `48` non-looped projections (`layers 0..5` and `18..23`) execute once per token.
 
-When a standard LoRA adapter $\Delta W = \frac{\alpha}{r} B A$ is attached to a looped projection, the exact same low-rank update is injected at three distinct computational stages on every token:
+When a standard LoRA adapter `ΔW = (α / r) · B A` is attached to a looped projection, the exact same low-rank update is injected at three distinct computational stages on every token:
 
 1. **Fold 0 (early pass):** parsing raw workspace context, tool schemas, and problem constraints.
 2. **Fold 1 (middle pass):** composing multi-step intermediate state, algebraic structure, or protocol invariants.
@@ -44,9 +44,9 @@ Under online policy-gradient RLVR (Dr. GRPO), scalar task rewards backpropagate 
 
 ### 2.1 Shared + Zero-Init Per-Fold Delta LoRA
 
-For each of the `48` looped attention projections in layers `6..17`, we decompose the effective low-rank adaptation at loop pass $t \in \{0, 1, 2\}$ into a **shared trunk** plus a **pass-specific delta**:
+For each of the `48` looped attention projections in layers `6..17`, we decompose the effective low-rank adaptation at loop pass `t ∈ {0, 1, 2}` into a **shared trunk** plus a **pass-specific delta**:
 
-$$\Delta W_{\text{eff}}(t) = \frac{\alpha_s}{r_s} B_s A_s + \frac{\alpha_f}{r_f} B_t A_t, \qquad t \in \{0, 1, 2\}$$
+> `ΔW_eff(t) = (α_s / r_s) · B_s A_s + (α_f / r_f) · B_t A_t`, for `t ∈ {0, 1, 2}`
 
 - **Shared trunk `(A_s, B_s)`:** standard LoRA of rank `r_s = 16`, active on all passes across all `96` attention projections (`6,684,672` parameters: `3,342,336` in non-looped layers + `3,342,336` in looped layers).
 - **Per-fold deltas `(A_t, B_t)`:** three independent low-rank pairs of rank `r_f = 8` (`alpha_f = 16`, `5,013,504` additional parameters) attached strictly to the `48` looped projections. Each `A_t` uses Kaiming-uniform initialization and each `B_t` is initialized to **exact zero (`0.0`)**, guaranteeing that Step 0 forward passes are bit-identical to the shared-only model.
@@ -104,7 +104,7 @@ Inspecting the trained `Arm B step_0048` checkpoint across all **`48` looped att
   - Overall mean L2: **`0.002691`**
 - **Pairwise cosine similarity across all `48/48` projections stayed within `|cos| ≤ 0.0051`.**
 
-> **Methodological Honesty Note:** In high-dimensional parameter spaces, three independently initialized random low-rank `A_t` matrices span nearly orthogonal subspaces at initialization. Therefore, `|cos| ≤ 0.0051` does **not** demonstrate that three initially parallel updates rotated 90 degrees apart. What it **does** establish is **non-collapse under shared RLVR gradients**: if Fold 0, Fold 1, and Fold 2 actually wanted the same functional update, repeated GRPO updates from shared scalar rewards would pull their effective $\Delta W_t = B_t A_t$ matrices toward positive alignment (`cos → +1`). Across all `48/48` projections, no collapse occurred.
+> **Methodological Honesty Note:** In high-dimensional parameter spaces, three independently initialized random low-rank `A_t` matrices span nearly orthogonal subspaces at initialization. Therefore, `|cos| ≤ 0.0051` does **not** demonstrate that three initially parallel updates rotated 90 degrees apart. What it **does** establish is **non-collapse under shared RLVR gradients**: if Fold 0, Fold 1, and Fold 2 actually wanted the same functional update, repeated GRPO updates from shared scalar rewards would pull their effective `ΔW_t = B_t A_t` matrices toward positive alignment (`cos → +1`). Across all `48/48` projections, no collapse occurred.
 
 ---
 
@@ -115,7 +115,7 @@ Weight-space orthogonality and A-vs-B curves cannot by themselves distinguish wh
 1. **Normal `[0, 1, 2]`:** learned fold order.
 2. **Reversed `[2, 1, 0]`:** swaps Fold 0 and Fold 2 deltas.
 3. **Cyclic `[1, 2, 0]`:** shifts every fold delta by one pass.
-4. **Fold-Averaged `mean(ΔW_t)`:** replaces each pass's delta with the exact functional average $\frac{1}{3}\sum_{t=0}^{2} \Delta W_t(x)$ on all passes.
+4. **Fold-Averaged `mean(ΔW_t)`:** replaces each pass's delta with the exact functional average `(1/3) · Σ_{t=0..2} ΔW_t(x)` on all passes.
 5. **Zero-Delta (Unbolted):** PyTorch-verified latch disabling all per-fold deltas so only the stock `r = 16` shared trunk runs.
 
 > **Protocol Note (Section 3 `49/96` vs. Section 5.2 `45/96` Baseline):** Section 3 evaluated `Arm B step_0048` under the initial Gate 4 A/B harness (global RNG seed `20261236` across sequential tasks, shorter per-turn decode cap, pre-hardening verifier builds, scoring `49/96`: `records 39/40`, `formal_math 1/24`). The five-condition causal ablation below re-evaluated the **exact same frozen checkpoint** under a strict per-task paired seed schedule (`20261236 + task_idx * 1009`), expanded per-turn decode (`max_new_tokens = 1280`, `temperature = 0.8`, `top_p = 0.95`), and updated deterministic verifiers (lifting `formal_math` `1/24 → 3/24` while stochastic `records` sampling shifted `39/40 → 33/40`, giving `45/96 = 46.88%`). Every causal contrast in Table 5.2 is strictly paired against that identical `45/96` baseline.

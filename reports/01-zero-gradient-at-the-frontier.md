@@ -2,7 +2,7 @@
 
 **Technical Report EFM-TR-01** · **English for Machines**  
 **Date:** December 8, 2026 *(Updated December 10, 2026: all 627 certified Records tasks and compiled Rust `factory_core` verifiers open-sourced on Harbor Hub under `icodeservice4u`; empirical measurements unchanged)*  
-**Authors:** Michael Spletstoser (`ICodeService4u`), with environment & calibration engineering from the English for Machines research team  
+**Authors:** Michael Spletstoser (`ICodeService4u`, ORCID: `0009-0007-4568-3318`), with environment & calibration engineering from the English for Machines research team  
 **Artifacts & Reproducibility:** [Harbor Hub (`icodeservice4u`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-records) · [Catalog & Technical Reports](https://github.com/ICodeService4u/english-for-machines) · [PDF Version](./01-zero-gradient-at-the-frontier.pdf)
 
 ---

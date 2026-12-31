@@ -2,7 +2,7 @@
 
 **Technical Report EFM-TR-12** · **English for Machines (Discovery Forge 4-Realm Quartet)**  
 **Date:** December 27, 2026  
-**Author:** Michael Spletstoser (`ICodeService4u`), English for Machines  
+**Author:** Michael Spletstoser (`ICodeService4u`, ORCID: `0009-0007-4568-3318`), English for Machines  
 **Companion Reports:** [EFM-TR-05](./05-single-gpu-formal-proof-rlvr.md) · [EFM-TR-09](./09-low-kl-procedural-rlvr-linear-weight-breeding-julie.md) · [EFM-TR-10](./10-desktop-discovery-forge-reversible-qca-bell-one.md) · [EFM-TR-11](./11-as-below-so-between-so-above-33-rust-24-lean4.md)  
 **Artifacts & Reproducibility:** [Storefront & Open Benchmarks](https://github.com/ICodeService4u/english-for-machines) · [PDF Version](./12-biology-neural-dynamics-mind-11-rust-8-lean4.pdf)
 

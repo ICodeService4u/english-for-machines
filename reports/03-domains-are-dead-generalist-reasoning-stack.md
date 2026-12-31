@@ -2,7 +2,7 @@
 
 **Technical Report EFM-TR-03** · **English for Machines**  
 **Date:** December 8, 2026 *(Updated December 10, 2026: corrected Spearman rank correlation from `0.96` to exact `0.89` across 7 enterprise/science worlds / `0.90` across all 8 worlds, harmonized exact-ratio RER rounding, clarified ladder gating on Table 4.1, and linked the open-source 627-task Harbor Hub release)*  
-**Authors:** Michael Spletstoser (`ICodeService4u`) and the English for Machines research team  
+**Authors:** Michael Spletstoser (`ICodeService4u`, ORCID: `0009-0007-4568-3318`) and the English for Machines research team  
 **Companion Reports:** [EFM-TR-01: Zero Gradient at the Frontier](./01-zero-gradient-at-the-frontier.md) · [EFM-TR-02: No Planted Traps (4K Schematics)](./02-no-planted-traps-4k-schematics.md)  
 **Artifacts & Reproducibility:** [Harbor Hub (`icodeservice4u`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-records) · [Catalog & Technical Reports](https://github.com/ICodeService4u/english-for-machines) · [PDF Version](./03-domains-are-dead-generalist-reasoning-stack.pdf)
 

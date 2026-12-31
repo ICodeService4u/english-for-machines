@@ -218,9 +218,9 @@
       "title": "Per-Fold Delta LoRA for Native Looped Transformers: Training-Time Interference Scaffolding and Zero-Overhead Inference Removal",
       "markdown": "reports/07-per-fold-delta-lora-looped-transformers.md",
       "pdf": "reports/07-per-fold-delta-lora-looped-transformers.pdf",
-      "doi": "10.5281/zenodo.25817831",
-      "doi_url": "https://doi.org/10.5281/zenodo.25817831",
-      "zenodo_url": "https://zenodo.org/records/25817831"
+      "doi": "10.5281/zenodo.25840747",
+      "doi_url": "https://doi.org/10.5281/zenodo.25840747",
+      "zenodo_url": "https://zenodo.org/records/25840747"
     },
     {
       "id": "EFM-TR-08",
@@ -272,9 +272,9 @@
       "title": "Why Static LoRA Merging Dilutes Beyond N=2 Specialists: The 0.9965 Cosine Collinearity Wall, Super-Additive Phantom-Tool Elimination, and Zero-Dilution Dynamic Top-1 Routing on Looped Transformers",
       "markdown": "reports/13-multi-expert-lora-cosine-wall-top1-routing.md",
       "pdf": "reports/13-multi-expert-lora-cosine-wall-top1-routing.pdf",
-      "doi": "10.5281/zenodo.25817847",
-      "doi_url": "https://doi.org/10.5281/zenodo.25817847",
-      "zenodo_url": "https://zenodo.org/records/25817847"
+      "doi": "10.5281/zenodo.25840751",
+      "doi_url": "https://doi.org/10.5281/zenodo.25840751",
+      "zenodo_url": "https://zenodo.org/records/25840751"
     },
     {
       "id": "EFM-TR-14",

@@ -2,7 +2,7 @@
 
 **Technical Report EFM-TR-14** · **English for Machines (Julie Sovereign RLVR Lineage)**  
 **Date:** December 27, 2026  
-**Author:** Michael Spletstoser (`ICodeService4u`), English for Machines  
+**Author:** Michael Spletstoser (`ICodeService4u`, ORCID: `0009-0007-4568-3318`), English for Machines  
 **Companion Reports:** [EFM-TR-07](./07-per-fold-delta-lora-looped-transformers.md) · [EFM-TR-09](./09-low-kl-procedural-rlvr-linear-weight-breeding-julie.md) · [EFM-TR-13](./13-multi-expert-lora-cosine-wall-top1-routing.md)  
 **Artifacts & Reproducibility:** [Storefront & Open Benchmarks](https://github.com/ICodeService4u/english-for-machines) · [PDF Version](./14-olora-weight-orthogonality-activation-interference.pdf)
 
