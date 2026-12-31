@@ -108,7 +108,7 @@ All **627 QA-certified Enterprise & Science Records tasks** from [EFM-TR-01](./r
 
 ## YouTube Engineering Deep-Dive Series
 
-Watch the complete playlists (**36 featured public deep-dive episodes + 60+ Shorts**, newest first): **[RLVR and Verifiable RL Environments](https://www.youtube.com/playlist?list=PLNqOe9ya2ie8)** · **[Engineering Verifiable RL Worlds & Graders](https://www.youtube.com/playlist?list=PLMntZPKNixsA)** · **[60-Second Shorts](https://www.youtube.com/playlist?list=PLGqIdEQhVT1Y)**
+Browse the full channel (**36 featured public deep-dive episodes + 60+ Shorts**, newest first): **[Long-Form Deep Dives](https://www.youtube.com/@english_for_machines/videos)** · **[60-Second Shorts](https://www.youtube.com/@english_for_machines/shorts)**
 
 | Runtime | Episode | Core Topic |
 |---:|---|---|
