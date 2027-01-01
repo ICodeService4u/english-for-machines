@@ -1,0 +1,64 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.1.json",
+  "version": "v1.1.1",
+  "entity": {
+    "type": "individual",
+    "role": "owner",
+    "name": "Michael Spletstoser (English for Machines)",
+    "email": "Michaelspletstoser@gmail.com",
+    "description": "Founder and principal research engineer at English for Machines, an independent open-science lab building zero-dependency compiled Rust and Lean 4 verifiers, hermetic no-network agent benchmarks, and single-GPU sovereign open-weight post-training infrastructure. ORCID 0009-0007-4568-3318.",
+    "webpageUrl": {
+      "url": "https://github.com/ICodeService4u/english-for-machines"
+    }
+  },
+  "projects": [
+    {
+      "guid": "english-for-machines",
+      "name": "English for Machines",
+      "description": "Open-source deterministic Rust and Lean 4 verification suites, hermetic no-network agent benchmarks (13 Harbor Hub suites totaling 822 verified tasks, 12 Prime Intellect Hub environments, 13 of 13 Kaggle Usability 10.0 datasets), and 22 empirical technical reports (25 audited public documents) with 17 permanent CERN Zenodo DOIs. Replaces unreliable LLM judges (proved in EFM-TR-06 co-authored with Brian Kam to reach 97.5 percent false acceptance on procedural shortcuts) with compiled zero-dependency Rust verifiers (0.0 percent error, $0.00 per-rollout judge API cost) and clean-room Rust-to-Lean 4 verification (efmc >750x speedup, efm_egraph 3.10 us exact modular verification).",
+      "webpageUrl": {
+        "url": "https://github.com/ICodeService4u/english-for-machines"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/ICodeService4u/english-for-machines"
+      },
+      "licenses": [
+        "spdx:MIT",
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "artificial-intelligence",
+        "machine-learning",
+        "rust",
+        "formal-verification",
+        "benchmarks",
+        "developer-tools",
+        "open-science",
+        "security"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "us-bank-wire",
+        "type": "bank",
+        "description": "US bank wire or ACH transfer details provided directly upon grant approval and tax documentation."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "core-open-verifier-grant",
+        "status": "active",
+        "name": "Annual Core Open-Source Verification and Benchmark Grant",
+        "description": "Funds full-time independent open-source development of zero-dependency compiled Rust and Lean 4 verifiers (efmc, efm_egraph, mme-grader, factory_core, Cyber Protocol specs), hermetic no-network benchmark suites across Harbor Hub, Prime Intellect Hub, and Kaggle, single-GPU sovereign open-weight post-training recipes, and permanent CERN Zenodo archival documentation.",
+        "amount": 50000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": [
+          "us-bank-wire"
+        ]
+      }
+    ]
+  }
+}
