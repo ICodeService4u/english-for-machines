@@ -2,7 +2,7 @@
 
 **Technical Report EFM-TR-05** · **English for Machines (Project Shannon)**  
 **Date:** December 10, 2026 *(Audited December 11, 2026)*  
-**Authors:** Michael Spletstoser (`ICodeService4u`) and Brian (`brian1001-work`), English for Machines  
+**Authors:** Michael Spletstoser (`ICodeService4u`, ORCID: `0009-0007-4568-3318`) and Brian Kam (`brian1001-work`), English for Machines  
 **Companion Reports:** [EFM-TR-01: Zero Gradient](./01-zero-gradient-at-the-frontier.md) · [EFM-TR-02: 4K Schematics](./02-no-planted-traps-4k-schematics.md) · [EFM-TR-03: Domains Are Dead](./03-domains-are-dead-generalist-reasoning-stack.md)  
 **Artifacts & Reproducibility:** [Catalog & Free Samples](https://github.com/ICodeService4u/english-for-machines) · [PDF Version](./05-single-gpu-formal-proof-rlvr.pdf)
 
@@ -12,7 +12,7 @@
 
 Online reinforcement learning with verifiable rewards (RLVR) on formal theorem proving is typically bottlenecked by proof-kernel latency: invoking Lean 4 across `G = 6–8` candidate rollouts per prompt consumes seconds of CPU elaboration per rollout, pushing interactive RLVR onto multi-GPU clusters or tempting teams into hackable LLM judges.
 
-In **Project Shannon (`EFM-TR-05`)**, we replace the inner RL reward oracle with **`efmc v0.3.2`**, our standalone, zero-Cargo-dependency compiled Rust proof checker with SHA-256 cryptographic specification locks and exact zero-sorry lowering to Lean 4. Across **`680` strictly disjoint parametric formal theorems** (`680/680` unique SHA-256 specs and `680/680` unique canonical mathematical fingerprints, zero overlap with our earlier `s04` benchmark) and **`1,400` deterministic greedy evaluation episodes** (`temperature = 0.0`, `bfloat16`) on Apache-2.0 **`Qwen/Qwen2.5-7B-Instruct`** trained end-to-end on a **single 24 GB NVIDIA L4 GPU (`20.58` Colab compute units total)**, we establish four empirical results:
+In **Project Shannon (`EFM-TR-05`)**, we replace the inner RL reward oracle with **`efmc v0.3.2`**, our standalone, zero-Cargo-dependency compiled Rust proof checker with SHA-256 cryptographic specification locks and exact zero-sorry lowering to Lean 4. Across **`680` strictly disjoint parametric formal theorems** (`680/680` unique SHA-256 specs and `680/680` unique canonical mathematical fingerprints, zero overlap with our earlier Formal Math v0.1 `s04` benchmark) and **`1,400` deterministic greedy evaluation episodes** (`temperature = 0.0`, `bfloat16`) on Apache-2.0 **`Qwen/Qwen2.5-7B-Instruct`** trained end-to-end on a **single 24 GB NVIDIA L4 GPU (`20.58` Colab compute units total)**, we establish four empirical results:
 
 1. **Online GRPO pushes strictly past Stage 1 SFT on held-out formal theorems (`Suite A ID`, `80` unseen T1–T2 proofs):** Untrained `Qwen2.5-7B-Instruct` scores **`0 / 80` (`0.0%`, `77` statement-tampered)**. Stage 1 QLoRA SFT reaches **`34 / 80` (`42.5%`)** at Epoch 1 (`checkpoint-25`) and **`54 / 80` (`67.5%`, `0` tampered)** at Epoch 2 (`checkpoint-final-step60`, `14.1 min`). Stage 2 Online GRPO (`checkpoint-grpo-final-opt14`, `14` optimizer updates across `540` `efmc`-scored rollouts on a fresh disjoint `rl_pool_t1_t2`) lifts held-out accuracy by **`+8.75 pp`** to **`61 / 80` (`76.25%`, `0` tampered)**—driving two entire unseen theorem families (`induction_quadratic` and `hidden_monomial_cyclic_cone`) to **`20 / 20` (`100.0%`)**.
 2. **Zero-shot OOD generalization to an unseen constructive task class (`Suite B2 T4`, `60` Sidon & sum-free witness problems):** Trained exclusively on T1–T2 algebraic inequalities and induction—with zero `witness ListInt` or combinatorial set examples in either SFT or GRPO—the 7B model rises from **`0 / 60` (`0.0%`, `60` tampered)** to **`8 / 60` (`13.3%`)** after SFT and **`7 / 60` (`11.7%`)** after GRPO (unlocking a previously unsolved unseen subfamily, `sum_free_interval_k6`). On our honest negative control (**`Suite B T3`**, `60` unseen `by pos_mul` and `by wlog_order` inequalities whose tactic keywords never appear in training), strict pass remains **`0 / 60` (`0.0%`)** across all stages while statement tampering collapses from `60 / 60` to `0–1 / 60`—confirming zero verifier false positives.
@@ -113,9 +113,9 @@ To guarantee that our millisecond Rust RL oracle introduced zero soundness bugs 
 | Verification Path | Proofs Checked | Passed (`0 sorryAx`) | Wall-Clock Time | Per-Proof Latency |
 |---|---:|---:|---:|---:|
 | **Compiled Rust `efmc v0.3.2`** (`--strict-proven`, sequential via Python subprocess) | `68` | **`68 / 68` (`100.0%`)** | **`1.775 s`** | **`26.10 ms`** *(in-process ~5 ms)* |
-| **Live Lean 4 Kernel (`lean.exe`)** (`4` parallel workers, zero `sorryAx`) | `68` | **`68 / 68` (`100.0%`)** | `44.07 s` *(~`176 s` single-thread)* | `~2,590 ms` |
+| **Live Lean 4 Kernel (`lean.exe`)** (`4` parallel workers, zero `sorryAx`) | `68` | **`68 / 68` (`100.0%`)** | `44.07 s` *(est. `~176 s` ideal `4×` single-thread)* | `~2,590 ms` *(core-time est.)* |
 
-Result: **`68 / 68` (`100.0%`)** agreement between `efmc` and Lean 4 (`0` false positives, `0` sorry axioms), delivering a **`24.8×` wall-clock speedup** over 4-worker parallel Lean 4 (**`~99×` per-core / per-proof** even including Python subprocess spawn overhead on Windows, and `>750×` in-process on native multi-theorem Lean 4 suites per `EFM-TR-01`, *Discovery-Room-1*).
+Result: **`68 / 68` (`100.0%`)** agreement between `efmc` and Lean 4 (`0` false positives, `0` sorry axioms), delivering a **`24.8×` wall-clock speedup** over 4-worker parallel Lean 4 (estimated **`~99×` per-core / per-proof** assuming ideal `4×` parallel scaling, even including Python subprocess spawn overhead on Windows, and `>750×` in-process on native multi-theorem Lean 4 suites per `EFM-TR-01`, *Discovery-Room-1*).
 
 ---
 

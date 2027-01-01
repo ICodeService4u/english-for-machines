@@ -2,7 +2,7 @@
 
 **Technical Report EFM-TR-02** · **English for Machines**  
 **Date:** December 8, 2026 *(Audited December 11, 2026)*  
-**Authors:** Michael Spletstoser (`ICodeService4u`) and Brian (`brian1001-work`), English for Machines  
+**Authors:** Michael Spletstoser (`ICodeService4u`, ORCID: `0009-0007-4568-3318`) and Brian Kam (`brian1001-work`), English for Machines  
 **Companion Report:** [EFM-TR-01: Zero Gradient at the Frontier](./01-zero-gradient-at-the-frontier.md)  
 **Artifacts & Reproducibility:** [Catalog & Free Samples](https://github.com/ICodeService4u/english-for-machines) · [PDF Version](./02-no-planted-traps-4k-schematics.pdf)
 
@@ -18,7 +18,7 @@ Combining our v9.5 civil/industrial schematics (`MME_082–084`) with our comple
 2. **Failures cluster sharply by visual-spatial primitive—not multi-hop text length (The T2 vs. T3 Anomaly):** Inside `eng_blueprints_v1`, `Gemini 4 Neon`'s failure rate did **not increase from `T2` (`4 / 20` = `20.0%`) to `T3` (`3 / 20` = `15.0%`; a non-significant 1-task difference on `N = 20`/rung, two-sided Fisher `p = 1.00`)**, even though `T3` demands longer multi-sheet synthesis (`$2.23+/task` vs. `$1.64/task`). By world, **`6 of 7` (`85.7%`)** `eng_blueprints_v1` Neon failures came from the two **naval blueprint worlds (`30.0%` fail rate)**, `1` from **PCB Gerber (`10.0%`)**, and **`0 / 10` (`0.0%`)** from **Rail Yard interlocking**. Across all 10 Neon failure tasks, error traces exhibit **perception–retrieval decoupling**: the model achieves `2/2` document retrieval and `2/2`–`3/3` visual localization, writes Python/OpenCV analysis scripts, and still fails on native-pixel geometry (equal-ink contour counting, pass-behind occlusion routing, curved braid lane indexing, and multi-layer trace crossing counts).
 3. **Hard-guarded partial credit unlocks open-weight VLM RLVR without enabling reward hacking:** Under strict binary grading (`0/1`), open-weight `Qwen 3.6 Plus` scores **`0 / 20` (`0.0%`)** on `eng_blueprints_v1` `T1`—producing zero RL gradient. Under `mme-grader`'s standalone compiled Rust `reward_mode: partial` rubric (which enforces hard `0.0` anti-gaming guards on ungrounded guesses and scattergun hedging while preserving `passed == True` iff `reward == 1.0`), `Qwen 3.6 Plus` earns structured non-zero gradient on **`11 / 20` (`55.0%`)** full `T1` tasks, cleanly scaling through `Claude Haiku 5.5` (`19/20` = `95.0%` `> 0`, mean `0.5666`) to `Gemini 4 Neon` (`0.7569` on T2, `0.8226` on T3 across all 20 seeds).
 
-We include complete public trace forensics on two designated non-exclusive Frontier fail showcase tasks—**`MME_082`** (*Cryo-Plant Unit 14 `CRYO-480X`*) and **`NAV-105`** (*Port Alderman Graving Basin*)—while keeping all exclusive buyer tasks private.
+We include complete public trace forensics on two designated non-exclusive Frontier fail showcase tasks—**`MME_082`** (*Cryo-Plant Unit 14 `CRYO-480X`*) and **`NAV-105`** (*Port Alderman Graving Basin*)—while keeping all private holdout tasks offline.
 
 ---
 
@@ -65,9 +65,9 @@ Two grading modes share the exact same strict binary pass predicate:
 
 ### 3.1 World-by-World `Gemini 4 Neon` Failure Matrix (`43` Frontier-Screened Tasks)
 
-Table 1 combines our v9.5 Frontier-certified civil/industrial drawings (`MME_082–084`) with all `40` `T2` and `T3` tasks evaluated on `Gemini 4 Neon` in our completed `60/60` `eng_blueprints_v1` certification. Every failure below was forensically checked at native pixel resolution and cleared adversarial HUD QA (`false_negative`, `failure_analysis`; `24/24` failing QA checks PASSED).
+Table 1 combines our v9.5 Frontier-certified civil/industrial drawings (`MME_082–084`) with all `40` `T2` and `T3` tasks evaluated on `Gemini 4 Neon` in our completed `60/60` `eng_blueprints_v1` certification. Every failure below was forensically checked at native pixel resolution and cleared adversarial HUD QA (`false_negative`, `failure_analysis`; `24/24` audited failing-trace checks PASSED across our v9.5 and `eng_blueprints_v1` QA runs).
 
-| Engineering Family | Suite | Frontier-Screened Tasks | Neon Pass-1 Fails | Confirmed `0/2` (`0%`) Tasks | Confirmed `1/2` (`50%`) Tasks | Task-Level Pass-1 Fail Rate\* | Dominant Visual-Spatial Primitive |
+| Engineering Family | Suite | Frontier-Screened Tasks | Neon Pass-1 Fails | Confirmed `0/2` (`0%`) Tasks | Confirmed `1/2` (`50%`) Tasks | Task-Level Pass-1 Fail Rate† | Dominant Visual-Spatial Primitive |
 |---|---|---:|---:|---:|---:|---:|---|
 | **Civil & Hydro Topography** (`MME_083–084`) | v9.5 | 2 | 2 | **2** | 0 | **100.0%** (`2/2`, `0/4` runs) | Equal-ink 1-ft organic contour ring counting + braided harnesses |
 | **3D Cutaway + Backplane** (`MME_082`) | v9.5 | 1 | 1 | 0 | **1** | **100.0%** (`1/1`, `1/2` runs) | Shallow-angle curved backplane harness crossing |
@@ -78,7 +78,7 @@ Table 1 combines our v9.5 Frontier-certified civil/industrial drawings (`MME_082
 | **All 6 Schematic Families** | **v9.5 + `v1`** | **43** | **10** | **6 (`0/2`)** | **4 (`1/2`)** | **23.3%** (`10/43`) | **0 planted verbal traps across all 43 tasks (`89×` jump)** |
 | *Contrast (EFM-TR-01): 9-World Records* | *Room 1 + 2* | *764* | *2* | *2* | *0* | *0.26% (`2/764`)* | *2–19 planted verbal traps; `0/173` on 4-app Room 2* |
 
-*(\*Task-Level Pass-1 Fail Rate = `(Confirmed 0/2 + Confirmed 1/2) / Frontier-Screened Tasks`; note tiny sample sizes `N = 1, 2` on the v9.5 rows. Mid-tier separation context: On our v9–v9.5 Mid-tier architectural/MEP/substation/interlocking drawings `MME_071`, `MME_077`, `MME_079`, and `MME_081`, `Gemini 3.8 Flash` scored **`0 / 8` (`0.0%`)** across 2 runs each while `Gemini 4 Neon` achieved **`4 / 4` (`100%`)** exact value solves, verified by `12 / 12` HUD QA passes. Including those 4 Mid proofs in the denominator yields `10 / 47` = `21.3%` / `81×`.)*
+*(†Task-Level Pass-1 Fail Rate = `(Confirmed 0/2 + Confirmed 1/2) / Frontier-Screened Tasks`; note tiny sample sizes `N = 1, 2` on the v9.5 rows. Mid-tier separation context: On our v9–v9.5 Mid-tier architectural/MEP/substation/interlocking drawings `MME_071`, `MME_077`, `MME_079`, and `MME_081`, `Gemini 3.8 Flash` scored **`0 / 8` (`0.0%`)** across 2 runs each while `Gemini 4 Neon` achieved **`4 / 4` (`100%`)** exact value solves, verified by `12 / 12` HUD QA passes. Including those 4 Mid proofs in the denominator yields `10 / 47` = `21.3%` / `81×`.)*
 
 ### 3.2 Key Finding 1: The T2 vs. T3 Perceptual Anomaly
 
@@ -103,9 +103,9 @@ Across all `60/60` tasks (`20` complete seeds × `3` rungs across `4` worlds —
 
 | Rung & Scope | Model | HUD Job(s) | Strict `1.000` | `r_final = 1.0` | Non-Zero Partial (`> 0`) | Mean Reward |
 |---|---|---|---:|---:|---:|---:|
-| `T1` (`20` all) | `qwen/qwen3.6-plus` (Open-Weight VLM) | `4429f23a` | `0/20` (`0.0%`) | — | **`11/20` (`55.0%`)** | `0.0581` |
+| `T1` (`20` all) | `qwen/qwen3.6-plus` (Open-Weight VLM) | `4429f23a` | `0/20` (`0.0%`) | `—` *(not logged separately)* | **`11/20` (`55.0%`)** | `0.0581` |
 | `T1` (`20` all) | `claude-haiku-5-5` (Proprietary Small) | `98c91f55` | `5/20` (`25.0%`) | `13/20` (`65.0%`) | **`19/20` (`95.0%`)** | `0.5666` |
-| `T2` (`20` all / `19` excl. demo) | `gemini-4-neon` (Frontier) | `b77716b0`, `36769272` | `10/20` (`50.0%`) / `10/19` (`52.6%`) | `16/20` (`80.0%`) / `16/19` (`84.2%`) | `20/20` (`100%`) | `0.7569` / `0.7770` |
+| `T2` (`20` all / `19` excl. demo) | `gemini-4-neon` (Frontier) | `b77716b0`, `36769272` (+ Pass-2 `a3121da2`, `993bcf5b`) | `10/20` (`50.0%`) / `10/19` (`52.6%`) | `16/20` (`80.0%`) / `16/19` (`84.2%`) | `20/20` (`100%`) | `0.7569` / `0.7770` |
 | `T3` (`20` all / `19` excl. demo) | `gemini-4-neon` (Frontier) | 9 v26 T3 Pass-1 jobs (+ 2 Pass-2) | `13/20` (`65.0%`) / `13/19` (`68.4%`) | `17/20` (`85.0%`) / `16/19` (`84.2%`) | `20/20` (`100%`) | `0.8226` / `0.8280` |
 
 Two lessons stand out for RLVR curriculum designers:
@@ -114,9 +114,9 @@ Two lessons stand out for RLVR curriculum designers:
 
 ---
 
-## 4. Public Trace Forensics (Zero Exclusive Leaks)
+## 4. Public Trace Forensics (Zero Private-Holdout Leaks)
 
-To illustrate **perception–retrieval decoupling** concretely without disclosing any private exclusive buyer task (`MME_083`, `MME_084`, `NAV-102`, `NAV-211`, `NAV-115`, `NAV-212`, `PCB-102`, `NAV-209`), we present full step-level forensics from our two designated public non-exclusive Frontier fail showcase tasks.
+To illustrate **perception–retrieval decoupling** concretely without disclosing any private holdout task (`MME_083`, `MME_084`, `NAV-102`, `NAV-211`, `NAV-115`, `NAV-212`, `PCB-102`, `NAV-209`), we present full step-level forensics from our two designated public non-exclusive Frontier fail showcase tasks.
 
 ### 4.1 Public Showcase 1: `MME_082` (*Cryo-Plant Unit 14 `CRYO-480X`*, v9.5)
 - **Task & Ground Truth:** 3D X-ray control cabinet cutaway + 3 curved backplane wiring harnesses (`E-201`), canonical answer **`$5,202 USD` (`±5`)** — our designated public non-exclusive Frontier fail showcase (`MME_082`).
@@ -149,7 +149,7 @@ Notice the identical signature across both showcases (and across all 8 private e
 
 ## 6. Reproducibility & Public Verification Artifacts
 
-Every claim in this report is anchored to frozen commits, HUD v17–v26 job IDs, compiled Rust verifiers (`mme-grader`), and public runnable free samples (containing zero exclusive buyer tasks):
+Every claim in this report is anchored to frozen commits, HUD v17–v26 job IDs, compiled Rust verifiers (`mme-grader`), and public runnable free samples (containing zero private holdout tasks):
 
 - **Companion Report (9-World Enterprise Records Saturation):** [EFM-TR-01: Zero Gradient at the Frontier](./01-zero-gradient-at-the-frontier.md) · [PDF](./01-zero-gradient-at-the-frontier.pdf)
 - **Open-Source 3D+2D Zero-Judge Engineering Audit (`BSP3-0101`):** [Harbor Hub (`efm-engineering-audits-v1`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-engineering-audits-v1) · [Prime Intellect Hub](https://app.primeintellect.ai/dashboard/environments/icodeservice4u/efm-engineering-audits) · [Kaggle Benchmark Leaderboard](https://www.kaggle.com/benchmarks/michaelspletstoser/efm-zero-judge-engineering-audits)

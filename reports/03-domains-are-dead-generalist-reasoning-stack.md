@@ -3,6 +3,7 @@
 **Technical Report EFM-TR-03** · **English for Machines**  
 **Date:** December 8, 2026 *(Updated December 10, 2026: corrected Spearman rank correlation from `0.96` to exact `0.89` across 7 enterprise/science worlds / `0.90` across all 8 worlds, harmonized exact-ratio RER rounding, clarified ladder gating on Table 4.1, and linked the open-source 627-task Harbor Hub release)*  
 **Authors:** Michael Spletstoser (`ICodeService4u`, ORCID: `0009-0007-4568-3318`) and the English for Machines research team  
+**Zenodo DOI:** [`10.5281/zenodo.25817829`](https://doi.org/10.5281/zenodo.25817829)  
 **Companion Reports:** [EFM-TR-01: Zero Gradient at the Frontier](./01-zero-gradient-at-the-frontier.md) · [EFM-TR-02: No Planted Traps (4K Schematics)](./02-no-planted-traps-4k-schematics.md)  
 **Artifacts & Reproducibility:** [Harbor Hub (`icodeservice4u`)](https://hub.harborframework.com/datasets/icodeservice4u/efm-records) · [Catalog & Technical Reports](https://github.com/ICodeService4u/english-for-machines) · [PDF Version](./03-domains-are-dead-generalist-reasoning-stack.pdf)
 
@@ -58,9 +59,9 @@ Table 1 reports the complete `1,000`-episode paired benchmark across all **8 unr
 | 6 | **Security Firm** (*Cybersecurity Ops*) | Rust `factory_core` | 56 | 28/56 (50.0%) | 42/56 (75.0%) | +25.0 pp | **50.0%** | 18 | `51dea305` → `277fc093` |
 | 7 | **Finance Firm** (*Corporate Finance*) | Rust `factory_core` | 52 | 25/52 (48.1%) | 36/52 (69.2%) | +21.2 pp | **40.7%** | 17 | `618c3e32` → `72d54ab2` |
 | 8 | **Water Lab** (*Analytical Chemistry*) | Rust `factory_core` | 52 | 35/52 (67.3%) | 41/52 (78.8%) | +11.5 pp | **35.3%** | 14 | `3e5afb75` → `7a4dee9d` |
-| **All** | **8 Unrelated Invented Worlds** | **Rust / Lean 4** | **500** | **294/500 (58.8%)** | **406/500 (81.2%)** | **+22.4 pp** | **54.4%** | **154\*** | **9 V3.2 jobs → 10 V4 Pro jobs (`$56.86`)** |
+| **All** | **8 Unrelated Invented Worlds** | **Rust / Lean 4** | **500** | **294/500 (58.8%)** | **406/500 (81.2%)** | **+22.4 pp** | **54.4%** | **154†** | **9 V3.2 jobs → 10 V4 Pro jobs (`$56.86`)** |
 
-*(\*`DPO Pairs` = bidirectional discordant tasks where one checkpoint passed and the other failed: `133` V4-Pro-only wins + `21` V3.2-only wins = `154` total.)*
+*(†`DPO Pairs` = bidirectional discordant tasks where one checkpoint passed and the other failed: `133` V4-Pro-only wins + `21` V3.2-only wins = `154` total.)*
 
 Look closely at the **Residual Error Reduction (RER)** column:
 - **Astrophysics Observatory (`Sky Lab`):** **`62.5%`** of remaining errors eliminated (`76.5% → 91.2%`).
@@ -82,7 +83,7 @@ The sharpest proof that **domains are dead** comes from placing our `EFM-TR-01` 
 ### 4.1 Cross-Domain Convergence (Different Domains, Same Primitive → Identical Ceiling)
 Take four completely different professional domains from `EFM-TR-01`, all executing the **Symbolic Record Reconciliation** primitive (text files + stateful operational apps):
 
-| Domain Skin | Tool Surface | Clean Screened Tasks | Verified Frontier-Rung Fails | Frontier-Rung Clear Rate\* |
+| Domain Skin | Tool Surface | Clean Screened Tasks | Verified Frontier-Rung Fails | Frontier-Rung Clear Rate† |
 |---|---|---:|---:|---:|
 | **Astrophysics Observatory** (*Sky Lab*) | 4 file + 3 live apps | 93 | **0** | **100.0%** |
 | **SaaS Operations** (*SaaS Firm*) | 4 file tools | 105 | **0** | **100.0%** |
@@ -90,7 +91,7 @@ Take four completely different professional domains from `EFM-TR-01`, all execut
 | **Accounting Firm** (*Finance R2*) | 4 file + 4 live apps (30 tools) | 85 | **0** | **100.0%** |
 | **Combined Across 4 Unrelated Domains** | **Up to 362 files + 4 apps** | **371** | **0 / 371** | **100.0%** |
 
-*(Note on ladder gating: HUD screening follows our Small (`Claude Haiku 5.5`) → Mid (`Sonnet 5.5` / `Gemini 3.8 Flash`) → Frontier (`Opus 5.5` / `Gemini 4 Neon`) escalation ladder, so tasks cleared by Small or Mid are not re-billed on HUD Frontier; every Mid-rung fail in Sky Lab and SaaS passed HUD Frontier, and in-house Frontier swept `44 / 44` Tier-5 tasks across Chemistry Lab (`20/20`) and Accounting Firm (`24/24`).)*
+*(†Note on ladder gating: HUD screening follows our Small (`Claude Haiku 5.5`) → Mid (`Sonnet 5.5` / `Gemini 3.8 Flash`) → Frontier (`Opus 5.5` / `Gemini 4 Neon`) escalation ladder, so tasks cleared by Small or Mid are not re-billed on HUD Frontier; every Mid-rung fail in Sky Lab and SaaS passed HUD Frontier, and in-house Frontier swept `44 / 44` Tier-5 tasks across Chemistry Lab (`20/20`) and Accounting Firm (`24/24`).)*
 
 Changing the domain skin across *Astrophysics*, *SaaS*, *Chemistry*, and *Accounting* changes frontier failure rate by **exactly `0.0` percentage points**. Even across all 9 synthetic worlds (`764` clean tasks), total frontier fails sit at `0.26%` (`2/764`).
 
@@ -106,7 +107,7 @@ Now hold the domain label **completely fixed**—*Engineering Blueprints* (`EFM-
 | **3D Cutaway + Backplane** (`MME_082`) | Curved backplane harness crossing | 1 | **100.0%** (`1/1`, `1/2` runs; `N = 1`) |
 | **Civil & Hydro Topography** (`MME_083–084`) | Dense equal-ink 1-ft organic contours | 2 | **100.0%** (`2/2`, `0/4` runs; `N = 2`) |
 
-**Across text-and-app records worlds, swapping the professional vertical label produced `0.0` pp variance in frontier clear rates across four verticals (`0/371`; `2/764` overall), whereas varying the geometric primitive inside *Engineering Blueprints* drove task-level Pass-1 fail rates from `0.0%` to `30.0%` across balanced `N = 10` worlds (and up to `100%` on small-`N` v9.5 strata).** Calling a benchmark "Astrophysics" or "Engineering" tells you nothing about whether it produces RL gradient. Only the **cognitive/perceptual primitive** determines whether a frontier model clears it at `100%` or fails at `23%–100%`.
+**Across text-and-app records worlds, swapping the professional vertical label produced `0.0` pp variance in frontier clear rates across four verticals (`0/371`; `2/764` overall), whereas varying the geometric primitive inside *Engineering Blueprints* drove task-level Pass-1 fail rates from `0.0%` to `30.0%` across balanced `N = 10` worlds (and up to `100%` on small-`N` v9.5 strata).** Calling a benchmark "Astrophysics" or "Engineering" tells you nothing about whether it produces RL gradient. Only the **cognitive/perceptual primitive** determines whether a frontier model clears it at `100%` or fails at `10%–100%` (`23.3%` pooled across the 6 schematic families).
 
 ---
 
@@ -128,7 +129,7 @@ This lockstep scaling (`ρ = 0.89–0.90`) suggests that training on Axis 3 (For
 ## 6. Strategic Implications for Post-Training & Data Procurement
 
 1. **Stop commissioning RL environments by vertical label.** Buying 10 separate text-and-app "domain rooms" (*Astrophysics*, *SaaS*, *Chemistry*, *Accounting*, *Finance*, *Biotech*) does not give a frontier model 10 distinct capability challenges—it gives you 10 cosmetic skins on the same saturated symbolic primitive.
-2. **Optimize for primitive diversity, not vocabulary diversity.** One genuine shift in primitive (from rectilinear text/app reconciliation to equal-ink 4K contour topology or formal Lean 4 deduction) produces **`89×` more frontier gradient** than inventing five new industry verticals.
+2. **Optimize for primitive diversity, not vocabulary diversity.** One genuine shift in primitive (from rectilinear text/app reconciliation to equal-ink 4K engineering schematics) produces **`89×` more frontier gradient** (`23.3%` vs. `0.26%`) than inventing five new industry verticals, while shifting into formal Lean 4 deduction unlocks **`+42.5 pp`** open-weight scaling (`27.5% → 70.0%`).
 3. **Train open-weight generalists on clean multi-world symbolic curricula + formal deduction.** Because a single general reasoning upgrade cuts errors by **`~60%` simultaneously across Astrophysics, SaaS, Biocomputing, Biotech, and Formal Math**, verified multi-domain open-weight RLVR and DPO traces (e.g., our `154` same-task V4-Pro-vs-V3.2 DPO pairs across 8 worlds) lift every vertical at once without brittle domain overfitting.
 4. **Audit benchmarks by primitive failure mode, not domain prestige.** A "PhD Astrophysics" task that runs on plain CSV/Markdown lookups is easier for a frontier agent than a "2-sheet shipyard drydock blueprint" with 1-ft curved elevation contours.
 

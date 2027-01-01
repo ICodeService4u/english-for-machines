@@ -3,6 +3,7 @@
 **Technical Report EFM-TR-07** · **English for Machines (Julie Sovereign RLVR Lineage)**  
 **Date:** December 23, 2026  
 **Author:** Michael Spletstoser (`ICodeService4u`, ORCID: `0009-0007-4568-3318`), English for Machines  
+**Zenodo DOI:** [`10.5281/zenodo.25840747`](https://doi.org/10.5281/zenodo.25840747) *(v1.1; Concept DOI: `10.5281/zenodo.25817830`)*  
 **Companion Reports:** [EFM-TR-01: Zero Gradient](./01-zero-gradient-at-the-frontier.md) · [EFM-TR-02: 4K Schematics](./02-no-planted-traps-4k-schematics.md) · [EFM-TR-03: Domains Are Dead](./03-domains-are-dead-generalist-reasoning-stack.md) · [EFM-TR-04: Project Laura](./04-project-laura-vision-tower-lora-disentanglement.md) *(led by Brian Kam)* · [EFM-TR-05: Single-GPU Formal Proof RLVR](./05-single-gpu-formal-proof-rlvr.md) · [EFM-TR-06: Procedural Grading (PDF)](./06-procedural-grading-study.pdf) *(co-authored with Brian Kam)*  
 **Artifacts & Reproducibility:** [Storefront & Open Benchmarks](https://github.com/ICodeService4u/english-for-machines) · [PDF Version](./07-per-fold-delta-lora-looped-transformers.pdf)
 
@@ -83,7 +84,7 @@ All evaluations run on **`24` completely unseen held-out tasks** generated from 
 | **`cyber_proto` (`32` rollouts)** | `8 / 32` (`25.00%`) | `8 / 32` (`25.00%`) | **`9 / 32` (`28.12%`)** | **`+3.12 pp`** |
 | **`formal_math` (`24` rollouts)** | `1 / 24` (`4.17%`) | `1 / 24` (`4.17%`) | `1 / 24` (`4.17%`) | `0.00 pp` (tie) |
 | **Early Diagnostic KL (`kl_k3`, Step 12)** | — | `0.011858` *(Step 24: `0.011298`)* | **`0.001170`** *(Step 24: `0.001986`)* | **`10.1×` lower** |
-| **Final Diagnostic KL (`kl_k3`)** | `0.0160` | `0.001999` *(Step 36; `0.0000` on `+12` no-opt resume)* | **`0.002773`** *(Step 48)* | `18×` below `0.05` cap |
+| **Final Diagnostic KL (`kl_k3`)** | `0.0160` | `0.001999` *(Step 36; `0.0000` on `+12` no-opt resume)* | **`0.002773`** *(Step 48)* | `+0.000774` vs. Arm A Step 36 (`18×` below `0.05` cap) |
 | **Parity / Stability (`1× 96 GB` GPU)** | `PASS`, `0` NaNs | `PASS`, `0` NaNs | **`PASS`, `0` NaNs, `0` OOMs** | Clean |
 
 ### Key Empirical Observations
@@ -144,7 +145,7 @@ Weight-space orthogonality and A-vs-B curves cannot by themselves distinguish wh
 This paired ablation uncovers two simultaneous effects that pure A-vs-B curves completely miss:
 
 1. **Pass-specific specialization IS mechanistically real:** Mis-ordering (`Reversed`, `Cyclic`) or smearing (`Fold-Averaged`) the three fold deltas perturbs logits and flips top-1 tokens **more severely** than removing them (`15.62%` / `14.06%` vs `10.94%`), degrades the **`formal + cyber` subtotal** under every permutation/average (`12/56 → 8/56` reversed, `10/56` cyclic/averaged), collapses `cyber_antijam_slot_schedule` from `2/8` to **`0/8`** under all three mis-orderings, and reduces `math_shannon_t1_induction_sos` from `3/8` to `2/8` *(while `cyber_iam_delegation_safety` moved `7/8` Normal → `6/8` Reversed and `8/8` Cyclic/Averaged/Zero-Delta)*.
-2. **Yet unbolting the deltas completely (`Zero-Delta`) yields the highest overall score (`54.17%`, `p = 0.0391`):** Removing the per-fold deltas rescues `records` (`33/40 → 39/40`, `+15.0 pp`, a `10%`-weight anti-forgetting anchor domain during GRPO) while matching/edging `formal + cyber` (`13/56` vs `12/56`).
+2. **Yet unbolting the deltas completely (`Zero-Delta`) yields the highest overall score (`54.17%`, `p = 0.0391`):** Removing the per-fold deltas rescues `records` (`33/40 → 39/40`, `+15.0 pp`, a `10%`-weight anti-forgetting anchor domain during GRPO) while matching/edging `formal + cyber` (`13/56` vs `12/56`). Notably, *all* four fold perturbations lifted `records` above `Normal`'s `33/40` draw (including `Reversed [2, 1, 0]` at `40/40`), and `p = 0.0391` is an unadjusted rollout-level contrast across the four interventions in Table 5.2 (Bonferroni-adjusted `p = 0.1564`), which is why the independent `Julie-r13` replication below and the `Julie-r18` replication in `EFM-TR-09` are load-bearing.
 
 The cleanest physical mental model is **training wheels on a bicycle**:
 - Training with **no wheels** (shared-only `r = 40` on looped layers) forces all three loop passes to fight inside one low-rank subspace (`10.1×` higher early KL, `+0.00 pp` dead capacity).
@@ -184,7 +185,7 @@ To test whether the training-wheel effect persists as per-fold deltas grow much 
 `EFM-TR-07` was developed inside a SHA-256 hash-chained **Self-Improvement Memory (`SIM`)** logging failed and reverted interventions alongside promotions:
 
 - **Privileged self-teacher revert (`SIM-0007` → `SIM-0008`):** Before adopting Per-Fold Delta LoRA, we tested exposing reference witnesses inside a self-teacher prompt to crack `0%`-pass frontier tasks. Forensic trace inspection revealed that all **`7 / 7`** harvested passes were verbatim oracle copy-paste teleportation without reading workspace inputs. We **reverted, quarantined all `7/7` traces (never trained on)**, added an AST derivation gate and surprisal guard, and re-ran cleanly with strategy-only hints (`SIM-0008`), which honestly yielded **`0 / 96`** passes.
-- **Zero-dead-gradient scheduling (`SIM-0010`):** Shifting from uniform 6-domain sampling (`54.3%` dead GRPO groups) to `90%` active frontier domains + `10%` records anchor lifted unseen holdout accuracy `+5.21 pp` (`42.7% → 47.92%`) prior to `EFM-TR-07`.
+- **Zero-dead-gradient scheduling (`SIM-0010`):** Shifting from uniform 6-domain sampling (`54.3%` dead GRPO groups) to `90%` active frontier domains + `10%` records anchor lifted unseen holdout accuracy `+5.21 pp` (`42.71% → 47.92%`) prior to `EFM-TR-07`.
 - **Form-fault elimination under the Fair-Grading Law:** Forensic trace audits caught and eliminated verifier form faults (backward `when n >= 1` induction, chained `when a >= b >= c` comparisons, multi-argument `by witness(w1, w2, ...)` tactics) and truncated `<tool_call>` contrast poisoning before `r13` training.
 
 ### 7.2 Scope & Limitations
