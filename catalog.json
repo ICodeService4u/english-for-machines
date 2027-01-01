@@ -1,9 +1,9 @@
 {
-  "schema_version": "2.1.0",
+  "schema_version": "2.2.0",
   "organization": "English for Machines",
   "mission": "Be the tide. Raise all intelligence.",
   "about": "Frontier data is dead. English for Machines is an independent open-frontier RLVR, Eval-Driven Specification, and deterministic verifier engineering lab building compiled Rust and Lean 4 verifiers (0 LLM judges, $0.00 per-rollout judge API cost, 0 external LLM API calls in clean-room procedural synthesis, 0 closed-model teacher distillation) and sovereign open-weight post-training. Thirteen open-source zero-LLM-judge benchmark suites (822 verified tasks, 12 Prime Intellect Environments Hub packages, 13/13 Kaggle Datasets at Usability 10.0, 5 live Kaggle Benchmarks), twenty-two empirical technical reports (EFM-TR-01 through EFM-TR-22), and two position papers (EFM-PP-01 and EFM-PP-02; 17 permanent CERN Zenodo DOIs) are published openly on GitHub, Harbor Hub, Prime Intellect Environments Hub, and Kaggle.",
-  "updated_at": "2027-01-01T15:50:00-0700",
+  "updated_at": "2027-01-01T16:56:00-0700",
   "contact": {
     "email": "michaelspletstoser@gmail.com",
     "x": "https://x.com/Machinegodx",
@@ -179,13 +179,15 @@
       "pdf": "reports/01-zero-gradient-at-the-frontier.pdf",
       "doi": "10.5281/zenodo.25817822",
       "doi_url": "https://doi.org/10.5281/zenodo.25817822",
-      "zenodo_url": "https://zenodo.org/records/25817822"
+      "zenodo_url": "https://zenodo.org/records/25817822",
+      "key_finding": "764 pre-audited Rust-graded tasks across 9 worlds: 0.26% (2/764) frontier fail; DeepSeek V3.2 (61.5%) -> V4 Pro (82.2%, +20.7 pp) on matched 7-world subset."
     },
     {
       "id": "EFM-TR-02",
       "title": "No Planted Traps: Mapping Where Frontier Multimodal VLMs Still Fail on Deterministic 4K Engineering Schematics",
       "markdown": "reports/02-no-planted-traps-4k-schematics.md",
-      "pdf": "reports/02-no-planted-traps-4k-schematics.pdf"
+      "pdf": "reports/02-no-planted-traps-4k-schematics.pdf",
+      "key_finding": "43 frontier-screened 4K schematics across 6 families (0 planted traps): 23.3% (10/43) frontier fail tasks; guarded partial credit lifted Qwen 3.6 Plus 0.0% -> 55.0% on T1."
     },
     {
       "id": "EFM-TR-03",
@@ -194,24 +196,28 @@
       "pdf": "reports/03-domains-are-dead-generalist-reasoning-stack.pdf",
       "doi": "10.5281/zenodo.25817829",
       "doi_url": "https://doi.org/10.5281/zenodo.25817829",
-      "zenodo_url": "https://zenodo.org/records/25817829"
+      "zenodo_url": "https://zenodo.org/records/25817829",
+      "key_finding": "1,000 paired episodes across 8 unrelated worlds: DeepSeek V3.2 -> V4 Pro cut errors uniformly (~60%, rho=0.89) across astrophysics, biocompute, SaaS, and Lean 4."
     },
     {
       "id": "EFM-TR-04",
       "title": "Project Laura: Multi-Turn Blueprint Grounding, Deterministic Process Verification, and Cross-Engine Vision-Tower LoRA Disentanglement on Qwen2.5-VL-7B",
       "markdown": "reports/04-project-laura-vision-tower-lora-disentanglement.md",
-      "pdf": "reports/04-project-laura-vision-tower-lora-disentanglement.pdf"
+      "pdf": "reports/04-project-laura-vision-tower-lora-disentanglement.pdf",
+      "key_finding": "3,492 deterministic tasks on Qwen2.5-VL-7B: missing --enable-tower-connector-lora silently dropped 192 ViT LoRA layers; restoring it added +24.2 pp (51/260 -> 114/260, p=2.2e-19)."
     },
     {
       "id": "EFM-TR-05",
       "title": "Single-GPU Formal Proof RLVR: Verifier-Guided Online GRPO and Zero-Shot Constructive Transfer with Zero LLM Judges",
       "markdown": "reports/05-single-gpu-formal-proof-rlvr.md",
-      "pdf": "reports/05-single-gpu-formal-proof-rlvr.pdf"
+      "pdf": "reports/05-single-gpu-formal-proof-rlvr.pdf",
+      "key_finding": "Single 24 GB L4 formal proof RLVR on Qwen2.5-7B-Instruct: 0/80 -> 54/80 SFT -> 61/80 (76.25%) Online GRPO, 68/68 (100%) live Lean 4 0-sorryAx."
     },
     {
       "id": "EFM-TR-06",
       "title": "Can LLM Graders Enforce Procedural Requirements? Deterministic Verification vs. Model Judgment Across 720 Multi-Turn Engineering Traces",
-      "pdf": "reports/06-procedural-grading-study.pdf"
+      "pdf": "reports/06-procedural-grading-study.pdf",
+      "key_finding": "720 multi-turn engineering traces (with Brian Kam): scaling open-weight LLM judge 8B -> 32B pushed false acceptance of broken-process traces 66.7% -> 97.5% (117/120) vs 0.0% compiled Rust error."
     },
     {
       "id": "EFM-TR-07",
@@ -220,7 +226,8 @@
       "pdf": "reports/07-per-fold-delta-lora-looped-transformers.pdf",
       "doi": "10.5281/zenodo.25840747",
       "doi_url": "https://doi.org/10.5281/zenodo.25840747",
-      "zenodo_url": "https://zenodo.org/records/25840747"
+      "zenodo_url": "https://zenodo.org/records/25840747",
+      "key_finding": "3-loop Inkling-2-Mini-Base exact param-matched trial: Per-Fold Delta LoRA cut early KL 10.1x; unbolting deltas at inference (Zero-Delta) jumped pass rate 46.88% -> 54.17% (p=0.0391)."
     },
     {
       "id": "EFM-TR-08",
@@ -229,7 +236,8 @@
       "pdf": "reports/08-programmatic-tool-calling-4k-context-cliff.pdf",
       "doi": "10.5281/zenodo.25817833",
       "doi_url": "https://doi.org/10.5281/zenodo.25817833",
-      "zenodo_url": "https://zenodo.org/records/25817833"
+      "zenodo_url": "https://zenodo.org/records/25817833",
+      "key_finding": "Paired 96-rollout Gate 4 rejection: fixed PTC scaffolding caused 5.0x context_limit aborts (4/96 -> 20/96) at 4K context with 3.16% efm.* adoption, cleanly rolled back."
     },
     {
       "id": "EFM-TR-09",
@@ -238,7 +246,8 @@
       "pdf": "reports/09-low-kl-procedural-rlvr-linear-weight-breeding-julie.pdf",
       "doi": "10.5281/zenodo.25817835",
       "doi_url": "https://doi.org/10.5281/zenodo.25817835",
-      "zenodo_url": "https://zenodo.org/records/25817835"
+      "zenodo_url": "https://zenodo.org/records/25817835",
+      "key_finding": "Low-KL procedural RLVR on raw base weights (0 RLHF): 50/50 linear weight breeding jumped +9.38 pp to 61/96 (63.54%, p=0.0117, records 40/40) with 0 extra steps."
     },
     {
       "id": "EFM-TR-10",
@@ -247,7 +256,8 @@
       "pdf": "reports/10-desktop-discovery-forge-reversible-qca-bell-one.pdf",
       "doi": "10.5281/zenodo.25817841",
       "doi_url": "https://doi.org/10.5281/zenodo.25817841",
-      "zenodo_url": "https://zenodo.org/records/25817841"
+      "zenodo_url": "https://zenodo.org/records/25817841",
+      "key_finding": "15.42B zero-dep Rust evaluations (<105 MB RAM): 0/177,924 forward {1,2}^k Bell survivors vs Clifford/Clifford+T QCA S=2.828427; ex(Q_8,C_4)=682; Erdos M_2<=0.380970244830; reversible language ONE (0.27 ms verifier)."
     },
     {
       "id": "EFM-TR-11",
@@ -256,7 +266,8 @@
       "pdf": "reports/11-as-below-so-between-so-above-33-rust-24-lean4.pdf",
       "doi": "10.5281/zenodo.25817843",
       "doi_url": "https://doi.org/10.5281/zenodo.25817843",
-      "zenodo_url": "https://zenodo.org/records/25817843"
+      "zenodo_url": "https://zenodo.org/records/25817843",
+      "key_finding": "33 zero-dep Rust physics trials + 24 pure Lean 4.37.1 files (0 sorryAx): exact Micro/Meso/Macro algebraic mirror proving real quarter-turn J matches complex QM/Maxwell/VLBI/LIGO to 0.0 error."
     },
     {
       "id": "EFM-TR-12",
@@ -265,7 +276,8 @@
       "pdf": "reports/12-biology-neural-dynamics-mind-11-rust-8-lean4.pdf",
       "doi": "10.5281/zenodo.25817845",
       "doi_url": "https://doi.org/10.5281/zenodo.25817845",
-      "zenodo_url": "https://zenodo.org/records/25817845"
+      "zenodo_url": "https://zenodo.org/records/25817845",
+      "key_finding": "11 zero-dep Rust biology/brain trials + 8 pure Lean 4.37.1 files (81 theorems, 0 sorryAx): completes 44-trial, 32-Lean-file 4-Realm Algebraic Mirror."
     },
     {
       "id": "EFM-TR-13",
@@ -274,7 +286,8 @@
       "pdf": "reports/13-multi-expert-lora-cosine-wall-top1-routing.pdf",
       "doi": "10.5281/zenodo.25840751",
       "doi_url": "https://doi.org/10.5281/zenodo.25840751",
-      "zenodo_url": "https://zenodo.org/records/25840751"
+      "zenodo_url": "https://zenodo.org/records/25840751",
+      "key_finding": "12 GPU-SVD merges across N=2..5 specialists: unregularized branches hit |cos|=0.9965 wall; dynamic_top_1 routing (56.25%, 0 dilution) beat orthogonal_svd (54.17%) and linear_1_over_n (52.08%)."
     },
     {
       "id": "EFM-TR-14",
@@ -283,7 +296,8 @@
       "pdf": "reports/14-olora-weight-orthogonality-activation-interference.pdf",
       "doi": "10.5281/zenodo.25817850",
       "doi_url": "https://doi.org/10.5281/zenodo.25817850",
-      "zenodo_url": "https://zenodo.org/records/25817850"
+      "zenodo_url": "https://zenodo.org/records/25817850",
+      "key_finding": "48-step continual O-LoRA RLVR: cut weight-space |cos| 269,500x (0.999937 -> 3.71e-6); exact rank-32 direct_sum beat 50/50 merge by +36.46 pp (50/96 vs 15/96, p=7.88e-8), AB_REJECTED vs 61/96 trunk."
     },
     {
       "id": "EFM-TR-15",
@@ -292,7 +306,8 @@
       "pdf": "reports/15-12kb-moe-router-bias-switchboard-top8-cliff.pdf",
       "doi": "10.5281/zenodo.25817852",
       "doi_url": "https://doi.org/10.5281/zenodo.25817852",
-      "zenodo_url": "https://zenodo.org/records/25817852"
+      "zenodo_url": "https://zenodo.org/records/25817852",
+      "key_finding": "Training only 3,072 fp32 MoE router biases (12.0 KB, 5,562x smaller than E2) doubled zero-sys-prompt accuracy, wiped phantom tool calls (50% -> 0%), and exposed top-8 boundary sensitivity."
     },
     {
       "id": "EFM-TR-16",
@@ -301,7 +316,8 @@
       "pdf": "reports/16-intrinsic-looped-attention-interference-blind-top1-routing-egraph.pdf",
       "doi": "10.5281/zenodo.25817856",
       "doi_url": "https://doi.org/10.5281/zenodo.25817856",
-      "zenodo_url": "https://zenodo.org/records/25817856"
+      "zenodo_url": "https://zenodo.org/records/25817856",
+      "key_finding": "Unconfounded O-LoRA (dW_cos=6.0e-6) still lost -14.58 pp in static direct_sum (p=0.000122), proving intrinsic looped-attention interference; dynamic_top_1 hit 44/44 (100%) blind routing with 0.00 pp forgetting."
     },
     {
       "id": "EFM-TR-17",
@@ -310,7 +326,8 @@
       "pdf": "reports/17-clean-room-python-rft-4-realm-discovery-quartet-rlvr.pdf",
       "doi": "10.5281/zenodo.25823291",
       "doi_url": "https://doi.org/10.5281/zenodo.25823291",
-      "zenodo_url": "https://zenodo.org/records/25823291"
+      "zenodo_url": "https://zenodo.org/records/25823291",
+      "key_finding": "Clean-room oracle Python RFT (0 closed teachers) flipped run_python 0.0% -> 93.18%, lifting 44-family Quartet holdout 72/176 -> 92/176 -> 97/176 (55.11%, p=0.00187) with 68/68 (100%) blind routing."
     },
     {
       "id": "EFM-TR-18",
@@ -319,7 +336,8 @@
       "pdf": "reports/18-phase-c-vlm-dr-grpo-desa-spectral-multimodal-merge.pdf",
       "doi": "10.5281/zenodo.25823439",
       "doi_url": "https://doi.org/10.5281/zenodo.25823439",
-      "zenodo_url": "https://zenodo.org/records/25823439"
+      "zenodo_url": "https://zenodo.org/records/25823439",
+      "key_finding": "Single-GPU VLM Dr. GRPO jumped unseen 4K drawings 34/48 (70.83%) -> 43/48 (89.58%, +18.75 pp, p=0.0225); DESA spectral merging (52/67, 0.00 pp vision loss, 9/19 probes_v2) beat linear (45/67)."
     },
     {
       "id": "EFM-TR-19",
@@ -328,7 +346,8 @@
       "pdf": "reports/19-asymmetric-cross-modal-transfer-text-rlvr-vision-desa-tool-attenuation.pdf",
       "doi": "10.5281/zenodo.25823947",
       "doi_url": "https://doi.org/10.5281/zenodo.25823947",
-      "zenodo_url": "https://zenodo.org/records/25823947"
+      "zenodo_url": "https://zenodo.org/records/25823947",
+      "key_finding": "Raw base scored 15/48 (31.25%) on mme_4k; text-only RLVR jumped +39.58 pp to 34/48 (p=0.000546); unrouted DESA regressed records 40/40 -> 22/40, locking dynamic_top_1 routing (0.00 pp forgetting)."
     },
     {
       "id": "EFM-TR-20",
@@ -337,24 +356,28 @@
       "pdf": "reports/20-complete-single-gpu-sovereign-rlvr-post-training-stack.pdf",
       "doi": "10.5281/zenodo.25843162",
       "doi_url": "https://doi.org/10.5281/zenodo.25843162",
-      "zenodo_url": "https://zenodo.org/records/25843162"
+      "zenodo_url": "https://zenodo.org/records/25843162",
+      "key_finding": "Capstone systems synthesis unifying EFM-TR-01..19 (>4,000 audited rollouts) into a 5-layer single-GPU sovereign RLVR stack with $0.00 per-rollout judge API cost and 0.00 pp forgetting."
     },
     {
       "id": "EFM-TR-21",
       "title": "Breaking the 4K Eager-Attention Wall, Disjoint 16K Public Evaluation, OOD Control Forensics, and Disciplined Gate 4 Rejections on a Single-GPU Looped MoE",
       "markdown": "reports/21-breaking-4k-wall-disjoint-16k-eval-gate4-rejections.md",
-      "pdf": "reports/21-breaking-4k-wall-disjoint-16k-eval-gate4-rejections.pdf"
+      "pdf": "reports/21-breaking-4k-wall-disjoint-16k-eval-gate4-rejections.pdf",
+      "key_finding": "Exact O(S) sdpa_tiled + sink LSE rescaling broke the 4K eager wall (8K 2.39x faster, -19.1 GiB; 16K/24K unlocked); disjoint 16K PUBLIC_STOREFRONT eval jumped 3/64 -> 23/64 (p=3.588e-5; efm_records 20/20); 2 clean Gate 4 rejections."
     },
     {
       "id": "EFM-TR-22",
       "title": "Extreme MoE Pruning Under Sovereign Agentic RLVR: Exact Zero-Drift Physical Slicing, Looped-Core Multi-Turn Collapse, Post-Slice Healing, and a 594B-to-Single-GPU Blueprint",
       "markdown": "reports/22-extreme-moe-pruning-looped-rlvr-healing-594b-blueprint.md",
-      "pdf": "reports/22-extreme-moe-pruning-looped-rlvr-healing-594b-blueprint.pdf"
+      "pdf": "reports/22-extreme-moe-pruning-looped-rlvr-healing-594b-blueprint.pdf",
+      "key_finding": "12-arm Blackwell PURGE vs REAP + healing study: PURGE beat REAP on 24/24 layers (-69.2% to -75.3%) with 0.000000 slice drift (49.27 -> 26.48 GiB, 24K unlocked); post-slice healing beat unpruned on single-turn proofs (5/12 vs 2/12); 594B Inkling-2-Small -> 1 GPU blueprint (~$24-$78)."
     },
     {
       "id": "position-paper-01",
       "title": "Who Defines the Reward? (by Brian Kam)",
-      "pdf": "reports/who-defines-the-reward.pdf"
+      "pdf": "reports/who-defines-the-reward.pdf",
+      "key_finding": "Position paper by Brian Kam examining reward specification authority, institutional incentives, and verification legitimacy."
     },
     {
       "id": "position-paper-02",
@@ -363,12 +386,14 @@
       "pdf": "reports/eval-driven-specification.pdf",
       "doi": "10.5281/zenodo.25850549",
       "doi_url": "https://doi.org/10.5281/zenodo.25850549",
-      "zenodo_url": "https://zenodo.org/records/25850549"
+      "zenodo_url": "https://zenodo.org/records/25850549",
+      "key_finding": "Eval-Driven Specification thesis uniting compiled zero-judge Rust/Lean 4 specifications with single-GPU sovereign open-weight RLVR."
     },
     {
       "id": "guide-01",
       "title": "MME Grader 0.3.2 Plain-English Guide",
-      "pdf": "reports/mme-grader-plain-english-guide.pdf"
+      "pdf": "reports/mme-grader-plain-english-guide.pdf",
+      "key_finding": "Plain-English architecture guide to deterministic 4K multimodal & engineering constraint verification (mme-grader 0.3.2, 0/350 exploit bypasses)."
     }
   ],
   "services": [
@@ -414,5 +439,17 @@
         "Fresh verified specialist checkpoint drops"
       ]
     }
-  ]
+  ],
+  "manifests": {
+    "agents_guide": "AGENTS.md",
+    "llms_txt": "llms.txt",
+    "architecture": "ARCHITECTURE.md",
+    "funding": "funding.json",
+    "zenodo_dois": "reports/zenodo_dois.json"
+  },
+  "agent_runbooks": {
+    "rust_verifier_test": "cd verifiers/factory_core && cargo test --locked && cargo build --release --locked",
+    "tinker_harbor_rl": "python -m tinker_cookbook.recipes.harbor_rl.train harbor_hub=true dataset=icodeservice4u/efm-records model_name=thinkingmachines/Inkling-2-Mini-Base groups_per_batch=8 group_size=4",
+    "tinker_verifiers_rl": "prime env install icodeservice4u/efm-formal-math && python -m tinker_cookbook.recipes.verifiers_rl.train vf_env_id=efm-formal-math model_name=thinkingmachines/Inkling-2-Mini-Base"
+  }
 }

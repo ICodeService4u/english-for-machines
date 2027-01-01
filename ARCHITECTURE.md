@@ -35,6 +35,8 @@ All in-house sovereign RLVR runs (`EFM-TR-04`, `05`, `07`–`09`, `13`–`22`) o
 
 ## 4. Machine-Readable Discovery
 
-Research teams, evaluation harnesses, and agents can inspect all `13` open-source suites (`822` verified tasks), `22` technical reports (`EFM-TR-01`–`22`), `2` position papers (`EFM-PP-01`, `EFM-PP-02`), `17` CERN Zenodo DOIs, and PTaaS engineering scopes directly via:
-- [`llms.txt`](./llms.txt)
-- [`catalog.json`](./catalog.json)
+Research teams, evaluation harnesses, and agents can inspect all `13` open-source suites (`822` verified tasks), `22` technical reports (`EFM-TR-01`–`22`), `2` position papers (`EFM-PP-01`, `EFM-PP-02`), `17` CERN Zenodo DOIs, open-source funding manifest, and PTaaS engineering scopes directly via:
+- [`AGENTS.md`](./AGENTS.md) (quickstart & navigation guide for coding and research agents)
+- [`llms.txt`](./llms.txt) (plain-text index + copy-paste CLI runbooks)
+- [`catalog.json`](./catalog.json) (structured JSON index with per-report `key_finding` metrics and `agent_runbooks`)
+- [`funding.json`](./funding.json) (schema-validated `v1.1.1` FLOSS/fund open-source funding manifest)

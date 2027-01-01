@@ -34,7 +34,7 @@ We build open-frontier reinforcement learning with verifiable rewards (RLVR), st
 - **YouTube Engineering Series:** [@english_for_machines](https://www.youtube.com/@english_for_machines) (`38` featured public deep-dive episodes + `60+` Shorts)
 - **MME Grader 0.3.2 Plain-English Guide (Dark Mode PDF):** [mme-grader-plain-english-guide.pdf](./reports/mme-grader-plain-english-guide.pdf) — how our compiled Rust 4K multimodal & engineering constraint verifier blocks shortcuts with zero LLM judges
 - **Scholarly Archive & ORCID:** [ORCID `0009-0007-4568-3318`](https://orcid.org/0009-0007-4568-3318) · `17` permanent CERN Zenodo DOIs (`EFM-TR-01`, `03`, `07`–`20` + `EFM-PP-02`, `CC-BY-4.0`, machine-readable index in [`reports/zenodo_dois.json`](./reports/zenodo_dois.json))
-- **Architecture & Machine-Readable Index:** [ARCHITECTURE.md](./ARCHITECTURE.md) · [llms.txt](./llms.txt) · [catalog.json](./catalog.json)
+- **Architecture & Agent-Readable Index:** [AGENTS.md](./AGENTS.md) · [ARCHITECTURE.md](./ARCHITECTURE.md) · [llms.txt](./llms.txt) · [catalog.json](./catalog.json) · [funding.json](./funding.json)
 
 ---
 
