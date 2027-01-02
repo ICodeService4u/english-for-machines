@@ -29,13 +29,13 @@ Before any benchmark task or RLVR factory ships:
 
 ## 3. Sovereign Open-Weight Post-Training (`Julie`) & Clean-Room Provenance
 
-All in-house sovereign RLVR runs (`EFM-TR-04`, `05`, `07`–`09`, `13`–`22`) operate under strict clean-room rules:
-- **Zero closed-model distillation:** Training corpora and online RLVR rollouts use zero outputs from closed proprietary APIs — strictly open-weight models (`Inkling-2-Mini-Base`, `Qwen2.5-7B`, `Qwen2.5-VL-7B`) graded by compiled deterministic verifiers.
-- **Training-vs-Serving Parity Gates:** Every checkpoint passes strict PyTorch-vs-serving logit/parity checks before any evaluation score is logged (`EFM-TR-04`, `EFM-TR-07`, `EFM-TR-19`, `EFM-TR-20`, `EFM-TR-21`, `EFM-TR-22`), alongside cryptographic SHA-256 run ledgers and held-out McNemar promotion gates (`EFM-TR-08`, `EFM-TR-14`–`22`).
+All in-house sovereign RLVR runs (`EFM-TR-04`, `05`, `07`–`09`, `13`–`23`) operate under strict clean-room rules:
+- **Zero closed-model distillation:** Training corpora and online RLVR rollouts use zero outputs from closed proprietary APIs — strictly open-weight models (`Inkling-2-Mini-Base`, `Inkling-2-Small`, `Qwen2.5-7B`, `Qwen2.5-VL-7B`) graded by compiled deterministic verifiers.
+- **Training-vs-Serving Parity & Multi-Seed Gates:** Every checkpoint passes strict PyTorch-vs-serving logit/parity checks before any evaluation score is logged (`EFM-TR-04`, `EFM-TR-07`, `EFM-TR-19`, `EFM-TR-20`, `EFM-TR-21`, `EFM-TR-22`, `EFM-TR-23`), alongside cryptographic SHA-256 run ledgers, explicit `n_train_seeds` vs. `n_eval_rollouts` separation (`arXiv:2612.47345`), and held-out McNemar promotion gates (`EFM-TR-08`, `EFM-TR-14`–`23`).
 
 ## 4. Machine-Readable Discovery
 
-Research teams, evaluation harnesses, and agents can inspect all `13` open-source suites (`822` verified tasks), `22` technical reports (`EFM-TR-01`–`22`), `2` position papers (`EFM-PP-01`, `EFM-PP-02`), `17` CERN Zenodo DOIs, open-source funding manifest, and PTaaS engineering scopes directly via:
+Research teams, evaluation harnesses, and agents can inspect all `13` open-source suites (`822` verified tasks), `23` technical reports (`EFM-TR-01`–`23`), `2` position papers (`EFM-PP-01`, `EFM-PP-02`), `17` CERN Zenodo DOIs, open-source funding manifest, and PTaaS engineering scopes directly via:
 - [`AGENTS.md`](./AGENTS.md) (quickstart & navigation guide for coding and research agents)
 - [`llms.txt`](./llms.txt) (plain-text index + copy-paste CLI runbooks)
 - [`catalog.json`](./catalog.json) (structured JSON index with per-report `key_finding` metrics and `agent_runbooks`)

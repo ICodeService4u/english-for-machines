@@ -15,7 +15,7 @@
     {
       "guid": "english-for-machines",
       "name": "English for Machines",
-      "description": "Open-source deterministic Rust and Lean 4 verification suites, hermetic no-network agent benchmarks (13 Harbor Hub suites totaling 822 verified tasks, 12 Prime Intellect Hub environments, 13 of 13 Kaggle Usability 10.0 datasets), and 22 empirical technical reports (25 audited public documents) with 17 permanent CERN Zenodo DOIs. Replaces unreliable LLM judges (proved in EFM-TR-06 co-authored with Brian Kam to reach 97.5 percent false acceptance on procedural shortcuts) with compiled zero-dependency Rust verifiers (0.0 percent error, $0.00 per-rollout judge API cost) and clean-room Rust-to-Lean 4 verification (efmc >750x speedup, efm_egraph 3.10 us exact modular verification).",
+      "description": "Open-source deterministic Rust and Lean 4 verification suites, hermetic no-network agent benchmarks (13 Harbor Hub suites totaling 822 verified tasks, 12 Prime Intellect Hub environments, 13 of 13 Kaggle Usability 10.0 datasets), and 23 empirical technical reports (26 audited public documents) with 17 permanent CERN Zenodo DOIs. Replaces unreliable LLM judges (proved in EFM-TR-06 co-authored with Brian Kam to reach 97.5 percent false acceptance on procedural shortcuts) with compiled zero-dependency Rust verifiers (0.0 percent error, $0.00 per-rollout judge API cost) and clean-room Rust-to-Lean 4 verification (efmc >750x speedup, efm_egraph 3.10 us exact modular verification).",
       "webpageUrl": {
         "url": "https://github.com/ICodeService4u/english-for-machines"
       },
