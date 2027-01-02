@@ -3,7 +3,7 @@
 **Technical Report EFM-TR-23** · **English for Machines (Julie Sovereign RLVR Lineage)**  
 **Date:** January 1, 2027  
 **Author:** Michael Spletstoser (`ICodeService4u`, ORCID: `0009-0007-4568-3318`), English for Machines  
-**Artifacts & Reproducibility:** [Storefront & Open Benchmarks](https://github.com/ICodeService4u/english-for-machines) · [Zenodo DOI Registry](./zenodo_dois.json) · [PDF Version](./23-single-gpu-594b-streaming-purge-native-nvfp4-rlvr.pdf)
+**Artifacts & Reproducibility:** [DOI `10.5281/zenodo.25904294`](https://doi.org/10.5281/zenodo.25904294) · [Storefront & Open Benchmarks](https://github.com/ICodeService4u/english-for-machines) · [Zenodo DOI Registry](./zenodo_dois.json) · [PDF Version](./23-single-gpu-594b-streaming-purge-native-nvfp4-rlvr.pdf)
 
 ---
 

@@ -36,6 +36,12 @@ rustup target add x86_64-unknown-linux-musl
 cargo build --release --locked --target x86_64-unknown-linux-musl
 ```
 
+## Citation & Archival DOI
+
+- **Version 0.4.0 DOI (CERN Zenodo):** [`10.5281/zenodo.25904277`](https://doi.org/10.5281/zenodo.25904277) ([Record](https://zenodo.org/records/25904277))
+- **Concept DOI (All Versions):** [`10.5281/zenodo.25904276`](https://doi.org/10.5281/zenodo.25904276)
+- Machine-readable citation metadata: [`CITATION.cff`](./CITATION.cff) (ORCID [`0009-0007-4568-3318`](https://orcid.org/0009-0007-4568-3318)).
+
 ## License
 
 Dual-licensed under **MIT** ([`LICENSE-MIT`](./LICENSE-MIT)) or **Apache License 2.0** ([`LICENSE-APACHE`](./LICENSE-APACHE)), at your option.

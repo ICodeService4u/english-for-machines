@@ -121,6 +121,52 @@
       "url": "https://zenodo.org/records/25850549",
       "record_id": 25850549,
       "version": "1.0"
+    },
+    "EFM-TR-21": {
+      "file": "21-breaking-4k-wall-disjoint-16k-eval-gate4-rejections.pdf",
+      "doi": "10.5281/zenodo.25904284",
+      "concept_doi": "10.5281/zenodo.25904283",
+      "url": "https://zenodo.org/records/25904284",
+      "record_id": 25904284,
+      "version": "1.0"
+    },
+    "EFM-TR-22": {
+      "file": "22-extreme-moe-pruning-looped-rlvr-healing-594b-blueprint.pdf",
+      "doi": "10.5281/zenodo.25904287",
+      "concept_doi": "10.5281/zenodo.25904286",
+      "url": "https://zenodo.org/records/25904287",
+      "record_id": 25904287,
+      "version": "1.0"
+    },
+    "EFM-TR-23": {
+      "file": "23-single-gpu-594b-streaming-purge-native-nvfp4-rlvr.pdf",
+      "doi": "10.5281/zenodo.25904294",
+      "concept_doi": "10.5281/zenodo.25904293",
+      "url": "https://zenodo.org/records/25904294",
+      "record_id": 25904294,
+      "version": "1.0"
+    },
+    "efmc_core": {
+      "upload_type": "software",
+      "path": "verifiers/efmc_core",
+      "file": "efmc_core-v0.4.0.tar.gz",
+      "license": "MIT OR Apache-2.0",
+      "doi": "10.5281/zenodo.25904277",
+      "concept_doi": "10.5281/zenodo.25904276",
+      "url": "https://zenodo.org/records/25904277",
+      "record_id": 25904277,
+      "version": "0.4.0"
+    },
+    "factory_core": {
+      "upload_type": "software",
+      "path": "verifiers/factory_core",
+      "file": "factory_core-v0.1.0.tar.gz",
+      "license": "Apache-2.0",
+      "doi": "10.5281/zenodo.25904279",
+      "concept_doi": "10.5281/zenodo.25904278",
+      "url": "https://zenodo.org/records/25904279",
+      "record_id": 25904279,
+      "version": "0.1.0"
     }
   }
 }

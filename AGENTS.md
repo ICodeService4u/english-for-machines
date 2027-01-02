@@ -7,7 +7,7 @@
 
 Start with the structured manifests before opening individual PDFs:
 
-- **`catalog.json`** (schema `v2.2.0`): Machine-readable index of all `13` open-source benchmark suites (`822` tasks), all `23` empirical technical reports (`EFM-TR-01`–`TR-23`) with concise `key_finding` summaries, `2` position papers (`EFM-PP-01`, `EFM-PP-02`), `17` CERN Zenodo DOIs, copy-paste `agent_runbooks`, and PTaaS scopes.
+- **`catalog.json`** (schema `v2.2.0`): Machine-readable index of all `13` open-source benchmark suites (`822` tasks), all `23` empirical technical reports (`EFM-TR-01`–`TR-23`) with concise `key_finding` summaries, `2` position papers (`EFM-PP-01`, `EFM-PP-02`), `22` CERN Zenodo DOIs (`20` publications + `2` software crates: `efmc_core` & `factory_core`), copy-paste `agent_runbooks`, and PTaaS scopes.
 - **`llms.txt`**: Flat plain-text summary with Harbor Hub, Prime Intellect Environments Hub, and Kaggle links plus copy-paste CLI commands.
 - **`funding.json`**: Schema-validated `v1.1.1` (`https://fundingjson.org/schema/v1.1.1.json`) open-source funding manifest (`spdx:MIT` + `spdx:Apache-2.0`).
 - **`reports/zenodo_dois.json`**: Permanent CERN Zenodo DOI registry (`ORCID: 0009-0007-4568-3318`).

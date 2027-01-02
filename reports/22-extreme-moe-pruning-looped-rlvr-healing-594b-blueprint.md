@@ -3,7 +3,7 @@
 **Technical Report EFM-TR-22** · **English for Machines (Julie Sovereign RLVR Lineage)**  
 **Date:** January 1, 2027  
 **Author:** Michael Spletstoser (`ICodeService4u`, ORCID: `0009-0007-4568-3318`), English for Machines  
-**Artifacts & Reproducibility:** [Storefront & Open Benchmarks](https://github.com/ICodeService4u/english-for-machines) · [Zenodo DOI Registry](./zenodo_dois.json) · [PDF Version](./22-extreme-moe-pruning-looped-rlvr-healing-594b-blueprint.pdf)
+**Artifacts & Reproducibility:** [DOI `10.5281/zenodo.25904287`](https://doi.org/10.5281/zenodo.25904287) · [Storefront & Open Benchmarks](https://github.com/ICodeService4u/english-for-machines) · [Zenodo DOI Registry](./zenodo_dois.json) · [PDF Version](./22-extreme-moe-pruning-looped-rlvr-healing-594b-blueprint.pdf)
 
 ---
 

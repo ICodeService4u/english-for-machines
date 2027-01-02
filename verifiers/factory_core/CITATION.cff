@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use factory_core or EFM Records in research, benchmarks, or RLVR post-training, please cite it using this metadata."
+type: software
+title: "factory_core: Zero-Dependency Rust Verifier for Enterprise and Science Records RLVR"
+version: "0.1.0"
+date-released: "2027-01-02"
+doi: 10.5281/zenodo.25904279
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25904279
+    description: "Version 0.1.0 permanent CERN Zenodo archive"
+  - type: doi
+    value: 10.5281/zenodo.25904278
+    description: "Concept DOI (all versions of factory_core)"
+authors:
+  - family-names: "Spletstoser"
+    given-names: "Michael"
+    affiliation: "English for Machines"
+    orcid: "https://orcid.org/0009-0007-4568-3318"
+repository-code: "https://github.com/ICodeService4u/english-for-machines/tree/main/verifiers/factory_core"
+url: "https://github.com/ICodeService4u/english-for-machines"
+license: Apache-2.0
+keywords:
+  - rust
+  - zero-dependencies
+  - rlvr
+  - deterministic-verifier
+  - agentic-benchmarks
+  - harbor-hub

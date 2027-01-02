@@ -26,6 +26,12 @@ rustup target add x86_64-unknown-linux-musl
 cargo build --release --locked --target x86_64-unknown-linux-musl
 ```
 
+## Citation & Archival DOI
+
+- **Version 0.1.0 DOI (CERN Zenodo):** [`10.5281/zenodo.25904279`](https://doi.org/10.5281/zenodo.25904279) ([Record](https://zenodo.org/records/25904279))
+- **Concept DOI (All Versions):** [`10.5281/zenodo.25904278`](https://doi.org/10.5281/zenodo.25904278)
+- Machine-readable citation metadata: [`CITATION.cff`](./CITATION.cff) (ORCID [`0009-0007-4568-3318`](https://orcid.org/0009-0007-4568-3318)).
+
 ## License
 
 Licensed under the **Apache License 2.0** ([`LICENSE`](./LICENSE)), matching the Kaggle `efm-records` distribution. Copy it, fork it, and stop using LLM judges on deterministic tasks.

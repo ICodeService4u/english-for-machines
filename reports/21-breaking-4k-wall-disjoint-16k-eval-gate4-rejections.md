@@ -4,7 +4,7 @@
 **Date:** January 1, 2027  
 **Author:** Michael Spletstoser (`ICodeService4u`, ORCID: `0009-0007-4568-3318`), English for Machines  
 **Companion Video Briefs:** [EP72 — New Year 2027 Red-Team: Raw Base vs. Zero-RLHF Julie](https://www.youtube.com/watch?v=S-plpd34AdM) · [EP73 — Breaking the 4K Context Wall and Our First 16K Public Eval](https://www.youtube.com/watch?v=tMzOAImaVZ4)  
-**Artifacts & Reproducibility:** [Storefront & Open Benchmarks](https://github.com/ICodeService4u/english-for-machines) · [Zenodo DOI Registry](./zenodo_dois.json) · [PDF Version](./21-breaking-4k-wall-disjoint-16k-eval-gate4-rejections.pdf)
+**Artifacts & Reproducibility:** [DOI `10.5281/zenodo.25904284`](https://doi.org/10.5281/zenodo.25904284) · [Storefront & Open Benchmarks](https://github.com/ICodeService4u/english-for-machines) · [Zenodo DOI Registry](./zenodo_dois.json) · [PDF Version](./21-breaking-4k-wall-disjoint-16k-eval-gate4-rejections.pdf)
 
 ---
 
