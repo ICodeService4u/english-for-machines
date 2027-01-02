@@ -456,6 +456,7 @@
   },
   "agent_runbooks": {
     "rust_verifier_test": "cd verifiers/factory_core && cargo test --locked && cargo build --release --locked",
+    "efmc_core_test": "cd verifiers/efmc_core && cargo test --locked && cargo build --release --locked",
     "tinker_harbor_rl": "python -m tinker_cookbook.recipes.harbor_rl.train harbor_hub=true dataset=icodeservice4u/efm-records model_name=thinkingmachines/Inkling-2-Mini-Base groups_per_batch=8 group_size=4",
     "tinker_verifiers_rl": "prime env install icodeservice4u/efm-formal-math && python -m tinker_cookbook.recipes.verifiers_rl.train vf_env_id=efm-formal-math model_name=thinkingmachines/Inkling-2-Mini-Base"
   }

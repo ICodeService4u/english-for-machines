@@ -8,11 +8,10 @@ Agent entrypoint: AGENTS.md | Machine-readable JSON: catalog.json | Open-source 
 
 1. Inspect all 13 suites, 23 technical reports with structured `key_finding` metrics, DOIs, and PTaaS scopes in one read:
    - Read `catalog.json` (JSON schema v2.2.0) or `AGENTS.md`.
-2. Build and test the open-source zero-dependency Rust verifier (`factory_core`, 0 external crates):
+2. Build and test the open-source zero-dependency Rust verifiers (`factory_core` for Records + `efmc_core` for `.efm` -> Lean 4.36.0, both 0 external crates):
    ```bash
-   cd verifiers/factory_core
-   cargo test --locked
-   cargo build --release --locked
+   cd verifiers/factory_core && cargo test --locked && cargo build --release --locked
+   cd ../efmc_core && cargo test --locked && cargo build --release --locked
    ```
 3. Run RLVR via Tinker Cookbook + Harbor Hub (`tinker_cookbook.recipes.harbor_rl`):
    ```bash

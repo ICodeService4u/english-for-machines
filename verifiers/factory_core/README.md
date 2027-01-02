@@ -2,7 +2,7 @@
 
 This is the standalone, **zero-Cargo-dependency** (`[dependencies]` is empty — pure Rust `std` only) deterministic verifier and simulated multi-app engine powering all **627 open-source Records tasks** on Harbor Hub (`icodeservice4u/efm-records`).
 
-> **Scope note:** `factory_core` is strictly the Records Room 1 (file-desk) and Room 2 (multi-app) verifier. Our private 4K multimodal schematic environments (`mme-grader`), formal math environments (`efmc` + Lean 4), and adversarial minimax game engines use completely separate verifiers.
+> **Scope note:** `factory_core` is strictly the Records Room 1 (file-desk) and Room 2 (multi-app) verifier. Our zero-dependency Rust formal proof kernel (`efmc_core`, `.efm` -> Lean 4.36.0) is open-sourced alongside it in [`verifiers/efmc_core/`](../efmc_core/). Multimodal 4K schematic environments (`mme-grader`) and adversarial minimax game engines use separate verifiers.
 
 ## What It Checks (Zero LLM Judges)
 

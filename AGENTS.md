@@ -24,13 +24,19 @@ Start with the structured manifests before opening individual PDFs:
 
 ## 3. Verifiable Local & Hub Commands
 
-### Build & Test Open-Source Zero-Dependency Rust Verifier (`factory_core`)
+### Build & Test Open-Source Zero-Dependency Rust Verifiers (`factory_core` & `efmc_core`)
 ```bash
+# Enterprise & Science Records verifier (Apache-2.0, 0 external crates)
 cd verifiers/factory_core
 cargo test --locked
 cargo build --release --locked
+
+# Formal Proof & Lean 4.36.0 lowering kernel (MIT OR Apache-2.0, 0 external crates)
+cd ../efmc_core
+cargo test --locked
+cargo build --release --locked
 ```
-Confirm zero external crates via `cargo tree` (`verifiers/factory_core/DEPENDENCIES.md`).
+Confirm zero external crates via `cargo tree` (`verifiers/factory_core/DEPENDENCIES.md` and `verifiers/efmc_core/DEPENDENCIES.md`).
 
 ### Run Zero-Judge Suites via Tinker Cookbook (`harbor_rl` / `verifiers_rl`)
 ```bash
@@ -50,6 +56,6 @@ python -m tinker_cookbook.recipes.verifiers_rl.train \
 
 ## 4. Repository Hygiene Rules (If Contributing a PR)
 
-- Never commit `verifiers/factory_core/target/` or compiled build artifacts.
-- Keep `verifiers/factory_core/` strictly **zero external crates** (`Cargo.lock` unchanged unless explicitly approved).
+- Never commit `verifiers/factory_core/target/`, `verifiers/efmc_core/target/`, or compiled build artifacts.
+- Keep `verifiers/factory_core/` and `verifiers/efmc_core/` strictly **zero external crates** (`Cargo.lock` unchanged unless explicitly approved).
 - If updating report counts, titles, or links, keep `README.md`, `ARCHITECTURE.md`, `llms.txt`, `catalog.json`, and `funding.json` synchronized and validate `catalog.json` + `funding.json` as strict JSON.

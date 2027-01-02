@@ -1,0 +1,21 @@
+[package]
+name = "efmc_core"
+version = "0.4.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/ICodeService4u/english-for-machines"
+publish = false
+build = false
+description = "Zero-dependency Rust formal proof kernel (.efm -> Lean 4.36.0) with falsification-first checking and zero-sorry Lean 4 lowering"
+
+[lib]
+name = "efmc_core"
+path = "src/lib.rs"
+
+[[bin]]
+name = "efmc"
+path = "src/main.rs"
+
+# Zero external Cargo dependencies — pure Rust std only.
+# DEPENDENCIES.md and tests/dependencies.rs enforce this invariant in CI.
+[dependencies]
